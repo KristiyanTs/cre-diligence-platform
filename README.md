@@ -49,7 +49,7 @@ Open http://localhost:3000. The first start downloads a 23 MB search model. If t
 
 **To use your own data**, add PDFs to `data/documents` or rows to `data/registries` and restart. Files and rows that cannot be read are listed on the page. A saved answer is shown only while its evidence is unchanged.
 
-**To put it on Vercel**, import the repository and set `ANSWER_MODE=recorded`. No key is needed: the example questions show their saved answers, and everything else works from the records. The public demo instead sets `ANSWER_MODE=live`, `SAVED_ANSWERS_FIRST=true` and an OpenRouter key with a spending limit: the example questions still replay for free, and other questions get a live answer. A live answer from Opus cost $0.13 on average and at most $0.29 in the evaluation run below. Each visitor gets up to 10 live answers an hour (`LIVE_ANSWERS_PER_HOUR`).
+**To put it on Vercel**, import the repository and set `ANSWER_MODE=recorded`. No key is needed: the example questions show their saved answers, and everything else works from the records. The public demo instead sets `ANSWER_MODE=live`, `SAVED_ANSWERS_FIRST=true`, `SAVED_ANSWERS_MODEL=claude-opus-5-5`, `ANTHROPIC_MODEL=claude-haiku-5-5` and an OpenRouter key with a spending limit. The example questions replay Opus's saved answers for free, and other questions get a live answer from Haiku, which is faster. In the evaluation run below a Haiku answer cost at most $0.009; Opus averaged $0.13. Each visitor gets up to 10 live answers an hour (`LIVE_ANSWERS_PER_HOUR`).
 
 Three questions to try, on the page of any property. A question that names no property, such as "What about its liens?", is about the one on screen.
 

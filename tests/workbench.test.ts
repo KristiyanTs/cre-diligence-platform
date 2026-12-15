@@ -147,6 +147,7 @@ describe("choosing how to answer", () => {
     const { model, mode } = chooseModel({ OPENROUTER_API_KEY: "x", SAVED_ANSWERS_FIRST: "true" } as unknown as NodeJS.ProcessEnv, recordings, () => live);
     expect(mode.kind).toBe("live");
     expect(model?.constructor.name).toBe("SavedFirstModel");
+    expect(chooseModel({ ANSWER_MODE: "recorded", ANTHROPIC_MODEL: "claude-haiku-5-5", SAVED_ANSWERS_MODEL: "claude-opus-5-5" } as unknown as NodeJS.ProcessEnv, recordings).mode.model).toBe("claude-opus-5-5");
   });
 
   it("rejects an unknown mode", () => expect(() => choose({ ANSWER_MODE: "Live" })).toThrow("ANSWER_MODE must be one of"));

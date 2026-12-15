@@ -123,7 +123,7 @@ function Waiting({ usesModel, onCancel }: { usesModel: boolean; onCancel: () => 
       <p>{usesModel ? "The AI is writing an answer from the records and documents. Each statement is checked before it is shown." : "Searching the records and documents…"}</p>
       {/* Read out once. The seconds would be read out every time they change. */}
       <p role="status" className="mt-1 text-soft">
-        {seconds >= slowAfterSeconds && (usesModel ? "Still working. Writing and checking can take a few minutes." : "Still working. The first question after a start can take longer.")}
+        {seconds >= slowAfterSeconds && (usesModel ? "Still working. Writing and checking can take up to two and a half minutes." : "Still working. The first question after a start can take longer.")}
       </p>
       <p className="mt-1 text-soft tabular-nums">{seconds} {seconds === 1 ? "second" : "seconds"} so far</p>
       <button type="button" className={`mt-3 ${buttonStyle}`} onClick={onCancel}>Cancel</button>
