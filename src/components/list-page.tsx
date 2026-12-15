@@ -5,7 +5,7 @@ import { listPath, loadList, type ListFilter } from "./api-client.ts";
 import { BuildingArt } from "./building-art.tsx";
 import { Icon } from "./icons.tsx";
 import { lookOfProblem, problemLooks } from "./problem-look.ts";
-import { Street } from "./street.tsx";
+import { Road, Street } from "./street.tsx";
 import { Failure, ToneIcon, buttonStyle, cardStyle, pageWidth } from "./ui.tsx";
 import { isCalm } from "./motion.ts";
 import { useLoaded } from "./use-loaded.ts";
@@ -104,11 +104,7 @@ export function ListPage({ filter, onFilter, last, onLoaded, paused, onPause, on
   }
 
   if (!shown || !page) {
-    return (
-      <div className={`${pageWidth} py-16`}>
-        {loaded.state === "failed" ? <Failure message={loaded.message} onRetry={retry} /> : <p role="status" className="text-center">Checking every property…</p>}
-      </div>
-    );
+    return loaded.state === "failed" ? <div className={`${pageWidth} py-16`}><Failure message={loaded.message} onRetry={retry} /></div> : <ListLoading />;
   }
   const { totals, rows, found, street } = page;
   const isFiltered = filter.kind !== null || filter.level !== null || filter.text.trim() !== "";
@@ -262,5 +258,27 @@ function Row({ row, kind, onOpen }: { row: PropertyRow; kind: ListFilter["kind"]
       <span className={`hidden justify-self-end rounded-full px-3 py-1 text-[15px] font-semibold whitespace-nowrap lg:block ${row.problems.length > 0 ? "bg-plain-soft" : "bg-good-soft text-good"}`}>{row.problems.length === 0 ? "No problems" : `${row.problems.length} ${row.problems.length === 1 ? "problem" : "problems"}`}</span>
       <Icon name="next" className="property-arrow col-start-3 row-span-2 row-start-1 size-6 text-brand-text lg:col-start-auto lg:row-span-1 lg:row-start-auto" />
     </PropertyLink>
+  );
+}
+
+/** The first screen in outline while the server starts, which can take a few seconds after a quiet spell. */
+function ListLoading() {
+  const block = "rounded-3xl bg-white/70 motion-safe:animate-pulse";
+  return (
+    <>
+      <div className="bg-linear-to-b from-[#cfe6ff] to-[#eaf5ff] to-75%">
+        <div className={`${pageWidth} pt-7 pb-10 text-center sm:pt-9`}>
+          <h1 className="text-[34px] leading-none font-extrabold tracking-tight text-balance sm:text-5xl lg:text-[56px]">Know the risks before you buy</h1>
+          <p role="status" className="mx-auto mt-3 text-[17px] text-balance text-[#3b3b63] sm:text-[19px]">Loading the properties and their records…</p>
+          <div aria-hidden="true" className={`mx-auto mt-5 h-[58px] max-w-[680px] rounded-full! ${block}`} />
+          <div aria-hidden="true" className="mt-10 h-[150px]" />
+        </div>
+        <Road traffic={2} />
+      </div>
+      <div aria-hidden="true" className={pageWidth}>
+        <div className={`mt-[18px] h-28 ${block}`} />
+        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">{Array.from({ length: 6 }, (_, i) => <div key={i} className={`h-28 ${block}`} />)}</div>
+      </div>
+    </>
   );
 }
