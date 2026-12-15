@@ -378,7 +378,7 @@ test("a slow AI answer explains itself and can be cancelled", async ({ page }) =
   const aborted = page.waitForEvent("requestfailed", (request) => request.url().endsWith("/api/query"));
   await ask(page, "Who owns Parcel A?");
   await expect(answer(page)).toContainText("The AI is writing an answer");
-  await expect(answer(page)).toContainText("Writing and checking can take a few minutes.", { timeout: 8_000 });
+  await expect(answer(page)).toContainText("Writing and checking can take up to two and a half minutes.", { timeout: 8_000 });
   await answer(page).getByRole("button", { name: "Cancel" }).click();
   await aborted;
   await expect(answer(page)).toContainText("This question was stopped.");

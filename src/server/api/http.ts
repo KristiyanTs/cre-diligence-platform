@@ -1,5 +1,5 @@
-import { getWorkbench } from "../../server/workbench.ts";
-import type { Workbench } from "../../server/contract.ts";
+import { getWorkbench } from "../workbench.ts";
+import type { Workbench } from "../contract.ts";
 
 /** Every error reply has this shape. `error` is written for the analyst to read. */
 export interface ApiError { error: string }

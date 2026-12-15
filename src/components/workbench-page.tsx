@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import type { DocumentSource, Use } from "../core/registry.ts";
-import type { Fact, GraphView, Passage, PropertyDetail, PropertySummary, QueryResponse, Topic } from "../server/contract.ts";
+import type { Fact, GraphView, Passage, PropertyDetail, PropertyRow, PropertySummary, QueryResponse, Topic } from "../server/contract.ts";
 import { AnswerPage, type Answer } from "./answer-page.tsx";
 import { askQuestion, loadProperty, loadStatus, type AskedQuestion, type ListFilter } from "./api-client.ts";
 import { AskBox, type ExampleQuestion } from "./ask-box.tsx";
@@ -54,11 +54,20 @@ export function WorkbenchPage({ examples }: { examples: Example[] }) {
   const [paused, setPaused] = useState(false);
   /** Properties opened before appear at once when the reader goes back to them. */
   const [known, setKnown] = useState<Record<string, PropertyDetail>>({});
-  const load = useCallback(async (parcelId: string) => {
-    const detail = await loadProperty(parcelId);
-    setKnown((all) => ({ ...all, [parcelId]: detail }));
-    return detail;
+  /** A property asked for twice while it loads is fetched once. */
+  const inFlight = useRef(new Map<string, Promise<PropertyDetail>>());
+  const load = useCallback((parcelId: string) => {
+    const pending = inFlight.current.get(parcelId);
+    if (pending) return pending;
+    const loading = loadProperty(parcelId).then((detail) => {
+      setKnown((all) => ({ ...all, [parcelId]: detail }));
+      return detail;
+    }).finally(() => inFlight.current.delete(parcelId));
+    inFlight.current.set(parcelId, loading);
+    return loading;
   }, []);
+  /** The row clicked, shown in outline while its property loads. */
+  const [opening, setOpening] = useState<PropertyRow | null>(null);
   /** Kept for the Back button, which can return to any of them. Gone after a reload, so a link never runs a paid question. */
   const [answers, setAnswers] = useState<Record<string, Answer>>({});
   // A dialog or a marked diagram belongs to the place it was opened in. After a step back it is gone.
@@ -124,11 +133,19 @@ export function WorkbenchPage({ examples }: { examples: Example[] }) {
   const latest = useRef("");
   const open: OpenProperty = async (row, kind, from) => {
     latest.current = row.id;
-    // Loaded first, so the drawing has somewhere to grow into. The property's page reports a failure.
-    if (!known[row.id]) await load(row.id).catch(() => {});
-    if (latest.current !== row.id) return;
+    const target = { parcelId: row.id, topic: mainProblem(row, kind)?.topic ?? "build", answer: null };
     delete scrolls.current[`property ${row.id}`];
-    moveDrawing(from, () => go({ parcelId: row.id, topic: mainProblem(row, kind)?.topic ?? "build", answer: null }), () => drawing.current?.querySelector("svg") ?? null);
+    // A quick load lets the drawing grow into the property's page. A slow one opens the page at once, in outline.
+    if (!known[row.id]) {
+      const quick = await Promise.race([load(row.id).then(() => true, () => true), new Promise<false>((done) => setTimeout(() => done(false), 250))]);
+      if (latest.current !== row.id) return;
+      if (!quick) {
+        setOpening(row);
+        go(target);
+        return;
+      }
+    }
+    moveDrawing(from, () => go(target), () => drawing.current?.querySelector("svg") ?? null);
   };
   function showList() {
     latest.current = "";
@@ -231,12 +248,12 @@ export function WorkbenchPage({ examples }: { examples: Example[] }) {
       <p role="status" className="sr-only">{answer ? announcement(answer) : ""}</p>
       <main>
         {!place && <ListPage filter={filter} onFilter={setFilter} last={lastList} onLoaded={setLastList} paused={paused} onPause={setPaused} onOpen={(...args) => void open(...args)} />}
-        {place && !property && (
+        {place && !property && (opening?.id === parcelId && loading.state !== "failed" ? <OpeningOutline row={opening} onBack={showList} /> : (
           <div className={`${pageWidth} space-y-5 py-8`}>
             <button type="button" className={buttonStyle} onClick={showList}><Icon name="back" className="size-5" />Back to the list</button>
             {loading.state === "failed" ? <Failure message={loading.message} onRetry={retryProperty} /> : <p role="status">Opening the property…</p>}
           </div>
-        )}
+        ))}
         {place && property && answer && (
           <div className={pageWidth}>
             <AnswerPage shownAs={examples.find((e) => e.question === answer.asked.question)?.label}
@@ -292,6 +309,30 @@ export function WorkbenchPage({ examples }: { examples: Example[] }) {
           onAsk={(question) => void ask({ question, asOf: "", parcelId: property.parcel.id })}
         />
       )}
+    </>
+  );
+}
+
+/** The property's page in outline, from what its row in the list already says, while the rest loads. */
+function OpeningOutline({ row, onBack }: { row: PropertyRow; onBack: () => void }) {
+  const block = "rounded-3xl bg-white motion-safe:animate-pulse";
+  return (
+    <>
+      <div className="relative overflow-x-clip bg-linear-to-b from-[#cfe6ff] to-[#eaf5ff] to-80%">
+        <div className={`${pageWidth} grid items-end gap-x-6 pt-4 sm:grid-cols-[minmax(0,1fr)_200px] lg:grid-cols-[minmax(0,1fr)_300px]`}>
+          <div className="sm:pb-7">
+            <button type="button" className={buttonStyle} onClick={onBack}><Icon name="back" className="size-5" />Back to the list</button>
+            <h1 className="mt-5 text-[34px] leading-none font-extrabold tracking-tight text-balance wrap-anywhere sm:text-[44px] lg:text-[52px]">{row.address}</h1>
+            <p role="status" className="mt-2.5 text-[17px] text-[#3b3b63] sm:text-[19px]"><span className="inline-block first-letter:uppercase">{row.use}</span> · Loading its records…</p>
+          </div>
+          <BuildingArt use={row.use} className="mx-auto mt-3 block w-[190px] opacity-70 motion-safe:animate-pulse sm:w-full" />
+        </div>
+        <Road traffic={2} />
+      </div>
+      <div aria-hidden="true" className={`${pageWidth} py-6`}>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">{Array.from({ length: 4 }, (_, i) => <div key={i} className={`h-24 ${block}`} />)}</div>
+        <div className={`mt-4 h-64 ${block}`} />
+      </div>
     </>
   );
 }

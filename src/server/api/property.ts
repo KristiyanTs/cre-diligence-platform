@@ -1,6 +1,5 @@
-import { fail, withWorkbench } from "../../http.ts";
+import { fail, withWorkbench } from "./http.ts";
 
-export const runtime = "nodejs";
 
 interface Context { params: Promise<{ parcelId: string }> }
 

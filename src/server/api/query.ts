@@ -1,11 +1,7 @@
 import { z } from "zod";
-import { QueryInputError } from "../../../core/queries.ts";
-import { maxQuestionLength } from "../../../components/limits.ts";
-import { fail, readText, withWorkbench } from "../http.ts";
-
-export const runtime = "nodejs";
-/** A live answer with one correction can take a few minutes. */
-export const maxDuration = 300;
+import { QueryInputError } from "../../core/queries.ts";
+import { maxQuestionLength } from "../../components/limits.ts";
+import { fail, readText, withWorkbench } from "./http.ts";
 
 /** 500 characters and a date need far less, in any encoding. */
 const maxBodyBytes = 16 * 1024;

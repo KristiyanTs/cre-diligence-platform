@@ -1,9 +1,7 @@
 import { z } from "zod";
-import { listSorts, problemKinds, type ProblemLevel } from "../../../server/contract.ts";
-import { fail, withWorkbench } from "../http.ts";
+import { listSorts, problemKinds, type ProblemLevel } from "../contract.ts";
+import { fail, withWorkbench } from "./http.ts";
 
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
 
 const pageSize = 20;
 

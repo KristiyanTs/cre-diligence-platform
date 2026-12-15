@@ -1,11 +1,11 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { GET as getDocument } from "../src/app/api/documents/[docId]/route.ts";
-import { GET as getPdf } from "../src/app/api/documents/[docId]/pdf/route.ts";
-import { GET as getGraph } from "../src/app/api/graph/route.ts";
-import { GET as getProperty } from "../src/app/api/properties/[parcelId]/route.ts";
-import { GET as getList } from "../src/app/api/properties/route.ts";
-import { POST as postQuery } from "../src/app/api/query/route.ts";
-import { GET as getStatus } from "../src/app/api/status/route.ts";
+import { GET as getDocument } from "../src/server/api/document.ts";
+import { GET as getPdf } from "../src/server/api/document-pdf.ts";
+import { GET as getGraph } from "../src/server/api/graph.ts";
+import { GET as getProperty } from "../src/server/api/property.ts";
+import { GET as getList } from "../src/server/api/properties.ts";
+import { POST as postQuery } from "../src/server/api/query.ts";
+import { GET as getStatus } from "../src/server/api/status.ts";
 import { QueryInputError } from "../src/core/queries.ts";
 import type { GraphView, QueryResponse, StatusResponse, Workbench } from "../src/server/contract.ts";
 import { getWorkbench } from "../src/server/workbench.ts";
