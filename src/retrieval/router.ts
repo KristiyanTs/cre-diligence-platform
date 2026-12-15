@@ -39,7 +39,10 @@ const topicWords: Record<Topic, RegExp> = {
   issuer: /\b(who (\w+ )?(inspected|surveyed|tested|sampled|assessed|issued|wrote|prepared|did|carried out|conducted|performed)|(inspected|surveyed|issued|prepared|written|sampled|tested) by|inspectors?|issuers?|authors?|consultants?|which (firm|consultant|surveyor|office)|when was [^?.]{1,40}(inspected|surveyed|issued|sampled)|(last|latest|most recent) (inspection|survey|report|disclosure|assessment)|date of the (\w+ )?(inspection|survey|report|disclosure))\b/i,
 };
 
-const overview = /\b(tell me about|(up|wrong|the (deal|story)) with|status of|summar\w*|overview|everything|anything|worr(y|ied|ies|ying)|concern\w*|red flags?|risks?|risky|issues?|problems?|diligence|due dil\w*|should (we|i) know|know about|good buy|safe to buy|deal ?breakers?|before (we|i) (buy|close|sign|purchase)|obstacles?|happened|changed|(bid|offer) on|make an offer|closing|walk away|(need|have) to (do|check|know)|(can.?t|cannot) (we|i) do)\b/i;
+const overview = /\b(tell me about|(up|wrong|the (deal|story)) with|status of|summar\w*|overview|everything|anything|worr(y|ied|ies|ying)|concern\w*|red flags?|risks?|risky|issues?|problems?|diligence|due dil\w*|should (we|i) know|know about|good buy|safe to buy|(should|would|could) (we|i) (buy|invest|purchase)|deal ?breakers?|before (we|i) (buy|close|sign|purchase)|obstacles?|happened|changed|(bid|offer) on|make an offer|closing|walk away|(need|have) to (do|check|know)|(can.?t|cannot) (we|i) do)\b/i;
+
+/** Subjects no property record or document here is about. */
+const offTopic = /\b(weather|forecast|temperature|rain(?:ing)?|snow(?:ing)?|sports?|football|recipes?|jokes?|poems?|stock market|stocks?|bitcoin|crypto\w*|horoscope|lottery|news|movies?|songs?)\b/i;
 
 /** "And Parcel C?" names a parcel and asks nothing else, so it gets an overview. */
 const nothingAsked = /^(?:\W|\b(?:and|parcels?|lot|site|property|what|how|about|or|for|so|then|now|ok|the|same|please)\b)*$/i;
@@ -170,6 +173,13 @@ export function routeQuestion(question: string, entities: FoundEntities): RouteP
   const uses = homesOverShops.test(supportedText) ? ["mixed_use" as const] : (Object.keys(useWords) as Use[]).filter((use) => useWords[use].test(supportedText));
   const namesUse = uses.length > 0 || (unsupportedUses.length > 0 && (topics.has("permission") || topics.has("development")));
 
+  if (offTopic.test(question) && topics.size === 0 && !namesUse) {
+    return {
+      route: "none", reason: "The question is not about anything the records or documents cover.", topics, wantsEverything: false, notRecorded: [], uses, unsupportedUses,
+      scope: "named", historical: false, duringOwnership: false,
+      clarification: "This can only answer from the property records and documents: who owns a property, what is owed on it, its zoning, its inspections and what its documents say.",
+    };
+  }
   if (entities.unknownParcels.length > 0) {
     return {
       route: "none", reason: "The question names a parcel that is not in the registry.", topics, wantsEverything: false, notRecorded: [], uses, unsupportedUses,

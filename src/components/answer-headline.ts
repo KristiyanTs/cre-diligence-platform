@@ -43,7 +43,10 @@ export function answerHeadline(response: QueryResponse, use: UseAnswer | null): 
     case "conflict": return byCode("warn", "split", "It's not clear yet", response.summary);
     case "answered": {
       const main = response.claims.find((claim) => claim.main) ?? response.claims[0];
-      if (response.mode?.kind === "no_model" || !main) return byCode("plain", "register", "Here is what the records say", response.summary);
+      if (response.mode?.kind === "no_model") {
+        return byCode("plain", "register", "Here is what the records say", "Written AI answers are available for the example questions. For this one, the records and passages that match it are below, without a written conclusion.");
+      }
+      if (!main) return byCode("plain", "register", "Here is what the records say", response.summary);
       // One building's "Yes" must not stand above another's "No".
       const verdicts = new Set(response.claims.flatMap((claim) => (claim.main ? verdictWords.exec(claim.text)?.[1] ?? [] : [])));
       if (verdicts.size > 1 || response.pack.entities.filter((e) => e.type === "parcel").length > 1) {

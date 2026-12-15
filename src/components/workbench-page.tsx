@@ -239,7 +239,7 @@ export function WorkbenchPage({ examples }: { examples: Example[] }) {
         )}
         {place && property && answer && (
           <div className={pageWidth}>
-            <AnswerPage
+            <AnswerPage shownAs={examples.find((e) => e.question === answer.asked.question)?.label}
               answer={answer} property={property} heading={answerHeading} usesModel={status.state === "ready" && status.value.mode === "live"}
               onBack={() => choose(property.parcel.id, lastTopic)} onOpen={openCitation} onOpenRisk={(fact, graph) => openFact(fact, graph)}
               onTerm={(term) => setOpened({ kind: "term", term })} onRetry={(asked) => void ask(asked, answerId!)} onCancel={cancel}

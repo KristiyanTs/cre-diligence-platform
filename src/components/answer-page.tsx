@@ -29,11 +29,14 @@ interface Props {
   onTerm: (term: string) => void;
   onRetry: (asked: AskedQuestion) => void;
   onCancel: () => void;
+  /** The short wording of an example question, shown in place of the full text it sends. */
+  shownAs?: string;
 }
 
 export function AnswerPage(props: Props) {
-  const { answer, property, heading, usesModel, onBack, onRetry, onCancel } = props;
+  const { answer, property, heading, usesModel, onBack, onRetry, onCancel, shownAs } = props;
   const { question } = answer.asked;
+  const shown = shownAs ?? question;
   const response = answer.state === "ready" ? answer.response : null;
   const use = response && answerAboutUse(response, property);
   const headline = response && answerHeadline(response, use);
@@ -45,12 +48,12 @@ export function AnswerPage(props: Props) {
       </div>
       {response && headline ? (
         <>
-          <Banner question={question} askedAbout={response.askedAbout?.id === property.parcel.id ? property.parcel.address : response.askedAbout?.label} asOf={response.pack.asOf} headline={headline} heading={heading} />
+          <Banner question={shown} askedAbout={response.askedAbout?.id === property.parcel.id ? property.parcel.address : response.askedAbout?.label} asOf={response.pack.asOf} headline={headline} heading={heading} />
           <AnswerView {...props} response={response} arranged={arrangeAnswer(response)} use={use} advice={headline.advice} onRetry={() => onRetry(answer.asked)} />
         </>
       ) : (
         <div className={cardStyle}>
-          <h1 ref={heading} tabIndex={-1} className="text-2xl leading-tight font-extrabold tracking-tight wrap-anywhere">{question}</h1>
+          <h1 ref={heading} tabIndex={-1} className="text-2xl leading-tight font-extrabold tracking-tight wrap-anywhere">{shown}</h1>
           <div className="mt-3">
             {answer.state === "loading" && <Waiting usesModel={usesModel} onCancel={onCancel} />}
             {answer.state === "cancelled" && (

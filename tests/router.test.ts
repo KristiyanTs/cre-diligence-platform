@@ -30,6 +30,8 @@ describe("routing", () => {
     ["What should worry us about Parcel E?", "both"],
     ["What is the zoning of PE-7777?", "none"],
     ["Who owns the property?", "none"],
+    ["For Parcel A: What's the weather tomorrow?", "none"],
+    ["For Parcel A: Should I buy it?", "both"],
   ])("%s -> %s", (question, route) => {
     expect(plan(question).route).toBe(route);
   });
@@ -39,6 +41,11 @@ describe("routing", () => {
     const dev = questions.filter((q) => q.split === "dev");
     expect(dev).toHaveLength(15);
     expect(dev.map((q) => `${q.id} ${plan(q.question).route}`)).toEqual(dev.map((q) => `${q.id} ${q.route}`));
+  });
+
+  it("says what it can answer when asked about something else", () => {
+    expect(plan("For Parcel A: What's the weather tomorrow?").clarification).toContain("property records and documents");
+    expect(plan("Is the weather report in the inspection of Parcel B?").clarification).toBeNull();
   });
 
   it("gives a reason an analyst can read", () => {

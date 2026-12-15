@@ -163,7 +163,7 @@ test("a use shows both sides, the answer, the source page and the records behind
   await sheet(page).getByRole("button", { name: "Read the detailed answer" }).click();
   await expect(title(page)).toHaveText("It's not clear yet", { timeout: 90_000 });
   await expect(title(page)).toBeFocused();
-  await expect(answer(page)).toContainText("Can Parcel B be redeveloped as standalone apartments?");
+  await expect(answer(page)).toContainText("Can it become an apartment building?");
   await expect(answer(page).getByText("Open: the sources disagree.")).toBeVisible();
 
   // A document statement opens its page, with the quoted text marked and a link to that PDF page.
@@ -276,6 +276,13 @@ test("a difference the registry settles is shown, but not as an open one", async
   await expect(answer(page).getByText("Settled by the registry.")).toBeVisible();
   await expect(answer(page).getByText("Open: the sources disagree.")).toHaveCount(0);
   await expect(title(page)).not.toHaveText("It's not clear yet");
+});
+
+test("an example question keeps its short wording on the answer page", async ({ page }) => {
+  await open(page, "18 Tannery Row");
+  await page.getByRole("button", { name: "Can I build homes above shops?" }).click();
+  await expect(answer(page).getByText("Can I build homes above shops?")).toBeVisible();
+  await expect(answer(page)).not.toContainText("historical zoning classification");
 });
 
 test("an answer can be copied with its sources", async ({ page, context }) => {
