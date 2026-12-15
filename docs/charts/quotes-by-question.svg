@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-label="Q01: 5 of 8. Q04: 1 of 1. Q05: 4 of 5. Q08: 3 of 3. Q13: 1 of 1. Q16: 3 of 3. Q17: 2 of 2. Q20: 2 of 2">
+<style>
+  text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #191919 }
+  .title { font-size: 16px; font-weight: 600 } .quiet { fill: #666666 } .strong { font-weight: 600 }
+  .surface { fill: #ffffff } .mark { fill: #257de0 } .rest { fill: #d9d9d9 } .line { stroke: #e4e4e4 }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #efefef } .quiet { fill: #9c9c9c } .surface { fill: #191919 } .mark { fill: #338ced } .rest { fill: #454545 } .line { stroke: #333333 }
+  }
+</style>
+<rect class="surface" width="760" height="350" rx="8"/>
+<text x="24" y="34" text-anchor="start" class="title">Two questions account for every missed quote</text>
+<text x="24" y="56" text-anchor="start" class="quiet">Expected quotes per question. Each square is one quote.</text>
+<text x="64" y="92" text-anchor="end" class="">Q01</text>
+<rect class="mark" x="78" y="78" width="20" height="18" rx="3"/>
+<rect class="mark" x="102" y="78" width="20" height="18" rx="3"/>
+<rect class="mark" x="126" y="78" width="20" height="18" rx="3"/>
+<rect class="mark" x="150" y="78" width="20" height="18" rx="3"/>
+<rect class="mark" x="174" y="78" width="20" height="18" rx="3"/>
+<rect class="rest" x="198" y="78" width="20" height="18" rx="3"/>
+<rect class="rest" x="222" y="78" width="20" height="18" rx="3"/>
+<rect class="rest" x="246" y="78" width="20" height="18" rx="3"/>
+<text x="278" y="92" text-anchor="start" class="quiet">3 missed</text>
+<text x="64" y="120" text-anchor="end" class="">Q04</text>
+<rect class="mark" x="78" y="106" width="20" height="18" rx="3"/>
+<text x="110" y="120" text-anchor="start" class="quiet">all found</text>
+<text x="64" y="148" text-anchor="end" class="">Q05</text>
+<rect class="mark" x="78" y="134" width="20" height="18" rx="3"/>
+<rect class="mark" x="102" y="134" width="20" height="18" rx="3"/>
+<rect class="mark" x="126" y="134" width="20" height="18" rx="3"/>
+<rect class="mark" x="150" y="134" width="20" height="18" rx="3"/>
+<rect class="rest" x="174" y="134" width="20" height="18" rx="3"/>
+<text x="206" y="148" text-anchor="start" class="quiet">1 missed</text>
+<text x="64" y="176" text-anchor="end" class="">Q08</text>
+<rect class="mark" x="78" y="162" width="20" height="18" rx="3"/>
+<rect class="mark" x="102" y="162" width="20" height="18" rx="3"/>
+<rect class="mark" x="126" y="162" width="20" height="18" rx="3"/>
+<text x="158" y="176" text-anchor="start" class="quiet">all found</text>
+<text x="64" y="204" text-anchor="end" class="">Q13</text>
+<rect class="mark" x="78" y="190" width="20" height="18" rx="3"/>
+<text x="110" y="204" text-anchor="start" class="quiet">all found</text>
+<text x="64" y="232" text-anchor="end" class="">Q16</text>
+<rect class="mark" x="78" y="218" width="20" height="18" rx="3"/>
+<rect class="mark" x="102" y="218" width="20" height="18" rx="3"/>
+<rect class="mark" x="126" y="218" width="20" height="18" rx="3"/>
+<text x="158" y="232" text-anchor="start" class="quiet">all found</text>
+<text x="64" y="260" text-anchor="end" class="">Q17</text>
+<rect class="mark" x="78" y="246" width="20" height="18" rx="3"/>
+<rect class="mark" x="102" y="246" width="20" height="18" rx="3"/>
+<text x="134" y="260" text-anchor="start" class="quiet">all found</text>
+<text x="64" y="288" text-anchor="end" class="">Q20</text>
+<rect class="mark" x="78" y="274" width="20" height="18" rx="3"/>
+<rect class="mark" x="102" y="274" width="20" height="18" rx="3"/>
+<text x="134" y="288" text-anchor="start" class="quiet">all found</text>
+<rect class="mark" x="78" y="314" width="12" height="12" rx="3"/>
+<text x="96" y="325" text-anchor="start" class="quiet">Found</text>
+<rect class="rest" x="152" y="314" width="12" height="12" rx="3"/>
+<text x="170" y="325" text-anchor="start" class="quiet">Missed</text>
+</svg>

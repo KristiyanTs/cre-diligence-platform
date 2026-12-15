@@ -1,0 +1,7 @@
+lien_id,lien_type,holder,debtor_company_id,debtor_name_as_recorded,secured_parcel_id,amount_usd,status,recorded_date,released_date,instrument_ref
+LIEN-001,mortgage,First Ellery Bank,C-007,Quayside Cold Storage LLC,PE-1006,4200000,active,2023-06-15,,INS-2023-0611
+LIEN-002,mortgage,Saltmarsh Credit Union,C-002,Harbor Point Holdings LLC,PE-1002,2750000,active,2022-09-30,,INS-2022-1048
+LIEN-003,judgment,Westmarch Supply Co.,C-008,Harbor Point Holding Co.,,610000,active,2024-05-21,,INS-2024-0502
+LIEN-004,judgment,Ellery Glazing Ltd.,,Harbour Point Holdings,,185000,active,2025-01-14,,INS-2025-0037
+LIEN-005,mechanics,Kestrel Roofing Inc.,C-003,Foundry Lane Owner LLC,PE-1003,94500,released,2024-02-12,2024-08-30,INS-2024-0139
+LIEN-006,tax,City of Port Ellery,C-004,Gantry Avenue Partners LLC,PE-1004,128400,active,2025-11-03,,INS-2025-0980

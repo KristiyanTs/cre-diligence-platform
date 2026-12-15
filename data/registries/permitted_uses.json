@@ -1,0 +1,12 @@
+[
+  { "rule_id": "USE-CG2-2004", "district_code": "CG-2", "district_name": "General Commercial", "valid_from": "2004-03-01", "valid_to": "2012-01-01", "ordinance_ref": "ORD-2004-11",
+    "uses": { "mixed_use": "conditional", "multifamily_residential": "prohibited", "retail": "by_right", "office": "by_right", "light_industrial": "prohibited" } },
+  { "rule_id": "USE-CG2-2012", "district_code": "CG-2", "district_name": "General Commercial", "valid_from": "2012-01-01", "valid_to": null, "ordinance_ref": "ORD-2011-52",
+    "uses": { "mixed_use": "by_right", "multifamily_residential": "prohibited", "retail": "by_right", "office": "by_right", "light_industrial": "prohibited" } },
+  { "rule_id": "USE-LI1-2004", "district_code": "LI-1", "district_name": "Light Industrial", "valid_from": "2004-03-01", "valid_to": null, "ordinance_ref": "ORD-2004-11",
+    "uses": { "mixed_use": "prohibited", "multifamily_residential": "prohibited", "retail": "conditional", "office": "conditional", "light_industrial": "by_right" } },
+  { "rule_id": "USE-CN1-2008", "district_code": "CN-1", "district_name": "Neighborhood Commercial", "valid_from": "2008-05-01", "valid_to": null, "ordinance_ref": "ORD-2008-09",
+    "uses": { "mixed_use": "conditional", "multifamily_residential": "prohibited", "retail": "by_right", "office": "by_right", "light_industrial": "prohibited" } },
+  { "rule_id": "USE-MX3-2015", "district_code": "MX-3", "district_name": "Mixed Use", "valid_from": "2015-06-01", "valid_to": null, "ordinance_ref": "ORD-2015-18",
+    "uses": { "mixed_use": "by_right", "multifamily_residential": "by_right", "retail": "by_right", "office": "by_right", "light_industrial": "prohibited" } }
+]

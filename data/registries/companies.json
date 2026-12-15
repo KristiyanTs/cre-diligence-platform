@@ -1,0 +1,13 @@
+[
+  { "company_id": "C-001", "legal_name": "Tannery Row Holdings LLC", "status": "active", "registered_address": "500 Larkspur Plaza, Port Ellery", "officers": ["M. Osei"] },
+  { "company_id": "C-002", "legal_name": "Harbor Point Holdings LLC", "status": "active", "registered_address": "40 Harbor Street, Port Ellery", "officers": ["L. Brandt"] },
+  { "company_id": "C-003", "legal_name": "Foundry Lane Owner LLC", "status": "active", "registered_address": "7 Foundry Lane, Port Ellery", "officers": ["R. Adeyemi"] },
+  { "company_id": "C-004", "legal_name": "Gantry Avenue Partners LLC", "status": "active", "registered_address": "210 Gantry Avenue, Port Ellery", "officers": ["T. Vance"] },
+  { "company_id": "C-005", "legal_name": "Stonemill Ventures LLC", "status": "active", "registered_address": "12 Stonemill Way, Port Ellery", "officers": ["T. Vance"] },
+  { "company_id": "C-006", "legal_name": "Millrace Court LLC", "status": "active", "registered_address": "3 Millrace Court, Port Ellery", "officers": ["J. Petrov"] },
+  { "company_id": "C-007", "legal_name": "Quayside Cold Storage LLC", "status": "active", "registered_address": "95 Signal Road, Port Ellery", "officers": ["D. Iwu"] },
+  { "company_id": "C-008", "legal_name": "Harbor Point Holding Co.", "status": "active", "registered_address": "1 Beacon Terrace, Westmarch", "officers": ["S. Calder"] },
+  { "company_id": "C-009", "legal_name": "Larkspur Industrial Group LLC", "status": "active", "registered_address": "500 Larkspur Plaza, Port Ellery", "officers": ["D. Iwu"] },
+  { "company_id": "C-010", "legal_name": "Larkspur Capital Partners LP", "status": "active", "registered_address": "500 Larkspur Plaza, Port Ellery", "officers": ["M. Osei"] },
+  { "company_id": "C-011", "legal_name": "Ellery Tannery Works Inc.", "status": "dissolved", "registered_address": "18 Tannery Row, Port Ellery", "officers": [] }
+]

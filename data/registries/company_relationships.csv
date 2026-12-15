@@ -1,0 +1,7 @@
+record_id,parent_company_id,child_company_id,ownership_percent,valid_from,valid_to
+REL-001,C-010,C-001,100,2018-05-14,
+REL-002,C-010,C-009,80,2016-02-01,
+REL-003,C-009,C-007,100,2021-01-11,
+REL-004,C-009,C-006,40,2020-01-10,
+REL-005,C-005,C-004,60,2016-08-01,
+REL-006,C-004,C-005,55,2019-03-25,

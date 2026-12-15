@@ -1,0 +1,8 @@
+record_id,parcel_id,owner_company_id,owner_name_as_recorded,valid_from,valid_to,recorded_date,deed_ref
+OWN-001,PE-1001,C-011,Ellery Tannery Works Inc.,1998-04-20,2018-06-01,1998-04-27,DB-1998-0412
+OWN-002,PE-1001,C-001,Tannery Row Holdings LLC,2018-06-01,,2018-06-08,DB-2018-0733
+OWN-003,PE-1002,C-002,"Harbour Pt. Holdings, L.L.C.",2014-10-15,,2014-10-21,DB-2014-1190
+OWN-004,PE-1003,C-003,Foundry Lane Owner LLC,2021-03-09,,2021-03-12,DB-2021-0288
+OWN-005,PE-1004,C-004,Gantry Avenue Partners LLC,2016-08-30,,2016-09-06,DB-2016-0951
+OWN-006,PE-1005,C-006,Millrace Court LLC,2020-01-17,,2020-01-23,DB-2020-0064
+OWN-007,PE-1006,C-007,Quayside Cold Storage LLC,2021-02-15,,2021-02-19,DB-2021-0197

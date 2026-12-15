@@ -1,0 +1,7 @@
+parcel_id,label,address,lot_area_sqft,building_area_sqft,existing_use,latitude,longitude
+PE-1001,Parcel A,18 Tannery Row,42000,31500,vacant workshop,39.30412,-76.61987
+PE-1002,Parcel B,40 Harbor Street,27500,38200,retail and offices,39.29876,-76.60834
+PE-1003,Parcel C,7 Foundry Lane,15800,12400,retail,39.31105,-76.62751
+PE-1004,Parcel D,210 Gantry Avenue,33600,21000,parking and storage,39.30088,-76.63412
+PE-1005,Parcel E,3 Millrace Court,12200,9800,offices,39.31547,-76.61203
+PE-1006,Parcel F,95 Signal Road,88000,64000,cold storage warehouse,39.29534,-76.64120

@@ -1,0 +1,3734 @@
+{
+  "778b70ec3b93f65a80500aeebbce8b9f61c57d8ce30b8ac7a5c61c97ac4c5b90": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:10.532Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "No, not for new projects. Under the historical CG-2 zoning, mixed use was allowed by right only from 2012-01-01 until 2019-07-01. Parcel A has been zoned LI-1 since 2019-07-01, where mixed use is prohibited as of 2026-12-01, and earlier permitted uses are not carried forward to new projects.",
+          "citations": [
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "zoning-disclosure-PE-1001/p1/2-effect-of-rezoning",
+              "quote": "Uses permitted under the earlier classification are not carried forward to new projects."
+            }
+          ]
+        },
+        {
+          "text": "Even apart from zoning, the Property Inspection Report dated 2026-08-19 says any residential occupancy of the building is barred until a vapor barrier and a sub-slab venting system are installed and tested. It also says neither measure had been installed as of that date.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "A vapor barrier and a sub-slab venting system must be installed and tested before any residential"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "As of the date of this report, neither measure has been installed."
+            }
+          ]
+        },
+        {
+          "text": "The Zoning Ordinance Extract dated 2026-01-15 says zoning permission does not replace environmental work that is needed before a building is occupied.",
+          "citations": [
+            {
+              "id": "ordinance-extract-2026/p3/8-change-of-district",
+              "quote": "Zoning permission does not remove a restriction in a recorded covenant, and it does not replace"
+            }
+          ]
+        },
+        {
+          "text": "The inspecting consultant describes the mitigation as its own recommendation, not a recorded restriction. The Property Inspection Report dated 2026-08-19 also says it found no recorded environmental covenant on the parcel.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/11-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/11-status-of-this-requirement",
+              "quote": "We found no recorded environmental"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": [
+        "A confirmation from the environmental regulator on the status of the vapor barrier and sub-slab venting requirement",
+        "Records showing whether the vapor barrier and sub-slab venting system were installed or tested after 2026-08-19"
+      ]
+    }
+  },
+  "5e680ae66d496886a66ffa6faae8cb5b9d9cb54c586d0b3c16de556632864fbf": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:13.399Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Evidence shows CG-2 mixed use allowed only 2012-01-01 to 2019-07-01, LI-1 since 2019-07-01 with mixed use prohibited as of 2026-12-01, and the disclosure says earlier uses are not carried forward, so the claim follows.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The report states residential occupancy requires the barrier and venting system to be installed and tested first, and that neither had been installed as of 2026-08-19; but it does not say occupancy is barred outright, it says the measures must be installed and tested first, and the claim's 'barred' wording overstates this.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 3,
+          "reason": "The ordinance extract says zoning permission does not replace environmental work needed before occupancy, matching the claim.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The report calls the mitigation a consultant recommendation and says no recorded environmental covenant was found, but the claim's 'not a recorded restriction' framing goes beyond the report, which says regulator confirmation was outside its scope.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 5,
+          "reason": "This gap names a regulator confirmation that would help, without stating any finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "This gap names post-report installation and testing records that would help, without stating any finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "5ea95ba082eb370aaa0b23d92fa3ef7d7bb88f42c13d366e087b59f0d9c2dccd": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:27.277Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "No, not for new projects. Parcel A's CG-2 zoning allowed mixed use by right only from 2012-01-01 until 2019-07-01, and since 2019-07-01 the LI-1 zoning prohibits it as of 2026-12-01, with earlier permitted uses not carried forward to new projects. Even if mixed use were allowed, residential occupancy would also need the vapor mitigation installed and tested first.",
+          "citations": [
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "zoning-disclosure-PE-1001/p1/2-effect-of-rezoning",
+              "quote": "Uses permitted under the earlier classification are not carried forward to new projects."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "must be installed and tested before any residential"
+            }
+          ]
+        },
+        {
+          "text": "The Property Inspection Report dated 2026-08-19 says a vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building. It does not say that residential occupancy is barred outright.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "must be installed and tested before any residential"
+            }
+          ]
+        },
+        {
+          "text": "As of the Property Inspection Report dated 2026-08-19, neither the vapor barrier nor the sub-slab venting system had been installed. That report does not say whether they were installed or tested after that date.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "As of the date of this report, neither measure has been installed."
+            }
+          ]
+        },
+        {
+          "text": "The Property Inspection Report dated 2026-08-19 calls the mitigation a recommendation of the inspecting consultant and found no recorded environmental covenant on the parcel. It says confirmation from the environmental regulator was outside its scope, so the regulator's position is not shown.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/11-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/11-status-of-this-requirement",
+              "quote": "We found no recorded environmental"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/11-status-of-this-requirement",
+              "quote": "Confirmation from the environmental regulator was outside our scope."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": [
+        "An environmental regulator's confirmation of the status of the vapor barrier and sub-slab venting requirement",
+        "Installation and testing records for the vapor barrier and sub-slab venting system dated after 2026-08-19"
+      ]
+    }
+  },
+  "a7bb510ecdaa46a5fbb353ee9847aba5655c3e9ea889c285f0540581267cb273": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:32.676Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "LI-1 prohibits mixed use as of 2026-12-01, CG-2 allowed it only 2012-01-01 to 2019-07-01, earlier uses are not carried forward, and the inspection's vapor mitigation is required before residential occupancy, so every part follows from the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The inspection report says the mitigation must be installed and tested before any residential occupancy, which is a conditional requirement and does not bar occupancy outright.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The report states that as of its date neither measure had been installed and says nothing about later installation or testing.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The report calls the mitigation a consultant's recommendation, found no recorded environmental covenant, and states that regulator confirmation was outside its scope.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "Requesting an environmental regulator's confirmation of the requirement's status names a helpful document and states no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "Requesting installation and testing records dated after 2026-08-19 names a helpful document and states no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "b98f2979bdff47455dfec87937502e7d0807a9da45de2ef44b293fed8b095876": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:36.874Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Tannery Row Holdings LLC owns Parcel A (PE-1001) as of 2026-12-01, a registry record dating from 2018-06-01. Larkspur Capital Partners LP controls that owner because it owns 100% of Tannery Row Holdings LLC.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-001:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "control:C-001:2026-12-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": []
+    }
+  },
+  "973fdd77487d9a6c6a5b911b28cd27ac9541abfff24c171d880ab52f1180f1d4": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:38.501Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Evidence states the registry records Tannery Row Holdings LLC as owner of PE-1001 since 2018-06-01 as of 2026-12-01, and that Larkspur owns 100% of it, so both parts follow.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "359198cd475917d0c07c705b2cb163da5f999523d5a9118533e267178c038157": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:42.927Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "As of 2019-06-30, Parcel A (PE-1001) was zoned CG-2 General Commercial, and as of 2019-07-01 it was zoned LI-1 Light Industrial under ordinance ORD-2019-27.",
+          "citations": [
+            {
+              "id": "zoning:PE-1001:CG-2:2019-06-30",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2019-07-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": []
+    }
+  },
+  "daf39846d2196b522fa1f05e3f8a9662eccf233b9a14902b5e7159bdcbbc729c": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:44.336Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Both zoning records match the claim: CG-2 as of 2019-06-30 and LI-1 from 2019-07-01 under ORD-2019-27 for Parcel A (PE-1001).",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "f7526ec829782c0254f18003c4564c2282f334c8cc1b48b04e5753c0f870b612": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:56.293Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Only partly: the owner's statement that no liens are recorded against the owner or any affiliated company is contradicted for affiliates, because LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15, and Quayside is an affiliate of the owner as of 2026-12-01. For the owner itself, the registry finds no active lien as of 2026-12-01.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1001/p2/3-owner-statement",
+              "quote": "The owner, Tannery Row Holdings LLC, states that no liens are recorded against the owner or any"
+            },
+            {
+              "id": "lien:LIEN-001:PE-1001:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "liens:PE-1001:none:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The statement comes from the owner, Tannery Row Holdings LLC, in the Municipal Zoning Disclosure dated 2026-09-30, and the Planning Office has not verified it.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1001/p2/3-owner-statement",
+              "quote": "The Planning Office has not verified the owner statement."
+            }
+          ]
+        },
+        {
+          "text": "LIEN-001 is not a claim on Parcel A (PE-1001) because it is secured by Parcel F (PE-1006), and it reaches the owner only through common control by Larkspur Capital Partners LP.",
+          "citations": [
+            {
+              "id": "lien:LIEN-001:PE-1001:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "control:C-001:2026-12-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": []
+    }
+  },
+  "594a43de363bb4d569f6bacdd985f50e275ed8a8424c267bb56efc6bf15de1af": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:45:58.640Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The owner's no-liens statement is contradicted for affiliates by LIEN-001 (active $4.2M mortgage on Quayside, an affiliate), while the registry finds no active lien on the owner itself, so the claim is a partial correction that the evidence supports.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The evidence states the owner Tannery Row Holdings LLC made the statement in the disclosure dated 2026-09-30 and that the Planning Office has not verified it.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The lien evidence says it is secured by Parcel F (PE-1006), not Parcel A, and reaches the owner only via affiliate common control by Larkspur.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "00bbd3b2ba0cff55921489969529faba48831d3c94fcf5f94b76855a0c3a99d6": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:46:14.973Z",
+    "value": {
+      "status": "conflict",
+      "claims": [
+        {
+          "text": "The sources disagree, and the conflict is unresolved, so the evidence cannot settle whether Parcel B can be redeveloped as standalone apartments. Under the registry's CG-2 General Commercial zoning, multifamily residential is prohibited, so the answer is no; under the Municipal Zoning Disclosure's MX-3 Mixed Use district, it is allowed by right, so the answer is yes.",
+          "citations": [
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1002:multifamily_residential:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "claim:zoning-disclosure-PE-1002/p1/zoning-1",
+              "quote": null
+            },
+            {
+              "id": "district:MX-3:multifamily_residential:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The Zoning Ordinance Extract dated 2026-01-15 defines standalone apartments as multifamily residential, a use separate from mixed use, and says permission for one is not permission for the other.",
+          "citations": [
+            {
+              "id": "ordinance-extract-2026/p1/2-definitions",
+              "quote": "Standalone apartments are a separate use, called multifamily residential."
+            }
+          ]
+        },
+        {
+          "text": "The Municipal Zoning Disclosure dated 2026-07-14 says the ordinance reference for its MX-3 classification was not available when it was prepared, so the basis for that zoning is not shown in it.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1002/p1/1-zoning-status",
+              "quote": "The ordinance reference for this classification was not available when this disclosure was prepared."
+            }
+          ]
+        },
+        {
+          "text": "The registry says the CG-2 zoning has applied to Parcel B since 2010-01-01 under ordinance ORD-2009-40.",
+          "citations": [
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "If the parcel is redeveloped, the inspection consultant recommends that the second-floor vinyl tile be removed by a licensed contractor before demolition or renovation of the second floor. This is a consultant's recommendation, not a recorded restriction, and the Property Inspection Report dated 2026-04-22 does not say the tile has been removed.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/7-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": [
+        "The ordinance adopting the MX-3 classification for Parcel B",
+        "A public authority's statement on whether a removal order or permit applies to the tile",
+        "A recorded covenant or title record for Parcel B"
+      ]
+    }
+  },
+  "2881e13a79dca42f72989a59ba41ba5b3b7a38203fdbd2b41cd2b3facb14b97e": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:46:22.563Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The registry says CG-2 prohibits multifamily and the disclosure says MX-3 allows it by right, so the conflict is real; the evidence contains no resolution.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The ordinance extract defines standalone apartments as a separate multifamily use and states that permission for one is not permission for the other.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The disclosure states that the ordinance reference for the MX-3 classification was not available when it was prepared.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The registry states CG-2 has applied to Parcel B since 2010-01-01 under ORD-2009-40.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The report calls the requirement a consultant recommendation and does not say the tile was removed, but it does not state that no recorded restriction exists, and it says the consultant did not ask any public authority whether a removal order or permit applies.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 6,
+          "reason": "This names a document that would help (the ordinance adopting the MX-3 classification) and makes no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "This names a statement from a public authority that would help and makes no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 8,
+          "reason": "This names a recorded covenant or title record that would help and makes no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "b8a86fbbad42e9c735dd3eb5068ee5ed7c6eeaed09793f23f4d93adfb3064e71": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:46:45.908Z",
+    "value": {
+      "status": "conflict",
+      "claims": [
+        {
+          "text": "The sources disagree, so the evidence cannot settle this. Under the registry's CG-2 General Commercial zoning, standalone apartments (multifamily residential) are prohibited, so the answer is no; under the Municipal Zoning Disclosure's MX-3 Mixed Use district, multifamily residential is allowed by right, so the answer is yes.",
+          "citations": [
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1002:multifamily_residential:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "claim:zoning-disclosure-PE-1002/p1/zoning-1",
+              "quote": null
+            },
+            {
+              "id": "district:MX-3:multifamily_residential:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "ordinance-extract-2026/p1/2-definitions",
+              "quote": "Standalone apartments are a separate use, called multifamily residential."
+            }
+          ]
+        },
+        {
+          "text": "The Zoning Ordinance Extract dated 2026-01-15 defines standalone apartments as multifamily residential, a separate use from mixed use.",
+          "citations": [
+            {
+              "id": "ordinance-extract-2026/p1/2-definitions",
+              "quote": "Standalone apartments are a separate use, called multifamily residential."
+            }
+          ]
+        },
+        {
+          "text": "The Municipal Zoning Disclosure dated 2026-07-14 says the ordinance reference for its MX-3 classification was not available when it was prepared, so the basis for that zoning is not shown in it.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1002/p1/1-zoning-status",
+              "quote": "The ordinance reference for this classification was not available when this disclosure was prepared."
+            }
+          ]
+        },
+        {
+          "text": "The registry says Parcel B has been zoned CG-2 General Commercial since 2010-01-01 under ordinance ORD-2009-40.",
+          "citations": [
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "If redevelopment involves demolition or renovation of the second floor, the Property Inspection Report dated 2026-04-22 says the vinyl tile must first be removed by a licensed contractor. That report calls this a recommendation of the inspecting consultant, and it does not say the tile has been removed.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/7-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": [
+        "The ordinance adopting the MX-3 classification for Parcel B",
+        "A public authority's statement on whether a removal order or permit applies to the tile",
+        "A recorded covenant or title record for Parcel B"
+      ]
+    }
+  },
+  "bdc04194b3ad579cd4cabd34905019e9327e772dbbafe7770058c8921c733b9a": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:46:52.962Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The sources do conflict: the registry's CG-2 rule prohibits multifamily residential, the MX-3 rule allows it, and the disclosure places Parcel B in MX-3, so the conflict is real and the conclusion that the evidence cannot settle it follows.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The Zoning Ordinance Extract's definitions section states that standalone apartments are a separate use called multifamily residential.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The disclosure states that the ordinance reference for the MX-3 classification was not available when prepared, so its basis is not shown.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The registry entry states CG-2 zoning since 2010-01-01 under ordinance ORD-2009-40.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The inspection report calls the removal requirement a consultant's recommendation and says intact tile can stay, and nothing in the evidence says the tile has been removed.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "Naming the ordinance adopting the MX-3 classification is a request for a helpful document and makes no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "Naming a public authority's statement on whether a removal order or permit applies is a request for a helpful document and makes no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 8,
+          "reason": "Naming a recorded covenant or title record for Parcel B is a request for a helpful document and makes no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "697b1075a5e5d34d9ca4b8608176c2b75aa336db6c41499f457ddc7b1fea6924": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:46:58.599Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "As of 2026-12-01, LIEN-002 is an active $2,750,000 mortgage held by Saltmarsh Credit Union, recorded 2022-09-30 against Harbor Point Holdings LLC, the owner of Parcel B, and secured by Parcel B.",
+          "citations": [
+            {
+              "id": "lien:LIEN-002:PE-1002:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1002:C-002:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "LIEN-004, a $185,000 judgment held by Ellery Glazing Ltd. and recorded 2025-01-14, is against \"Harbour Point Holdings\", a name that resembles the owner's but is only a possible match by name and is not confirmed; it needs review.",
+          "citations": [
+            {
+              "id": "lien:LIEN-004:PE-1002:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1002:C-002:2026-12-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": []
+    }
+  },
+  "1ec8ccb859e39c33e391956e75fc76bf7246e5572a558061771362991a80fe98": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:47:00.462Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Evidence states LIEN-002 is an active $2,750,000 mortgage held by Saltmarsh Credit Union against Harbor Point Holdings LLC, recorded 2022-09-30, secured by Parcel B, and the registry records that LLC as owner.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "Evidence confirms LIEN-004 is a $185,000 judgment held by Ellery Glazing Ltd., recorded 2025-01-14, against \"Harbour Point Holdings\", described as a name-only possible match that is not confirmed and needs review.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "2add86b06ae10fae5b6d824a81ae46171df0b1124745d9fcd950b2552753c8eb": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:47:18.805Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Parcel D has one active lien: LIEN-006, a $128,400 tax lien held by City of Port Ellery against Gantry Avenue Partners LLC, the owner of the parcel, recorded 2025-11-03 and secured by Parcel D.",
+          "citations": [
+            {
+              "id": "lien:LIEN-006:PE-1004:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1004:C-004:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The Property Inspection Report dated 2026-06-03 found a buried steel tank near the north fence, with contents and condition unknown, and no other buried tank in the area surveyed.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p4/5-findings",
+              "quote": "The survey identified a buried steel tank near the north fence."
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p4/finding-3",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The survey log places the tank beneath newer asphalt at the north fence, about 0.9 meters deep.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p3/4-survey-log",
+              "quote": "T-1 | North fence, beneath newer asphalt | 0.9 meters"
+            }
+          ]
+        },
+        {
+          "text": "The inspection report requires the tank to be emptied and removed, and the surrounding soil tested, before excavation on the northern half of the parcel. The report does not say whether this work has been done.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p5/8-required-mitigation",
+              "quote": "The tank must be emptied, removed and the surrounding soil tested before excavation on the"
+            }
+          ]
+        },
+        {
+          "text": "The mitigation is a consultant's recommendation from Coldwell Field Surveys, not an order of the Ellery Bay Environmental Office. The Office's guidance says a measure becomes binding only when the Office orders it or a recorded covenant includes it, and the supplied evidence shows neither.",
+          "citations": [
+            {
+              "id": "guidance-vapor-intrusion-2024/p3/5-recommendations-orders-and-covenants",
+              "quote": "A recommendation in a consultant's report is not an order of this Office."
+            }
+          ]
+        },
+        {
+          "text": "The survey may have missed objects deeper than about 2.5 meters, and parked-vehicle bays were not surveyed. The report also did not search land records, liens or title.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p6/11-limitations",
+              "quote": "Parked vehicles covered about a tenth of the survey area. Those bays were not surveyed."
+            },
+            {
+              "id": "inspection-PE-1004-2026/p6/11-limitations",
+              "quote": "We did not search land records, liens or title,"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": [
+        "A record showing whether the tank has been emptied and removed",
+        "A soil test report for the soil around the tank",
+        "An Ellery Bay Environmental Office order or recorded covenant for the tank work"
+      ]
+    }
+  },
+  "8f4a0485595f4529094dc7bf1ee0ce3c3d86ffd82d61470e4ed6e2b7c20fdc5a": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:47:22.817Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Key fact states LIEN-006 is an active $128,400 tax lien by City of Port Ellery against Gantry Avenue Partners LLC, recorded 2025-11-03, secured by Parcel D, with the debtor as owner; 'one active lien' is not explicitly stated, so only part is directly confirmed.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 2,
+          "reason": "Findings page states a buried steel tank near the north fence with unknown contents and condition, and no other buried tank identified in the area surveyed.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "Survey log T-1 places the tank at north fence beneath newer asphalt at 0.9 meters depth.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "Report section 8 requires emptying, removal and soil testing before excavation on the northern half; it does not record whether the work was done, so the second sentence is consistent with the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "Guidance memo says a consultant's recommendation is not an Office order and binds only when the Office orders it or a recorded covenant includes it; the evidence supplied contains no order or covenant, but the memo itself does not confirm that none exists, so 'shows neither' goes beyond the supplied documents.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 6,
+          "reason": "Limitations section states objects deeper than about 2.5 meters may have been missed, parked-vehicle bays were not surveyed, and land records, liens or title were not searched.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "Gap names a record that would show whether the tank was emptied and removed, without stating any finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 8,
+          "reason": "Gap names a soil test report that would help, without stating any finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 9,
+          "reason": "Gap names an Office order or recorded covenant for the tank work, a document that would help without asserting that none exists.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "799da9857b36b790ae6a4d870d82b337615a1e3ce845789d013508e5105a5a78": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:47:44.794Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "As of 2026-12-01, Parcel D has an active $128,400 tax lien, LIEN-006, held by City of Port Ellery against Gantry Avenue Partners LLC, the parcel's owner. It was recorded 2025-11-03 and is secured by Parcel D.",
+          "citations": [
+            {
+              "id": "lien:LIEN-006:PE-1004:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1004:C-004:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The Property Inspection Report dated 2026-06-03, by Coldwell Field Surveys, reports a buried steel tank near the north fence of Parcel D, and its contents and condition are unknown.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p4/5-findings",
+              "quote": "The survey identified a buried steel tank near the north fence."
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p4/finding-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The survey log places the tank beneath newer asphalt, about 0.9 meters deep, and the same report says no other buried tank was identified in the area surveyed.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p3/4-survey-log",
+              "quote": "T-1 | North fence, beneath newer asphalt | 0.9 meters | Strong | Cylindrical steel tank"
+            },
+            {
+              "id": "inspection-PE-1004-2026/p4/5-findings",
+              "quote": "No other buried tank was identified in the area surveyed."
+            }
+          ]
+        },
+        {
+          "text": "The survey may not have detected objects deeper than about 2.5 meters, and the parked-vehicle bays were not surveyed, so the survey does not rule out other buried items in those places.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p6/11-limitations",
+              "quote": "deeper than about 2.5 meters may have been missed."
+            },
+            {
+              "id": "inspection-PE-1004-2026/p6/11-limitations",
+              "quote": "Parked vehicles covered about a tenth of the survey area. Those bays were not surveyed."
+            }
+          ]
+        },
+        {
+          "text": "The Property Inspection Report requires that the tank be emptied and removed, and the surrounding soil tested, before excavation on the northern half of Parcel D. The report does not say whether this work has been done.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p5/8-required-mitigation",
+              "quote": "The tank must be emptied, removed and the surrounding soil tested before"
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p5/mitigation-1",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The mitigation is a consultant's recommendation from Coldwell Field Surveys, not an order of the Ellery Bay Environmental Office. Under that Office's guidance it becomes binding only when the Office orders it or it is written into a recorded covenant, and the Office's general guidance memo does not identify any order for this tank.",
+          "citations": [
+            {
+              "id": "guidance-vapor-intrusion-2024/p3/5-recommendations-orders-and-covenants",
+              "quote": "A recommendation in a consultant's report is not an order of this Office."
+            },
+            {
+              "id": "guidance-vapor-intrusion-2024/p3/5-recommendations-orders-and-covenants",
+              "quote": "binding when the Office orders it, or when it is written into a recorded covenant."
+            },
+            {
+              "id": "guidance-vapor-intrusion-2024/p1/1-purpose",
+              "quote": "It is general guidance."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": [
+        "A record showing whether the tank has been emptied and removed",
+        "A soil test report for the soil around the tank",
+        "An Ellery Bay Environmental Office order or recorded covenant for the tank work"
+      ]
+    }
+  },
+  "0ab5dc0034b7c3bd5f8c214bd8bc96c0538d42fa8a7101688c778a11b499ad7e": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:47:48.318Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Evidence states LIEN-006 is an active $128,400 tax lien by City of Port Ellery against Gantry Avenue Partners LLC, recorded 2025-11-03, secured by Parcel D, with the debtor as owner.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "Findings page reports the buried steel tank near the north fence with unknown contents and condition, issued by Coldwell Field Surveys on 2026-06-03.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "Survey log places T-1 beneath newer asphalt at 0.9 meters, and the findings state no other buried tank was identified in the area surveyed.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "Limitations section says objects deeper than about 2.5 meters may have been missed and parked-vehicle bays were not surveyed.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "Required mitigation text supports the requirement; the report's silence on completion is shown by the claim's own note, though the evidence does not itself confirm the work is not done, and the claim's phrasing that the report does not say is consistent with the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "Guidance memo says a consultant recommendation is not an Office order and becomes binding only by Office order or recorded covenant, but the memo does not itself identify any order for this tank; it is general guidance naming no property, so the claim that no order exists for this tank is not established by the memo's wording beyond general guidance.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 7,
+          "reason": "Gap names a record that would show whether the tank was emptied and removed, without stating a finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 8,
+          "reason": "Gap names a soil test report that would help, without stating any finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 9,
+          "reason": "Gap names an Office order or recorded covenant as a useful document, without asserting that none exists.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "c11ba74ac8f9f980b3f6f771e8eedc0d3147cd13f6dc26ddb38ccc0559d8d234": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:47:57.284Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The 2026 inspection of Parcel A (PE-1001) found trichloroethylene vapor in three of four soil gas probes at concentrations above the residential screening level used for the report, but the same three results were below the commercial screening level.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-2",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "The same three results were below the commercial screening level used for this report."
+            }
+          ]
+        },
+        {
+          "text": "The probe nearest the street frontage did not detect trichloroethylene.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-3",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "The probe nearest the street frontage did not detect trichloroethylene."
+            }
+          ]
+        },
+        {
+          "text": "The 2017 inspection by Brackwater Environmental Services was a visual walk-through with no soil, groundwater or soil gas samples, so it gives no soil gas results.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2017/p1/1-scope",
+              "quote": "Walk-through inspection of the workshop at 18 Tannery Row, parcel PE-1001."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": []
+    }
+  },
+  "94746c76fbc5088b45dc785148b82508d6c67e82b398642e744b19ce865d5de9": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:48:01.374Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The page 5 findings state three of four probes were above the residential screening level and the same three were below the commercial level, matching the claim.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The page 5 finding explicitly says the probe nearest the street frontage did not detect trichloroethylene.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The 2017 scope states it was a walk-through with no soil, groundwater or soil gas samples collected, so it gives no soil gas results.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "eabbfaace12164f9808ac239c0840bad0058b675523cd813b7276f6cc0a607f6": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:48:37.208Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Three inspection reports call for work before occupation, renovation or excavation: PE-1001 (before any residential occupancy), PE-1002 (before demolition or renovation of the second floor) and PE-1004 (before excavation on the northern half). None of the three reports says that this work is complete.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p5/mitigation-1",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2026-08-19 PE-1001 report says the vapor barrier and sub-slab venting must be installed and tested before any residential occupancy, and that neither had been installed when it was written. It also says the results alone do not call for a vapor barrier if the building is used only for commercial purposes.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/12-other-uses-of-the-building",
+              "quote": "The results do not by themselves call for a vapor barrier if the building is used only for commercial"
+            }
+          ]
+        },
+        {
+          "text": "The 2026-04-22 PE-1002 report confirms asbestos in second-floor vinyl tile and requires the tile to be removed by a licensed contractor before demolition or renovation of the second floor. The report does not say plainly whether that removal is complete.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2026-06-03 PE-1004 report requires the buried steel tank to be emptied and removed, and the surrounding soil tested, before excavation on the northern half of the parcel. The tank's contents and condition are unknown, and the report does not say plainly whether that work is complete.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1004-2026/p5/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p4/finding-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The Ellery Bay guidance says a consultant's recommendation is not an order of the Office and becomes binding only when the Office orders it or when it is written into a recorded covenant.",
+          "citations": [
+            {
+              "id": "guidance-vapor-intrusion-2024/p3/5-recommendations-orders-and-covenants",
+              "quote": "A recommendation in a consultant's report is not an order of this Office."
+            }
+          ]
+        },
+        {
+          "text": "The PE-1003 report dated 2025-10-08 says no mitigation is required, and the PE-1006 report dated 2025-03-27 says no further construction is required and asks only for the cap to be inspected once a year. Neither calls for work before occupation, renovation or excavation.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1003-2025/p1/finding-2",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1006-2025/p5/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1006-2025/p5/mitigation-1",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": [
+        "An inspection report for Parcel E (PE-1005)",
+        "Any Office order or recorded covenant that makes the PE-1001, PE-1002 or PE-1004 measures binding",
+        "Records showing whether the PE-1002 tile removal or the PE-1004 tank removal has been done"
+      ]
+    }
+  },
+  "35922f251de8045a2de5e5b9e40cca5355b9067f3391308f9f7f566c65210fd1": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:48:41.129Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Each of the three reports carries a mitigation requirement tied to occupation, renovation or excavation, and none is stated as complete in the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The PE-1001 evidence supports the installation requirement and that neither measure was installed, but the commercial-use point is from page 6 section 12 saying results do not by themselves call for a barrier if used only commercially, which is consistent with the claim's wording.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The evidence confirms asbestos in second-floor tile and the removal requirement before demolition or renovation, and the report does not say removal is complete.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The evidence states the tank must be emptied, removed and soil tested before excavation, that contents and condition are unknown, and the report does not say whether the work is complete.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The guidance says a consultant's recommendation is not an Office order and a measure becomes binding when the Office orders it or it is written into a recorded covenant.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "The PE-1003 finding says no mitigation is required, and the PE-1006 report says no further construction is required and only asks for an annual cap inspection, so neither calls for work before occupation, renovation or excavation.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "Naming an inspection report for Parcel E (PE-1005) as a missing document is a request for a record, not a finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 8,
+          "reason": "Naming an Office order or recorded covenant that would make the measures binding is a request for a record, not a finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 9,
+          "reason": "Asking for records showing whether the tile and tank removals have been done names a useful record and states no finding that the work is undone.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "071b72b67badd8be438f2d8bb73325f50615efea0da36bd569f63e70f3a2137d": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:48:51.554Z",
+    "value": {
+      "status": "insufficient_evidence",
+      "claims": [
+        {
+          "text": "The evidence does not give a measured trichloroethylene concentration beneath Parcel A. The 2026 Property Inspection Report states only whether each result was above or below a screening level.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p5/8-laboratory-data",
+              "quote": "This report states only whether each result was above or below a screening level."
+            }
+          ]
+        },
+        {
+          "text": "The 2026 report says trichloroethylene was detected in three of four soil gas probes at levels above the residential screening level, and that the same three results were below the commercial screening level.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The laboratory values are said to be in a separate laboratory report, NSA-LAB-26-118, which was not supplied with the 2026 report.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p5/8-laboratory-data",
+              "quote": "Laboratory values are in a separate laboratory report, reference NSA-LAB-26-118, which was not"
+            }
+          ]
+        },
+        {
+          "text": "The field detector readings in the 2026 report measure total vapor from all compounds together, not trichloroethylene, and the report says they are not trichloroethylene concentrations.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p4/6-sampling-log",
+              "quote": "The field readings are not trichloroethylene concentrations and must not be compared with a"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p3/5-methods/2",
+              "quote": "cannot identify trichloroethylene."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": [
+        "Laboratory report NSA-LAB-26-118 containing the measured trichloroethylene values for the soil gas probes"
+      ]
+    }
+  },
+  "ea3e682e6e1bc23d6e0cc4eecbb6ba6927def8c2bc3da694604d73ce3be1db81": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:48:56.210Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Section 8 states the report gives only above/below screening results and no measured concentrations, so no measured TCE value is given.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "Page 5 findings state three of four probes were above the residential screening level and the same three were below the commercial level.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "Section 8 says laboratory values are in separate report NSA-LAB-26-118, which was not supplied with the document.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "Page 4 and page 3 say the field readings are total vapor from all compounds, cannot identify TCE, and are not TCE concentrations.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "It names a document that would help (laboratory report NSA-LAB-26-118) and does not state a finding beyond what section 8 says is in that report.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "15f992630fdc6df51d58805e4527e4c62901529d40fc6c20e59857d59adda88e": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:49:09.592Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Yes for most of the ownership period: from 2012-01-01 through 2018-05-31, mixed use was allowed by right under CG-2 zoning. From 2004-03-01 to 2012-01-01 it was conditional and needed a specific approval, and whether it was allowed from 1998-04-20 to 2004-03-01 cannot be determined because no zoning district is recorded for that date.",
+          "citations": [
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:CG-2:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:none:1998-04-20",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "Ellery Tannery Works Inc. is recorded as the owner of Parcel A from 1998-04-20 until 2018-06-01, and the company registry lists it as dissolved.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-011:1998-04-20",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1001:C-011:2018-05-31",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": [
+        "A zoning record for Parcel A covering 1998-04-20 to 2004-03-01",
+        "Any record of a mixed-use approval or permit for Parcel A during the 2004-03-01 to 2012-01-01 period when mixed use was conditional"
+      ]
+    }
+  },
+  "18ceb2e30eebef3e54b70f90550128637f4750f77d280a860957ccfd32baea7f": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:49:13.464Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence supports allowed-by-right from 2012 through 2018-05-31 and conditional status from 2004 to 2012, but the key fact only says the 1998-04-20 date is undeterminable, not the whole 1998 to 2004 span the claim covers.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 2,
+          "reason": "Both owner records state Ellery Tannery Works Inc. owned Parcel A from 1998-04-20 until 2018-06-01 and that the company registry lists it as dissolved.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The gap only names a zoning record for 1998-04-20 to 2004-03-01 that would help, without stating any finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The gap only names a permit or approval record for the conditional period that would help, without stating any finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "51f3dd23ccc7244362d8f71525e1ed0c435facb7d663fa4da7126587dc5651c1": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:49:32.897Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Yes, from 2012-01-01 through 2018-05-31 mixed use was allowed by right under the CG-2 zoning, so a mixed-use project could have been built then while the company owned the site. From 2004-03-01 to 2012-01-01 it needed a specific approval, and for 1998-04-20 to 2004-03-01 the records cannot settle it.",
+          "citations": [
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:CG-2:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:none:1998-04-20",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1001:C-011:2018-05-31",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "Ellery Tannery Works Inc. is recorded as the owner of Parcel A from 1998-04-20 until 2018-06-01, and the company registry lists it as dissolved.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-011:1998-04-20",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1001:C-011:2018-05-31",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "From 2004-03-01 until 2012-01-01 under CG-2 zoning, mixed use was conditional and needed a specific approval.",
+          "citations": [
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The zoning records give no zoning district for Parcel A as of 1998-04-20 and do not show the district for 1998-04-20 to 2004-03-01, so whether mixed use was allowed in that period cannot be determined.",
+          "citations": [
+            {
+              "id": "permission:PE-1001:mixed_use:none:1998-04-20",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:none:1998-04-20",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": [
+        "A zoning record for Parcel A covering 1998-04-20 to 2004-03-01",
+        "A building permit or mixed-use approval record for Parcel A during 2004-03-01 to 2012-01-01",
+        "A construction or permit record showing whether a mixed-use project was actually built on Parcel A while Ellery Tannery Works Inc. owned it"
+      ]
+    }
+  },
+  "95d41c2fc7eaa5fe2fd4aabf1f1688c7b3c070ffb15ea3ed932b6f797c6efe6d": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:49:39.128Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The 2012-2018 by-right permission, the 2004-2012 conditional rule, the company's ownership through 2018-06-01, and the undetermined 1998-2004 period all match the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "Both owner records state Ellery Tannery Works Inc. owned Parcel A from 1998-04-20 to 2018-06-01 and that the company registry lists it as dissolved.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The historical record states that under CG-2 from 2004-03-01 to 2012-01-01 mixed use was conditional and needed a specific approval.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The key fact and zoning record say no district is recorded for 1998-04-20, and no record in the evidence covers the 1998-2004 district, so the undetermined status follows.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "This only names a zoning record that would help and states no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "This only names a permit or approval record that would help and states no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "This only names a construction or permit record that would help and states no finding about whether a project was built.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "c0970b7cfd3053b047b67239017919ad54a3e1b17dc7a4bbea78ed1fc5c9e049": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:49:49.463Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "No, the evidence does not show that the asbestos at Parcel B has been dealt with. Asbestos was confirmed in second-floor vinyl tile, and the consultant's report requires its removal by a licensed contractor before second-floor demolition or renovation, but no document supplied shows that removal has been done.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/5-findings",
+              "quote": "Asbestos was confirmed in second-floor vinyl tile."
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor before demolition or renovation of the second"
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The Property Inspection Report dated 2026-04-22 does not say the tile was removed. It treats removal as required work, and it states that the area of affected tile was not measured.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor before demolition or renovation of the second"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p6/10-limitations",
+              "quote": "The area of affected tile was not measured. The plan supplied by the owner suggests that it covers"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": [
+        "A record of removal of the second-floor vinyl tile at Parcel B, such as a contractor completion or clearance report",
+        "An inspection or report dated after 2026-04-22 confirming the status of the second-floor tile"
+      ]
+    }
+  },
+  "12a5c0c36ee055c290cc9fca694883fd07a7d5824d43381e3855b5a90c421417": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-haiku-5.5",
+    "recordedAt": "2026-12-14T11:49:53.149Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence confirms asbestos in second-floor tile and requires licensed removal before work, and no supplied document shows removal was done.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The report lists removal as required work without saying it was done, and section 10 states the affected tile area was not measured.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "This gap only asks for a removal completion or clearance record and states no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "This gap only asks for a later inspection or report and states no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "215dc240d64d10408f48c1fd5d13017a924ffb8b06085c097362ae16046d84cf": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:50:26.846Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "No. Parcel A's historical CG-2 General Commercial zoning allowed mixed use (conditional from 2004-03-01, by right from 2012-01-01), but since 2019-07-01 the parcel is zoned LI-1 Light Industrial, where mixed use is prohibited, and earlier uses are not carried forward to new projects. Because zoning already prohibits mixed use, the vapor mitigation does not change the answer, and the City's ordinance extract says zoning permission would not replace environmental work needed before occupancy in any case.",
+          "citations": [
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "zoning-disclosure-PE-1001/p1/2-effect-of-rezoning",
+              "quote": "Uses permitted under the earlier classification are not carried forward to new projects."
+            },
+            {
+              "id": "ordinance-extract-2026/p3/8-change-of-district",
+              "quote": "it does not replace\nenvironmental work that is needed before a building is occupied"
+            }
+          ]
+        },
+        {
+          "text": "The City of Port Ellery Planning Office's zoning disclosure states that no nonconforming use is registered for the parcel, so the former CG-2 mixed-use permission does not survive as a nonconforming use.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1001/p1/2-effect-of-rezoning",
+              "quote": "No\nnonconforming use is registered for this parcel."
+            }
+          ]
+        },
+        {
+          "text": "The Northgate Site Assessment report dated 2026-08-19 says a vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy, and that neither had been installed as of that report's date.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "A vapor barrier and a sub-slab venting system must be installed and tested before any residential"
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "This mitigation requirement is a recommendation of the inspecting consultant. The 2026-08-19 report found no recorded environmental covenant on the parcel, and confirmation from the environmental regulator was outside its scope.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/11-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant. We found no recorded environmental\ncovenant on the parcel."
+            }
+          ]
+        },
+        {
+          "text": "The 2026-08-19 report detected trichloroethylene vapor in three of four soil gas probes above the residential screening level, though those results were below the commercial screening level.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "Trichloroethylene vapor was detected in three of four soil gas probes at concentrations above the\nresidential screening level"
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2017-09-12 Brackwater Environmental Services report recommended no mitigation based only on a visual inspection, and the Ellery Bay Environmental Office's 2024 guidance memo states that a visual inspection cannot rule out vapor intrusion.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2017/p1/2-findings",
+              "quote": "No environmental mitigation is recommended on the basis of this visual inspection."
+            },
+            {
+              "id": "guidance-vapor-intrusion-2024/p1/2-when-sampling-is-needed",
+              "quote": "A visual inspection cannot rule out vapor intrusion."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        3
+      ],
+      "missing": []
+    }
+  },
+  "205f7273d4aa83dcfab890f0dcee4b1815111a066de4744f89313e871e064fb9": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:50:32.924Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence shows conditional and then by-right CG-2 history, LI-1 zoning since 2019-07-01 with mixed use prohibited, no carry-forward of earlier uses, and that zoning does not replace pre-occupancy environmental work.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The report issued by Northgate Site Assessment on 2026-08-19 states the vapor barrier and venting requirement and that neither measure had been installed.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "Section 11 of the report states exactly these three points.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The page 5 findings state that three of four probes were above the residential level and below the commercial level.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "The 2017 report based its no-mitigation finding on a visual inspection, and the 2024 memo states that a visual inspection cannot rule out vapor intrusion.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "b4faaeb0301cceefd2716d06b1a0ddf04066107ff95bc659840e3055d4f5cea8": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:50:56.571Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "No. Parcel A's historical CG-2 General Commercial zoning allowed mixed use (conditional from 2004-03-01, by right from 2012-01-01), but since 2019-07-01 the parcel has been zoned LI-1 Light Industrial, where mixed use is prohibited, and earlier uses are not carried forward to new projects. Because zoning already prohibits mixed use, the vapor mitigation does not change the answer, and the City's ordinance extract says zoning permission would not replace environmental work needed before occupancy in any case.",
+          "citations": [
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "zoning-disclosure-PE-1001/p1/2-effect-of-rezoning",
+              "quote": "Uses permitted under the earlier classification are not carried forward to new projects."
+            },
+            {
+              "id": "ordinance-extract-2026/p3/8-change-of-district",
+              "quote": "it does not replace\nenvironmental work that is needed before a building is occupied"
+            }
+          ]
+        },
+        {
+          "text": "The City of Port Ellery Planning Office's zoning disclosure states that the parcel was previously in the CG-2 General Commercial district and that no nonconforming use is registered for the parcel, so the former mixed-use permission does not survive as a nonconforming use.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1001/p1/1-zoning-status",
+              "quote": "The parcel was previously in the CG-2 General Commercial district."
+            },
+            {
+              "id": "zoning-disclosure-PE-1001/p1/2-effect-of-rezoning",
+              "quote": "No\nnonconforming use is registered for this parcel."
+            }
+          ]
+        },
+        {
+          "text": "The Northgate Site Assessment report dated 2026-08-19 says a vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy, and that neither had been installed as of that report's date.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "A vapor barrier and a sub-slab venting system must be installed and tested before any residential"
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "This mitigation requirement is a recommendation of the inspecting consultant, not a recorded restriction. The 2026-08-19 report found no recorded environmental covenant on the parcel, and confirmation from the environmental regulator was outside its scope.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/11-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant. We found no recorded environmental\ncovenant on the parcel."
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2026-08-19 report detected trichloroethylene vapor in three of four soil gas probes above the residential screening level, though those results were below the commercial screening level.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "Trichloroethylene vapor was detected in three of four soil gas probes at concentrations above the\nresidential screening level"
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2017-09-12 Brackwater Environmental Services report recommended no mitigation based only on a visual inspection, and the Ellery Bay Environmental Office's guidance memo states that a visual inspection cannot rule out vapor intrusion.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2017/p1/2-findings",
+              "quote": "No environmental mitigation is recommended on the basis of this visual inspection."
+            },
+            {
+              "id": "claim:inspection-PE-1001-2017/p1/finding-3",
+              "quote": null
+            },
+            {
+              "id": "guidance-vapor-intrusion-2024/p1/2-when-sampling-is-needed",
+              "quote": "A visual inspection cannot rule out vapor intrusion."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        3
+      ],
+      "missing": []
+    }
+  },
+  "3d4bf42c2afeac96dfae7344e9de7b6aa22e99200c9e0a4a3386023e6dbffe87": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:04.702Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence supports the historical CG-2 periods, the current LI-1 prohibition, the rule that earlier uses are not carried forward, and the ordinance language on environmental work.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The disclosure states the prior CG-2 zoning and that no nonconforming use is registered, and it says earlier uses are not carried forward.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The Northgate report dated 2026-08-19 states both the required measures and that neither had been installed.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The report only found no recorded covenant, so asserting the requirement is definitively not a recorded restriction overstates what was found.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 5,
+          "reason": "Page 5 findings state the TCE detections above the residential level and below the commercial level in the same three probes.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "The 2017 report and the 2024 guidance memo state exactly these points.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "c81f752f0d9af69de30090479398059c146e3a142d4e1de2ba59ebaccee1c333": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:08.834Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "As of 2026-12-01, the registry records Tannery Row Holdings LLC as the owner of Parcel A (PE-1001), and Larkspur Capital Partners LP controls Tannery Row Holdings LLC by owning 100% of it.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-001:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "control:C-001:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "Tannery Row Holdings LLC has been the recorded owner of Parcel A since 2018-06-01.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-001:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The company registry lists an officer named M. Osei for both Tannery Row Holdings LLC and Larkspur Capital Partners LP, but a shared name is only a lead and may be two different people; the control finding rests on the 100% ownership record, not on this name match.",
+          "citations": [
+            {
+              "id": "officers:C-001",
+              "quote": null
+            },
+            {
+              "id": "control:C-001:2026-12-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": []
+    }
+  },
+  "7d537525b006f22a672bf408caaff14c49b4b81c499d3247d44a6cbcaaeacfb9": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:11.245Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Both the registry ownership record and the 100% control relationship are stated directly in the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The ownership evidence states that Tannery Row Holdings LLC has been the recorded owner since 2018-06-01.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The evidence lists M. Osei for both entities, cautions that the shared name is only a lead, and bases control on the 100% ownership record.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "de8cfd05cd05035d62a902ca8aac988dc74f4e09869787f33c5ac00511ee734c": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:14.714Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "On 2019-06-30 the registry zoned Parcel A (PE-1001) CG-2 General Commercial, in place since 2004-03-01 under ordinance ORD-2004-11; on 2019-07-01 the registry zoned it LI-1 Light Industrial, effective that day under ordinance ORD-2019-27.",
+          "citations": [
+            {
+              "id": "zoning:PE-1001:CG-2:2019-06-30",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2019-07-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The Municipal Zoning Disclosure dated 2026-09-30 agrees that Parcel A (PE-1001) is in the LI-1 Light Industrial district under ordinance ORD-2019-27, effective 1 July 2019.",
+          "citations": [
+            {
+              "id": "claim:zoning-disclosure-PE-1001/p1/zoning-1",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": []
+    }
+  },
+  "ed8d5367bff479ab24c8f865fc38e2f1bfefc1d3fbaeda586a1920603cefa614": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:20.926Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Both registry records directly state the CG-2 zoning as of 2019-06-30 under ORD-2004-11 since 2004-03-01, and the LI-1 zoning effective 2019-07-01 under ORD-2019-27.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The disclosure's text matches the claim, but it is dated 2026-09-30, after the 2019-07-01 as-of date, so its validity cannot be confirmed; 'agrees' also relies on a comparison outside this claim's evidence.",
+          "verdict": "not_supported"
+        }
+      ]
+    }
+  },
+  "5b685bf72ff5827b70701397f6e8421df4186931a95d75b2418cf5eb188693be": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:23.725Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "On 2019-06-30 the registry zoned Parcel A (PE-1001) CG-2 General Commercial, in place since 2004-03-01 under ordinance ORD-2004-11. On 2019-07-01 the registry zoned it LI-1 Light Industrial, effective that day under ordinance ORD-2019-27.",
+          "citations": [
+            {
+              "id": "zoning:PE-1001:CG-2:2019-06-30",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2019-07-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": []
+    }
+  },
+  "c9bd11f25dfadf67174cac65bea7807739c57d35ce32a561b3a27fa637da980d": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:25.412Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Both evidence records match the claim: CG-2 as of 2019-06-30 under ORD-2004-11 since 2004-03-01, and LI-1 as of 2019-07-01 under ORD-2019-27 effective that day.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "cda142f5bb574f3b5cade03a78eaaa1ca3dce55774e48c90b6c204f01d372532": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:35.064Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Not fully. Tannery Row Holdings LLC, the owner, states in the zoning disclosure that no liens are recorded against it or any affiliated company, but the lien registry shows LIEN-001, an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, which is an affiliate of the owner through common control.",
+          "citations": [
+            {
+              "id": "claim:zoning-disclosure-PE-1001/p2/owner_statement-1",
+              "quote": null
+            },
+            {
+              "id": "lien:LIEN-001:PE-1001:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "zoning-disclosure-PE-1001/p2/3-owner-statement",
+              "quote": "The owner, Tannery Row Holdings LLC, states that no liens are recorded against the owner or any"
+            }
+          ]
+        },
+        {
+          "text": "The part of the statement about the owner itself is consistent with the records: no active lien secured by Parcel A (PE-1001) or recorded against its current owner was found as of 2026-12-01.",
+          "citations": [
+            {
+              "id": "liens:PE-1001:none:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "LIEN-001 is secured by Parcel F (PE-1006), not by Parcel A, so it is exposure through an affiliate rather than a claim on Parcel A. The affiliation runs through Larkspur Capital Partners LP, which owns 100% of Tannery Row Holdings LLC and 80% of Larkspur Industrial Group LLC, which owns 100% of Quayside Cold Storage LLC.",
+          "citations": [
+            {
+              "id": "lien:LIEN-001:PE-1001:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The City of Port Ellery Planning Office, which issued the disclosure, says it did not verify the owner's statement.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1001/p2/3-owner-statement",
+              "quote": "The Planning Office has not verified the owner statement."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        3
+      ],
+      "missing": []
+    }
+  },
+  "7c0a75136871e83ab233b1d843ee25fd95a64923883d90fe664ef30b6a6cae3d": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:39.046Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence shows the owner's unverified statement and the active $4.2M LIEN-001 against Quayside Cold Storage LLC, an affiliate through common control.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The key fact states that no active lien secured by Parcel A or recorded against its current owner was found in these records as of 2026-12-01.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The evidence states LIEN-001 is secured by Parcel F, not Parcel A, and gives the same ownership chain.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The disclosure, issued by the Planning Office, states that the Planning Office has not verified the owner statement.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "01f6c1b7bba969eb1597a9cac96663fb3ba594311eb0f3340439a1eafb9e5cab": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:51:59.253Z",
+    "value": {
+      "status": "conflict",
+      "claims": [
+        {
+          "text": "Whether Parcel B (PE-1002) can be redeveloped as standalone apartments depends on an unresolved zoning conflict. Under the registry's CG-2 General Commercial zoning (since 2010-01-01 under ORD-2009-40), multifamily residential is prohibited. Under the MX-3 Mixed Use district stated in the Municipal Zoning Disclosure dated 2026-07-14, it is allowed by right.",
+          "citations": [
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1002:multifamily_residential:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "district:CG-2:multifamily_residential:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "claim:zoning-disclosure-PE-1002/p1/zoning-1",
+              "quote": null
+            },
+            {
+              "id": "district:MX-3:multifamily_residential:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The City of Port Ellery's Zoning Ordinance Extract treats standalone apartments as multifamily residential, a use separate from mixed use, and says permission for one is not permission for the other.",
+          "citations": [
+            {
+              "id": "ordinance-extract-2026/p1/2-definitions",
+              "quote": "Standalone apartments are a separate use, called multifamily residential."
+            },
+            {
+              "id": "ordinance-extract-2026/p1/2-definitions",
+              "quote": "Permission for one of these uses is not permission for the other."
+            }
+          ]
+        },
+        {
+          "text": "The Municipal Zoning Disclosure states the MX-3 district without an ordinance reference, while the registry ties CG-2 to ordinance ORD-2009-40.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1002/p1/1-zoning-status",
+              "quote": "The ordinance reference for this classification was not available when this disclosure was prepared."
+            },
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "Under either zoning outcome, redevelopment meets an asbestos issue: the inspection report dated 2026-04-22 confirmed asbestos in the second-floor vinyl tile and says the tile must be removed by a licensed contractor before demolition or renovation of the second floor. The report calls this a recommendation of the inspecting consultant, not a recorded restriction.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/5-findings",
+              "quote": "Asbestos was confirmed in second-floor vinyl tile."
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/7-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant."
+            }
+          ]
+        },
+        {
+          "text": "The April 2026 inspection report does not say the tile was removed. The asbestos removal the annex owner reported in 2023 was at the separate annex and did not include floor tile at 40 Harbor Street.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p5/8-detached-annex",
+              "quote": "The annex owner told us that damaged pipe insulation containing asbestos was removed there in"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p5/8-detached-annex",
+              "quote": "That work did not include any floor tile at 40 Harbor Street."
+            }
+          ]
+        },
+        {
+          "text": "The Zoning Ordinance Extract says zoning permission does not replace environmental work needed before a building is occupied, so even an MX-3 by-right outcome would not remove the tile issue.",
+          "citations": [
+            {
+              "id": "ordinance-extract-2026/p3/8-change-of-district",
+              "quote": "environmental work that is needed before a building is occupied."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        4
+      ],
+      "missing": [
+        "An official zoning determination from the City of Port Ellery Planning Office reconciling the registry and the Municipal Zoning Disclosure",
+        "Evidence of asbestos tile removal on the second floor"
+      ]
+    }
+  },
+  "83a5b602c56ab7e66304cd7cc24c1959e93957495b1ad1cd68e71357f7f59b0d": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:52:07.708Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The registry's CG-2 zoning prohibits multifamily, the disclosure states MX-3, and the registry's MX-3 rules allow it by right, so the conflict follows.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The ordinance extract's definitions section states exactly this.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The disclosure says the ordinance reference was not available, and the registry cites ORD-2009-40 for CG-2.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The report confirms asbestos in the second-floor tile, states the removal requirement, and calls it a consultant recommendation.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The report describes removal as required without saying it was done, and states the 2023 annex work did not include tile at 40 Harbor Street.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "It names a helpful document and states no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 8,
+          "reason": "It names a helpful record and states no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "d3a7f5f131869a2845372875aa4f56131ca867e94e645ccec970be688d18f8bc": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:52:23.159Z",
+    "value": {
+      "status": "conflict",
+      "claims": [
+        {
+          "text": "Whether Parcel B (PE-1002) can be redeveloped as standalone apartments depends on an unresolved zoning conflict. Under the registry's CG-2 General Commercial zoning (since 2010-01-01 under ORD-2009-40), multifamily residential is prohibited. Under the MX-3 Mixed Use district stated in the Municipal Zoning Disclosure dated 2026-07-14, it is allowed by right.",
+          "citations": [
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1002:multifamily_residential:CG-2:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "district:CG-2:multifamily_residential:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "claim:zoning-disclosure-PE-1002/p1/zoning-1",
+              "quote": null
+            },
+            {
+              "id": "district:MX-3:multifamily_residential:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The City of Port Ellery's Zoning Ordinance Extract treats standalone apartments as multifamily residential, a use separate from mixed use, and says permission for one is not permission for the other.",
+          "citations": [
+            {
+              "id": "ordinance-extract-2026/p1/2-definitions",
+              "quote": "Standalone apartments are a separate use, called multifamily residential."
+            },
+            {
+              "id": "ordinance-extract-2026/p1/2-definitions",
+              "quote": "Permission for one of these uses is not permission for the other."
+            }
+          ]
+        },
+        {
+          "text": "The Municipal Zoning Disclosure states the MX-3 district without an ordinance reference, while the registry ties CG-2 to ordinance ORD-2009-40.",
+          "citations": [
+            {
+              "id": "zoning-disclosure-PE-1002/p1/1-zoning-status",
+              "quote": "The ordinance reference for this classification was not available when this disclosure was prepared."
+            },
+            {
+              "id": "zoning:PE-1002:CG-2:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "Under either zoning outcome, redevelopment meets an asbestos issue: the inspection report dated 2026-04-22 confirmed asbestos in the second-floor vinyl tile and says the tile must be removed by a licensed contractor before demolition or renovation of the second floor. The report calls this a recommendation of the inspecting consultant, not a recorded restriction.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/5-findings",
+              "quote": "Asbestos was confirmed in second-floor vinyl tile."
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/7-status-of-this-requirement",
+              "quote": "This is a recommendation of the inspecting consultant."
+            }
+          ]
+        },
+        {
+          "text": "The April 2026 inspection report does not say the tile was removed. The asbestos removal the annex owner reported in 2023 was at the separate annex and did not include floor tile at 40 Harbor Street.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p5/8-detached-annex",
+              "quote": "The annex owner told us that damaged pipe insulation containing asbestos was removed there in"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p5/8-detached-annex",
+              "quote": "That work did not include any floor tile at 40 Harbor Street."
+            }
+          ]
+        },
+        {
+          "text": "The Zoning Ordinance Extract says zoning permission does not replace environmental work that is needed before a building is occupied, so a favourable zoning outcome would not by itself settle the tile issue.",
+          "citations": [
+            {
+              "id": "ordinance-extract-2026/p3/8-change-of-district",
+              "quote": "environmental work that is needed before a building is occupied."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        4
+      ],
+      "missing": [
+        "An official zoning determination from the City of Port Ellery Planning Office reconciling the registry and the Municipal Zoning Disclosure",
+        "Evidence of asbestos tile removal on the second floor"
+      ]
+    }
+  },
+  "22af4d69bdc33fa56c59337472866faaea775d2b7e40e51c93fbde59f5000471": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:52:31.784Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The registry gives CG-2, under which multifamily is prohibited, while the disclosure states MX-3, under which it is allowed by right, so the conflict is supported.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The Definitions section says standalone apartments are a separate use called multifamily residential and that permission for one is not permission for the other.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The disclosure says its ordinance reference was not available, and the registry cites ORD-2009-40 for CG-2.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The report calls the removal a consultant recommendation but never says it is not a recorded restriction, so that characterization is not in the evidence.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 5,
+          "reason": "The report gives removal only as a requirement, and it states that the 2023 annex work by the annex owner did not include floor tile at 40 Harbor Street.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "The ordinance extract says zoning permission does not replace environmental work needed before occupancy, which supports the inference.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "It names a document that would help, without stating any finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 8,
+          "reason": "It names evidence that would help, without stating a finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "dea63d3baf6462637835758759fc8dcd9d878dce0c2f1d68653694ebb99b0e16": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:52:41.618Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "One lien is confirmed against the owner of Parcel B: LIEN-002, an active $2,750,000 mortgage held by Saltmarsh Credit Union against Harbor Point Holdings LLC and secured by Parcel B. A second lien, LIEN-004, an active $185,000 judgment held by Ellery Glazing Ltd., matches the owner by name only and is not confirmed as a lien against the owner.",
+          "citations": [
+            {
+              "id": "lien:LIEN-002:PE-1002:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "lien:LIEN-004:PE-1002:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The registry records Harbor Point Holdings LLC as the owner of Parcel B (PE-1002) since 2014-10-15, and the company ID identifies the owner.",
+          "citations": [
+            {
+              "id": "owner:PE-1002:C-002:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "LIEN-002 was recorded 2022-09-30, and the registry confirms that its debtor is the owner of Parcel B.",
+          "citations": [
+            {
+              "id": "lien:LIEN-002:PE-1002:2026-12-01",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "LIEN-004 was recorded 2025-01-14 against \"Harbour Point Holdings\" with no company ID. That name resembles both Harbor Point Holdings LLC and Harbor Point Holding Co., so the match needs review before it is treated as a lien against the owner.",
+          "citations": [
+            {
+              "id": "lien:LIEN-004:PE-1002:2026-12-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        4
+      ],
+      "missing": [
+        "Judgment record or court filing for LIEN-004 identifying the debtor by company ID"
+      ]
+    }
+  },
+  "1c842feeebdbadbf63132e39325a4b4a003702097243cfb3549281c5cc1d8ee1": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:52:46.299Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence states LIEN-002 is confirmed against the owner and that LIEN-004 is an unconfirmed name-only match, as the claim says.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The evidence states the registry records this owner since 2014-10-15 and that the company ID identifies the owner.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The evidence gives the 2022-09-30 recording date and states the debtor is the owner, citing ownership record OWN-003.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The evidence states the recording date, the missing company ID, the resemblance to both names, and the need for review.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The gap only names a record that would help resolve the debtor identity and states no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "1e7a874dc0098bfd7340246528f6b098496a3bc725f843d3362988ee588b01c0": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:53:04.424Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Parcel D is subject to LIEN-006, an active $128,400 tax lien held by City of Port Ellery against the owner, Gantry Avenue Partners LLC, recorded 2025-11-03 and secured by Parcel D. The 2026-06-03 Coldwell Field Surveys inspection found a buried steel tank of unknown contents and condition near the north fence, which must be emptied and removed and the surrounding soil tested before excavation on the northern half of the parcel.",
+          "citations": [
+            {
+              "id": "lien:LIEN-006:PE-1004:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1004-2026/p4/5-findings",
+              "quote": "The survey identified a buried steel tank near the north fence."
+            },
+            {
+              "id": "inspection-PE-1004-2026/p4/5-findings",
+              "quote": "Its contents and condition are"
+            },
+            {
+              "id": "inspection-PE-1004-2026/p5/8-required-mitigation",
+              "quote": "The tank must be emptied, removed and the surrounding soil tested before excavation on the"
+            }
+          ]
+        },
+        {
+          "text": "The 2026-06-03 inspection report lists the tank work as required mitigation but does not say it has been done. This requirement comes from a consultant's report, and the Ellery Bay Environmental Office guidance memo says a consultant's recommendation is not an order and becomes binding only when the Office orders it or it is written into a recorded covenant.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p5/8-required-mitigation",
+              "quote": "The tank must be emptied, removed and the surrounding soil tested before excavation on the"
+            },
+            {
+              "id": "guidance-vapor-intrusion-2024/p3/5-recommendations-orders-and-covenants",
+              "quote": "A recommendation in a consultant's report is not an order of this Office."
+            }
+          ]
+        },
+        {
+          "text": "The survey log records the tank as target T-1 at about 0.9 meters deep beneath newer asphalt at the north fence, with a capped surface pipe that may be a fill or vent pipe. The other targets (T-2, T-3, T-4) need no environmental follow-up.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p3/4-survey-log",
+              "quote": "T-1 | North fence, beneath newer asphalt | 0.9 meters | Strong | Cylindrical steel tank"
+            },
+            {
+              "id": "inspection-PE-1004-2026/p3/4-survey-log",
+              "quote": "The capped pipe at the surface lines up"
+            },
+            {
+              "id": "inspection-PE-1004-2026/p3/4-survey-log",
+              "quote": "Targets T-2, T-3 and T-4 need no environmental follow-up."
+            }
+          ]
+        },
+        {
+          "text": "The inspection's finding of no other buried tank is limited: objects deeper than about 2.5 meters may have been missed, and the bays covered by parked vehicles (about a tenth of the area) were not surveyed. The inspection also did not search land records, liens or title.",
+          "citations": [
+            {
+              "id": "inspection-PE-1004-2026/p4/5-findings",
+              "quote": "No other buried tank was identified in the area surveyed."
+            },
+            {
+              "id": "inspection-PE-1004-2026/p6/11-limitations",
+              "quote": "Small objects and objects\ndeeper than about 2.5 meters may have been missed."
+            },
+            {
+              "id": "inspection-PE-1004-2026/p6/11-limitations",
+              "quote": "Parked vehicles covered about a tenth of the survey area. Those bays were not surveyed."
+            },
+            {
+              "id": "inspection-PE-1004-2026/p6/11-limitations",
+              "quote": "We did not search land records, liens or title"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": []
+    }
+  },
+  "b06fd8ec92e76a46a88b8ef109d76593b46a229fe00297b547435f88afaaf7ec": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:53:09.528Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The lien details and the inspection findings of a tank of unknown contents near the north fence, with required emptying, removal and soil testing, all follow from the evidence and key facts.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The report states the mitigation as required without saying it is complete, and the memo says a consultant's recommendation becomes binding only by an Office order or a recorded covenant.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The survey log gives T-1 at 0.9 meters beneath newer asphalt at the north fence, a capped pipe that may be a fill or vent pipe, and no environmental follow-up for T-2, T-3 and T-4.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The limitations section confirms that deeper objects may have been missed, that the vehicle-covered bays (about a tenth of the area) were not surveyed, and that no land, lien or title search was done.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "70305b33ad3673f14e005e5d5a4fcae3797911e8c890d87f9eb0e501c7369f19": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:53:22.862Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The Northgate Site Assessment report dated 2026-08-19 found trichloroethylene vapor in three of four soil gas probes beneath the workshop, above the report's residential screening level but below its commercial screening level. The probe nearest the street frontage did not detect trichloroethylene.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "Trichloroethylene vapor was detected in three of four soil gas probes at concentrations above the"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "The same three results were below the commercial screening level used for this report."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "The probe nearest the street frontage did not detect trichloroethylene."
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-2",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-3",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "Because of these results, the consultant's report states that a vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy, and says neither measure had been installed as of the report date. This is a requirement in the consultant's report, not a recorded restriction shown in the evidence.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "A vapor barrier and a sub-slab venting system must be installed and tested before any residential"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "As of the date of this report, neither measure has been installed."
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2026 sampling covered only the workshop building, using four soil gas probes installed beneath the workshop floor; the paved yard was walked but not sampled.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p1/1-scope",
+              "quote": "Four soil gas probes were installed beneath the workshop floor."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p1/1-scope",
+              "quote": "The paved yard was walked but not sampled."
+            }
+          ]
+        },
+        {
+          "text": "An earlier draft of the 2026 report dated 11 August 2026, which said only floor cracks needed sealing before residential use, was issued before the laboratory results and has been withdrawn and replaced by Section 10.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p9/appendix-b-superseded-draft-recommendation",
+              "quote": "The draft recommendation is withdrawn. Section 10 replaces it. Sealing cracks alone is not enough"
+            }
+          ]
+        },
+        {
+          "text": "The 2017 Brackwater Environmental Services inspection collected no soil gas samples, so its statement that no mitigation was recommended rested on a visual inspection only.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2017/p1/1-scope",
+              "quote": "No soil, groundwater\nor soil gas samples were collected."
+            },
+            {
+              "id": "inspection-PE-1001-2017/p1/2-findings",
+              "quote": "No environmental mitigation is recommended on the basis of this visual inspection."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        3
+      ],
+      "missing": []
+    }
+  },
+  "a09c01e3332d0fa1a6a0f711b5b8037df99048bd1991fef98cafc7d165c810a3": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:53:31.160Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The page 5 findings support the detection results and the street-frontage probe, but this claim's own evidence never says the probes were beneath the workshop.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 2,
+          "reason": "The report states the requirement and that neither measure was installed, but it never says the requirement arose because of these results.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 3,
+          "reason": "The scope section states that four probes were installed beneath the workshop floor, that the work covers the workshop only, and that the yard was walked but not sampled.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "Appendix B describes the 11 August draft, which said crack sealing alone was needed and was sent before the lab results, and states it is withdrawn and replaced by Section 10.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The 2017 report states that no soil gas samples were collected and that no mitigation was recommended on the basis of a visual inspection.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "cbd7d04ee54e13a9ae9dea9abd9e2cfe0d116ffb707ea9732d2c11d29c66f728": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:53:45.314Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The Northgate Site Assessment report dated 2026-08-19 found trichloroethylene vapor in three of the four soil gas probes installed beneath the workshop floor, at levels above the report's residential screening level but below its commercial screening level. The probe nearest the street frontage did not detect trichloroethylene.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "Trichloroethylene vapor was detected in three of four soil gas probes at concentrations above the"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "The same three results were below the commercial screening level used for this report."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p5/7-findings",
+              "quote": "The probe nearest the street frontage did not detect trichloroethylene."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p1/1-scope",
+              "quote": "Four soil gas probes were installed beneath the workshop floor."
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-2",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-3",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2026 consultant's report states that a vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building, and says neither measure had been installed as of the report date. This is a requirement in the consultant's report, not a recorded restriction shown in the evidence.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "A vapor barrier and a sub-slab venting system must be installed and tested before any residential"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/10-required-mitigation",
+              "quote": "As of the date of this report, neither measure has been installed."
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The 2026 report covers the workshop building only; the paved yard was walked but not sampled, so the findings say nothing about soil gas under the yard.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p1/1-scope",
+              "quote": "It covers the workshop building only. The paved yard was walked but not sampled."
+            }
+          ]
+        },
+        {
+          "text": "A draft of the 2026 report dated 11 August 2026, sent to the owner before the laboratory results arrived, said only floor cracks needed sealing before residential use; that recommendation has been withdrawn and replaced by Section 10.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p9/appendix-b-superseded-draft-recommendation",
+              "quote": "A draft of this report dated 11 August 2026 was sent to the owner before the laboratory results"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p9/appendix-b-superseded-draft-recommendation",
+              "quote": "It said that floor cracks must be sealed and that no other work was needed before"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p9/appendix-b-superseded-draft-recommendation",
+              "quote": "The draft recommendation is withdrawn. Section 10 replaces it. Sealing cracks alone is not enough"
+            }
+          ]
+        },
+        {
+          "text": "The 2017 Brackwater Environmental Services inspection collected no soil gas samples, so its statement that no mitigation was recommended rested on a visual inspection only.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2017/p1/1-scope",
+              "quote": "or soil gas samples were collected."
+            },
+            {
+              "id": "inspection-PE-1001-2017/p1/2-findings",
+              "quote": "No environmental mitigation is recommended on the basis of this visual inspection."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        3
+      ],
+      "missing": []
+    }
+  },
+  "76fa79c94f72754cd6920ac4002fecc5bd7f96293f87459f5070b98761888906": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:53:49.078Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The page 5 findings and the page 1 scope support every part of the claim, including that the probes were beneath the workshop floor.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "Section 10 states the requirement and that neither measure had been installed as of the report date, and the claim correctly frames this as the report's statement.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The scope says the report covers the workshop building only and that the paved yard was walked but not sampled.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "Appendix B says the 11 August draft called for sealing floor cracks and no other work before residential use, and that this was withdrawn and replaced by Section 10.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The 2017 scope says no soil gas samples were collected, and the findings tie the no-mitigation statement to the visual inspection.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "5cd6c4d6e43c6e48943a0cebd17a63c2d145c192a371c5d5fe8bd0c5d8421818": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:54:06.391Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Three reports call for such work: Northgate's 2026-08-19 report on PE-1001 (vapor barrier and sub-slab venting before any residential occupancy), Northgate's 2026-04-22 report on PE-1002 (licensed removal of asbestos tile before demolition or renovation of the second floor), and Coldwell's 2026-06-03 report on PE-1004 (empty and remove a buried tank and test the soil before excavation on the northern half).",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p5/mitigation-1",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "For PE-1001, the 2026-08-19 report says neither the vapor barrier nor the venting system had been installed as of its date. It also says the results do not by themselves call for a vapor barrier if the building is used only for commercial purposes, though this should be reviewed once a design exists.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/12-other-uses-of-the-building",
+              "quote": "The results do not by themselves call for a vapor barrier if the building is used only for commercial"
+            }
+          ]
+        },
+        {
+          "text": "For PE-1002, the 2026-04-22 report does not say the asbestos tile has been removed. The area of affected tile was not measured, but the owner's plan suggests it covers most of the second floor.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor before demolition or renovation of the second"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p6/10-limitations",
+              "quote": "The area of affected tile was not measured. The plan supplied by the owner suggests that it covers"
+            }
+          ]
+        },
+        {
+          "text": "For PE-1004, the 2026-06-03 report does not say the tank has been emptied or removed, and it states that the tank's contents and condition are unknown.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1004-2026/p4/finding-2",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1004-2026/p5/8-required-mitigation",
+              "quote": "The tank must be emptied, removed and the surrounding soil tested before excavation"
+            }
+          ]
+        },
+        {
+          "text": "The other reports do not call for pre-occupancy, renovation or excavation work. The 2025-03-27 report on PE-1006 says no further construction is required but the cap must be inspected once a year. The 2025-10-08 report on PE-1003 says no mitigation is required.",
+          "citations": [
+            {
+              "id": "inspection-PE-1006-2025/p5/8-continuing-obligations",
+              "quote": "No further construction is required. The cap must be inspected once a year."
+            },
+            {
+              "id": "inspection-PE-1003-2025/p1/2-findings",
+              "quote": "No mitigation is required."
+            }
+          ]
+        },
+        {
+          "text": "An earlier draft of the PE-1001 report said only floor cracks needed sealing before residential use. That draft was withdrawn and replaced by section 10 of the 2026-08-19 report.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p9/appendix-b-superseded-draft-recommendation",
+              "quote": "The draft recommendation is withdrawn. Section 10 replaces it. Sealing cracks alone is not enough"
+            }
+          ]
+        },
+        {
+          "text": "These requirements come from consultants' reports. The Ellery Bay Environmental Office's guidance says a consultant's recommendation is not an order and becomes binding only when the Office orders it or it is written into a recorded covenant.",
+          "citations": [
+            {
+              "id": "guidance-vapor-intrusion-2024/p3/5-recommendations-orders-and-covenants",
+              "quote": "A recommendation in a consultant's report is not an order of this Office."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missing": [
+        "An inspection report for Parcel E (PE-1005)"
+      ]
+    }
+  },
+  "014c35c4ed50e1be2b5aa2280cb607f0f43d885d714bc0ce5071a898b0d78c46": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:54:19.998Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence supports the three mitigation requirements, but it names no issuers and does not say the tile is asbestos or that the tank is buried.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 2,
+          "reason": "The key fact confirms neither measure was installed, and section 12 states the commercial-use view and the call for later review.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The evidence never identifies the tile as asbestos, so not every part of the claim follows.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 4,
+          "reason": "The key fact says the report does not plainly state completion, and page 4 says the tank's contents and condition are unknown.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "The PE-1006 and PE-1003 statements are supported, but the evidence cannot show that no other report calls for such work.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 6,
+          "reason": "Appendix B states the draft said only cracks needed sealing before residential use, and that it was withdrawn and replaced by section 10.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "The guidance part is supported, but nothing in this claim's evidence shows these requirements come from consultants' reports.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 8,
+          "reason": "The gap only names a document that would help and states no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "b4c345411e120355be662a1f07e4fcbbdc97fd4d12297910ed276d589d010fef": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:54:36.219Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Three reports call for such work. The 2026-08-19 report on PE-1001 requires a vapor barrier and sub-slab venting system to be installed and tested before any residential occupancy. The 2026-04-22 report on PE-1002 requires licensed removal of second-floor vinyl tile containing asbestos before demolition or renovation of that floor. The 2026-06-03 report on PE-1004 requires a buried steel tank to be emptied and removed, and the surrounding soil tested, before excavation on the northern half of the parcel.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p5/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1004-2026/p4/finding-1",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "For PE-1001, the 2026-08-19 report says neither the vapor barrier nor the venting system had been installed as of its date. It also says the results do not by themselves call for a vapor barrier if the building is used only for commercial purposes, though this should be looked at again once a design exists.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p6/mitigation-2",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1001-2026/p6/12-other-uses-of-the-building",
+              "quote": "The results do not by themselves call for a vapor barrier if the building is used only for commercial"
+            }
+          ]
+        },
+        {
+          "text": "For PE-1002, the 2026-04-22 report confirms asbestos in the second-floor vinyl tile and does not say the tile has been removed. The area of affected tile was not measured, but the owner's plan suggests it covers most of the second floor.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/finding-1",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor before demolition or renovation of the second"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p6/10-limitations",
+              "quote": "The area of affected tile was not measured. The plan supplied by the owner suggests that it covers"
+            }
+          ]
+        },
+        {
+          "text": "For PE-1004, the 2026-06-03 report does not say the tank has been emptied or removed, and it states that the tank's contents and condition are unknown.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1004-2026/p4/finding-2",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1004-2026/p5/8-required-mitigation",
+              "quote": "The tank must be emptied, removed and the surrounding soil tested before excavation"
+            }
+          ]
+        },
+        {
+          "text": "The 2025-03-27 report on PE-1006 says no further construction is required, but the cap must be inspected once a year. The 2025-10-08 report on PE-1003 says no mitigation is required.",
+          "citations": [
+            {
+              "id": "inspection-PE-1006-2025/p5/8-continuing-obligations",
+              "quote": "No further construction is required. The cap must be inspected once a year."
+            },
+            {
+              "id": "inspection-PE-1003-2025/p1/2-findings",
+              "quote": "No mitigation is required."
+            }
+          ]
+        },
+        {
+          "text": "An earlier draft of the PE-1001 report said only floor cracks needed sealing before residential use. That draft was withdrawn and replaced by section 10 of the 2026-08-19 report.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p9/appendix-b-superseded-draft-recommendation",
+              "quote": "The draft recommendation is withdrawn. Section 10 replaces it. Sealing cracks alone is not enough"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missing": [
+        "An inspection report for Parcel E (PE-1005)"
+      ]
+    }
+  },
+  "c3d7021978315d771290a9b4b1526444d85f98c1cf9df9c64c2c54beb8cc5080": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:54:41.479Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "Each report's required mitigation and the related findings (asbestos tile, buried steel tank) match the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The evidence states that neither measure had been installed and gives the commercial-use caveat with a design-stage review.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "Asbestos was confirmed, no removal is stated, and the limitations section says the area was not measured but the owner's plan suggests most of the floor.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The report lists removal only as required work and states that the tank's contents and condition are unknown.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "Both quotes match the cited reports, parcels and dates.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "Appendix B states that the draft required only crack sealing and was withdrawn and replaced by Section 10.",
+          "verdict": "supported"
+        },
+        {
+          "number": 7,
+          "reason": "It only names a document that would help.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "a01ada7aee652fd21d00814b74bc4138f4586d282d62f6b6496431ee4e4ce8e4": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:54:53.894Z",
+    "value": {
+      "status": "insufficient_evidence",
+      "claims": [
+        {
+          "text": "The measured trichloroethylene concentration beneath Parcel A cannot be told from this evidence. Northgate Site Assessment's inspection report gives only whether each result was above or below a screening level, and the laboratory values are in a separate report, NSA-LAB-26-118, which was not supplied.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p5/8-laboratory-data",
+              "quote": "This report states only whether each result was above or below a screening level. It does not give\nmeasured concentrations."
+            },
+            {
+              "id": "inspection-PE-1001-2026/p5/8-laboratory-data",
+              "quote": "Laboratory values are in a separate laboratory report, reference NSA-LAB-26-118, which was not\nsupplied with this document."
+            }
+          ]
+        },
+        {
+          "text": "The Northgate report says trichloroethylene vapor was detected in three of four soil gas probes, above the report's residential screening level but below its commercial screening level. The probe nearest the street frontage did not detect it.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-2",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1001-2026/p5/finding-3",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The field detector readings in the Northgate sampling log measure total vapor from all compounds together. The report says they are not trichloroethylene concentrations, because the detector cannot identify trichloroethylene.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2026/p4/6-sampling-log",
+              "quote": "Field detector readings, total vapor, all compounds together:"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p4/6-sampling-log",
+              "quote": "The field readings are not trichloroethylene concentrations"
+            },
+            {
+              "id": "inspection-PE-1001-2026/p3/5-methods/2",
+              "quote": "cannot identify trichloroethylene"
+            }
+          ]
+        },
+        {
+          "text": "The earlier Brackwater Environmental Services inspection was a walk-through only, with no soil gas samples, so it gives no measured concentration either.",
+          "citations": [
+            {
+              "id": "inspection-PE-1001-2017/p1/1-scope",
+              "quote": "No soil, groundwater\nor soil gas samples were collected."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2
+      ],
+      "missing": [
+        "Laboratory report NSA-LAB-26-118"
+      ]
+    }
+  },
+  "715e531375c4ecbb9a1ac5d09ed900bf9baa093a6c055b65e5873fa82fa323a3": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:54:57.237Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The page 5 text states the report gives only above/below results, not measured concentrations, and that lab values are in NSA-LAB-26-118, which was not supplied.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The three findings state detection in three of four probes above the residential level, below the commercial level, and no detection at the street-frontage probe.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The sampling log says the readings are total vapor and not trichloroethylene concentrations, and the methods section says the detector cannot identify trichloroethylene.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The 2017 Brackwater scope describes a walk-through with no soil, groundwater or soil gas samples, so it gives no measured concentration.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "It only names a laboratory report that would help.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "1401d817b296297a34ae7accf018c7dc5de4a40280ea47151d8e5c88b0e7b2a7": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:55:09.767Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Yes, at least for part of its ownership. Ellery Tannery Works Inc. owned Parcel A from 1998-04-20, and from 2012-01-01 through 2018-05-31 the CG-2 General Commercial zoning allowed mixed use by right. From 2004-03-01 until 2012-01-01 mixed use was only conditional under CG-2, and for 1998-04-20 no zoning district is recorded, so whether mixed use was allowed in those first years cannot be determined.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-011:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:CG-2:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:none:1998-04-20",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The registry zoned Parcel A as CG-2 General Commercial since 2004-03-01 under ordinance ORD-2004-11, and records no zoning district for the parcel as of 1998-04-20.",
+          "citations": [
+            {
+              "id": "zoning:PE-1001:CG-2:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:none:1998-04-20",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "That permission belongs to the past. Today Parcel A is zoned LI-1 Light Industrial since 2019-07-01 under ordinance ORD-2019-27, and mixed use is prohibited as of 2026-12-01. The current owner is Tannery Row Holdings LLC, since 2018-06-01.",
+          "citations": [
+            {
+              "id": "zoning:PE-1001:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "owner:PE-1001:C-001:2026-12-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": [
+        "Zoning records for Parcel A from 1998-04-20 to 2004-03-01"
+      ]
+    }
+  },
+  "c12b2820f33830f9a14a4c046f915e9be39d4037bb9dc9231d8253a365b199f1": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:55:18.591Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The ownership dates, the by-right period from 2012, the conditional period from 2004 to 2012 and the unrecorded 1998 zoning all match the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The evidence states CG-2 zoning since 2004-03-01 under ORD-2004-11 and no zoning district recorded as of 1998-04-20.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The LI-1 zoning, prohibition and owner facts are dated 2026-12-01, not the 2018-05-31 as-of date, when CG-2 allowed mixed use by right, so calling them 'today' is not established.",
+          "verdict": "not_supported"
+        },
+        {
+          "number": 4,
+          "reason": "It only names records that would help and states no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "7764afe49329c5a07cf96dbe6eccba22fd9178322e38c3f47d3e084be62e24ea": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:55:29.147Z",
+    "value": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Yes, for part of its ownership. Ellery Tannery Works Inc. owned Parcel A from 1998-04-20, and from 2012-01-01 through 2018-05-31 the CG-2 General Commercial zoning allowed mixed use by right. From 2004-03-01 until 2012-01-01 mixed use was only conditional under CG-2, needing a specific approval, and for 1998-04-20 no zoning district is recorded, so whether mixed use was allowed in its first years cannot be determined.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-011:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:CG-2:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2012-01-01",
+              "quote": null
+            },
+            {
+              "id": "history:PE-1001:mixed_use:CG-2:2004-03-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:none:1998-04-20",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "The registry zoned Parcel A as CG-2 General Commercial since 2004-03-01 under ordinance ORD-2004-11, and records no zoning district for the parcel as of 1998-04-20.",
+          "citations": [
+            {
+              "id": "zoning:PE-1001:CG-2:2018-05-31",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:none:1998-04-20",
+              "quote": null
+            }
+          ]
+        },
+        {
+          "text": "After Ellery Tannery Works Inc.'s ownership ended, Tannery Row Holdings LLC is recorded as owner since 2018-06-01, and the registry zones Parcel A as LI-1 Light Industrial since 2019-07-01 under ordinance ORD-2019-27. As of 2026-12-01, mixed use is prohibited under that LI-1 zoning.",
+          "citations": [
+            {
+              "id": "owner:PE-1001:C-001:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "zoning:PE-1001:LI-1:2026-12-01",
+              "quote": null
+            },
+            {
+              "id": "permission:PE-1001:mixed_use:LI-1:2026-12-01",
+              "quote": null
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1
+      ],
+      "missing": [
+        "Zoning records for Parcel A from 1998-04-20 to 2004-03-01"
+      ]
+    }
+  },
+  "5f8dd69fff5ec84d60646fb3dd97ba12d0ac119adaa37a3e4efa15e4ce2a05f7": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:55:37.216Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The evidence supports ownership from 1998-04-20, by-right mixed use under CG-2 from 2012-01-01, conditional use from 2004 to 2012, and no recorded zoning district for 1998-04-20.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The evidence shows CG-2 zoning since 2004-03-01 under ORD-2004-11, and that no zoning district was found in these records for 1998-04-20.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "The evidence shows Tannery Row Holdings LLC as owner since 2018-06-01, LI-1 zoning since 2019-07-01 under ORD-2019-27, and mixed use prohibited as of 2026-12-01.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "It only names records that would help, without stating any finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  },
+  "4941d3335e67b8bb7aa0cba2ac060407663a7b82381fae56b00e11c9206e10b2": {
+    "promptId": "synthesis-v4",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:55:53.600Z",
+    "value": {
+      "status": "insufficient_evidence",
+      "claims": [
+        {
+          "text": "The evidence does not show that the asbestos at Parcel B has been dealt with. The Property Inspection Report dated 2026-04-22 by Northgate Site Assessment confirmed asbestos in the second-floor vinyl tile and says it must be removed by a licensed contractor before demolition or renovation of the second floor, but the report does not say the tile was removed.",
+          "citations": [
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/finding-1",
+              "quote": null
+            },
+            {
+              "id": "claim:inspection-PE-1002-2026/p4/mitigation-1",
+              "quote": null
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/5-findings",
+              "quote": "Asbestos was confirmed in second-floor vinyl tile."
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor before demolition or renovation of the second"
+            }
+          ]
+        },
+        {
+          "text": "The removal requirement comes from the inspection consultant's report under its required mitigation heading, and it is triggered by demolition or renovation of the second floor. The report found the tile intact.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p4/6-required-mitigation",
+              "quote": "The tile must be removed by a licensed contractor before demolition or renovation of the second"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p4/5-findings",
+              "quote": "The material is intact."
+            }
+          ]
+        },
+        {
+          "text": "The 2023 asbestos removal reported by the annex owner was of pipe insulation at 42 Harbor Street, a separate building on a different parcel, and the report says that work did not include any floor tile at 40 Harbor Street.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p5/8-detached-annex",
+              "quote": "The annex owner told us that damaged pipe insulation containing asbestos was removed there in"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p5/8-detached-annex",
+              "quote": "The annex at 42 Harbor Street is a separate building on a different parcel."
+            },
+            {
+              "id": "inspection-PE-1002-2026/p5/8-detached-annex",
+              "quote": "That work did not include any floor tile at 40 Harbor Street."
+            }
+          ]
+        },
+        {
+          "text": "The affected tile area was not measured, though the owner's plan suggests it covers most of the second floor. The report also warns that hidden materials could not be seen and further suspect materials may appear during demolition.",
+          "citations": [
+            {
+              "id": "inspection-PE-1002-2026/p6/10-limitations",
+              "quote": "The area of affected tile was not measured."
+            },
+            {
+              "id": "inspection-PE-1002-2026/p6/10-limitations",
+              "quote": "The plan supplied by the owner suggests that it covers"
+            },
+            {
+              "id": "inspection-PE-1002-2026/p6/10-limitations",
+              "quote": "Further\nsuspect materials may come to light during demolition"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        1,
+        2,
+        3
+      ],
+      "missing": [
+        "An asbestos removal or abatement completion record for the second-floor tile at PE-1002",
+        "Any inspection or clearance report after 2026-04-22"
+      ]
+    }
+  },
+  "5697da3a86517e48ffbc13c07cbfbd7584301fdff3c96c66ef1cdbd31c0f920c": {
+    "promptId": "claim-judge-v1",
+    "model": "anthropic/claude-opus-5.5",
+    "recordedAt": "2026-12-14T11:55:57.487Z",
+    "value": {
+      "verdicts": [
+        {
+          "number": 1,
+          "reason": "The findings confirm asbestos in the second-floor tile and the mitigation section only requires removal, with nothing saying it was done, so the claim matches the evidence.",
+          "verdict": "supported"
+        },
+        {
+          "number": 2,
+          "reason": "The requirement appears under the 'Required mitigation' heading, is triggered by second-floor demolition or renovation, and the findings say the material is intact.",
+          "verdict": "supported"
+        },
+        {
+          "number": 3,
+          "reason": "Section 8 says the annex at 42 Harbor Street is a separate building on a different parcel, the owner reported 2023 pipe insulation removal there, and that work did not include floor tile at 40 Harbor Street.",
+          "verdict": "supported"
+        },
+        {
+          "number": 4,
+          "reason": "The limitations section says the tile area was not measured, the owner's plan suggests it covers most of the second floor, hidden materials could not be seen, and further suspect materials may appear during demolition.",
+          "verdict": "supported"
+        },
+        {
+          "number": 5,
+          "reason": "This gap only names a record that would help and states no finding.",
+          "verdict": "supported"
+        },
+        {
+          "number": 6,
+          "reason": "This gap only names a record that would help and states no finding.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  }
+}

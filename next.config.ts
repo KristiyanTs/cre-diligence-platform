@@ -1,0 +1,16 @@
+import type { NextConfig } from "next";
+
+const config: NextConfig = {
+  // Read from disk at run time, so a deployed build must include them.
+  outputFileTracingIncludes: {
+    "/api/**": [
+      "./data/**", "./evaluation/recordings.json",
+      // The search model's library picks this file by the server's system, which the build cannot see. Vercel runs Linux.
+      "./node_modules/onnxruntime-node/bin/napi-v6/linux/x64/**",
+    ],
+  },
+  // Otherwise `next dev` writes an AGENTS.md into the project.
+  agentRules: false,
+  experimental: { agentUpgrade: false },
+};
+export default config;

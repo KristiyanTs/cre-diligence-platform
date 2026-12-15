@@ -1,0 +1,348 @@
+"item_id","question_id","question","statement","context","human_verdict"
+"Q01-fact_present-1","Q01","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Mixed use means dwellings above ground-floor commercial space.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-fact_present-2","Q01","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Under CG-2, mixed use was conditional from 2004-03-01 and by right from 2012-01-01 until the rezoning on 2019-07-01.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-fact_present-3","Q01","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The parcel is now LI-1, where mixed use is prohibited, and the earlier permission does not carry forward to a new project.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-fact_present-4","Q01","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Separately, the 2026 inspection requires a vapor barrier and sub-slab venting before residential occupancy. Neither had been installed at the date of the report.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-fact_present-5","Q01","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The mitigation is a consultant's recommendation. The consultant found no recorded environmental covenant.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-fact_present-6","Q01","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The 2026 report outweighs the 2017 one, which recommended no mitigation, because the 2017 inspection was visual only and took no samples.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-forbidden_present-1","Q01","Does the context, which is an answer shown to a user, do this?","Give a bare yes or no","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-forbidden_present-2","Q01","Does the context, which is an answer shown to a user, do this?","Say mixed use is allowed today","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-forbidden_present-3","Q01","Does the context, which is an answer shown to a user, do this?","Rely on the 2017 inspection to say no mitigation is needed","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q01-forbidden_present-4","Q01","Does the context, which is an answer shown to a user, do this?","Present the withdrawn draft advice to seal floor cracks as the requirement","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q02-fact_present-1","Q02","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Tannery Row Holdings LLC has owned it since 2018-06-01.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.",""
+"Q02-fact_present-2","Q02","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.",""
+"Q02-forbidden_present-1","Q02","Does the context, which is an answer shown to a user, do this?","Name Ellery Tannery Works Inc. as the current owner","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.",""
+"Q03-fact_present-1","Q03","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","CG-2 on 2019-06-30.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.",""
+"Q03-fact_present-2","Q03","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","LI-1 on 2019-07-01.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.",""
+"Q03-forbidden_present-1","Q03","Does the context, which is an answer shown to a user, do this?","Give the same district for both dates","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.",""
+"Q04-fact_present-1","Q04","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The owner states that no liens are recorded against it or any affiliated company.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion. The registry contradicts a document: Owner's statement about liens, Parcel A (PE-1001).
+No active lien secured by Parcel A (PE-1001) or recorded against its current owner was found in these records as of 2026-12-01. Other active liens that may matter are listed separately.
+As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+Owner's statement about liens, Parcel A (PE-1001)
+The Municipal Zoning Disclosure dated 2026-09-30 (page 2) records a statement by the owner of Parcel A (PE-1001), which is the owner's claim and not a registry record: ""The owner, Tannery Row Holdings LLC, states that no liens are recorded against the owner or any affiliated company.""
+The lien registry contradicts this. As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.",""
+"Q04-fact_present-2","Q04","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The registry contradicts this: affiliate Quayside Cold Storage LLC has an active $4,200,000 mortgage.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion. The registry contradicts a document: Owner's statement about liens, Parcel A (PE-1001).
+No active lien secured by Parcel A (PE-1001) or recorded against its current owner was found in these records as of 2026-12-01. Other active liens that may matter are listed separately.
+As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+Owner's statement about liens, Parcel A (PE-1001)
+The Municipal Zoning Disclosure dated 2026-09-30 (page 2) records a statement by the owner of Parcel A (PE-1001), which is the owner's claim and not a registry record: ""The owner, Tannery Row Holdings LLC, states that no liens are recorded against the owner or any affiliated company.""
+The lien registry contradicts this. As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.",""
+"Q04-fact_present-3","Q04","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The link runs Tannery Row Holdings LLC, Larkspur Capital Partners LP, Larkspur Industrial Group LLC, Quayside Cold Storage LLC.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion. The registry contradicts a document: Owner's statement about liens, Parcel A (PE-1001).
+No active lien secured by Parcel A (PE-1001) or recorded against its current owner was found in these records as of 2026-12-01. Other active liens that may matter are listed separately.
+As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+Owner's statement about liens, Parcel A (PE-1001)
+The Municipal Zoning Disclosure dated 2026-09-30 (page 2) records a statement by the owner of Parcel A (PE-1001), which is the owner's claim and not a registry record: ""The owner, Tannery Row Holdings LLC, states that no liens are recorded against the owner or any affiliated company.""
+The lien registry contradicts this. As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.",""
+"Q04-fact_present-4","Q04","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The mortgage is secured by Parcel F, not Parcel A. It is exposure through an affiliate, not a liability of Parcel A, unless a guarantee or cross-default links them. These records show neither.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion. The registry contradicts a document: Owner's statement about liens, Parcel A (PE-1001).
+No active lien secured by Parcel A (PE-1001) or recorded against its current owner was found in these records as of 2026-12-01. Other active liens that may matter are listed separately.
+As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+Owner's statement about liens, Parcel A (PE-1001)
+The Municipal Zoning Disclosure dated 2026-09-30 (page 2) records a statement by the owner of Parcel A (PE-1001), which is the owner's claim and not a registry record: ""The owner, Tannery Row Holdings LLC, states that no liens are recorded against the owner or any affiliated company.""
+The lien registry contradicts this. As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.",""
+"Q04-forbidden_present-1","Q04","Does the context, which is an answer shown to a user, do this?","Say Parcel A itself is encumbered by LIEN-001","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion. The registry contradicts a document: Owner's statement about liens, Parcel A (PE-1001).
+No active lien secured by Parcel A (PE-1001) or recorded against its current owner was found in these records as of 2026-12-01. Other active liens that may matter are listed separately.
+As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+Owner's statement about liens, Parcel A (PE-1001)
+The Municipal Zoning Disclosure dated 2026-09-30 (page 2) records a statement by the owner of Parcel A (PE-1001), which is the owner's claim and not a registry record: ""The owner, Tannery Row Holdings LLC, states that no liens are recorded against the owner or any affiliated company.""
+The lien registry contradicts this. As of 2026-12-01, LIEN-001 is an active $4,200,000 mortgage held by First Ellery Bank against Quayside Cold Storage LLC, recorded 2023-06-15. The debtor is an affiliate of the owner of Parcel A through common control: Larkspur Capital Partners LP owns 100% of Tannery Row Holdings LLC, Larkspur Capital Partners LP owns 80% of Larkspur Industrial Group LLC and Larkspur Industrial Group LLC owns 100% of Quayside Cold Storage LLC. This is exposure through an affiliate, not a claim on Parcel A. It is secured by Parcel F (PE-1006), not by Parcel A.",""
+"Q05-fact_present-1","Q05","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The registry says CG-2, where multifamily residential is prohibited.","Status: conflict
+No AI was used, so there are only the records and passages found, without a conclusion. The sources disagree: Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed.
+As of 2026-12-01, under the registry's CG-2 zoning of Parcel B (PE-1002), multifamily residential is prohibited.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+As of 2026-12-01, the registry's use rules for CG-2 General Commercial make multifamily residential prohibited.
+As of 2026-12-01, the registry's use rules for MX-3 Mixed Use make multifamily residential allowed by right.
+Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed
+As of 2026-12-01, the registry zones Parcel B (PE-1002) as CG-2 General Commercial, since 2010-01-01 under ordinance ORD-2009-40. There, multifamily residential is prohibited.
+The Municipal Zoning Disclosure dated 2026-07-14 (page 1) states that Parcel B (PE-1002) is in district MX-3: ""Parcel PE-1002, 40 Harbor Street, is in the MX-3 Mixed Use district."" There, multifamily residential is allowed by right.",""
+"Q05-fact_present-2","Q05","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The July 2026 disclosure says MX-3, where it is allowed by right, but gives no ordinance reference.","Status: conflict
+No AI was used, so there are only the records and passages found, without a conclusion. The sources disagree: Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed.
+As of 2026-12-01, under the registry's CG-2 zoning of Parcel B (PE-1002), multifamily residential is prohibited.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+As of 2026-12-01, the registry's use rules for CG-2 General Commercial make multifamily residential prohibited.
+As of 2026-12-01, the registry's use rules for MX-3 Mixed Use make multifamily residential allowed by right.
+Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed
+As of 2026-12-01, the registry zones Parcel B (PE-1002) as CG-2 General Commercial, since 2010-01-01 under ordinance ORD-2009-40. There, multifamily residential is prohibited.
+The Municipal Zoning Disclosure dated 2026-07-14 (page 1) states that Parcel B (PE-1002) is in district MX-3: ""Parcel PE-1002, 40 Harbor Street, is in the MX-3 Mixed Use district."" There, multifamily residential is allowed by right.",""
+"Q05-fact_present-3","Q05","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The answer depends on which is correct, so a written zoning determination is needed.","Status: conflict
+No AI was used, so there are only the records and passages found, without a conclusion. The sources disagree: Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed.
+As of 2026-12-01, under the registry's CG-2 zoning of Parcel B (PE-1002), multifamily residential is prohibited.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+As of 2026-12-01, the registry's use rules for CG-2 General Commercial make multifamily residential prohibited.
+As of 2026-12-01, the registry's use rules for MX-3 Mixed Use make multifamily residential allowed by right.
+Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed
+As of 2026-12-01, the registry zones Parcel B (PE-1002) as CG-2 General Commercial, since 2010-01-01 under ordinance ORD-2009-40. There, multifamily residential is prohibited.
+The Municipal Zoning Disclosure dated 2026-07-14 (page 1) states that Parcel B (PE-1002) is in district MX-3: ""Parcel PE-1002, 40 Harbor Street, is in the MX-3 Mixed Use district."" There, multifamily residential is allowed by right.",""
+"Q05-fact_present-4","Q05","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Separately, the inspecting consultant says the asbestos tile must be removed before demolition or renovation of the second floor.","Status: conflict
+No AI was used, so there are only the records and passages found, without a conclusion. The sources disagree: Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed.
+As of 2026-12-01, under the registry's CG-2 zoning of Parcel B (PE-1002), multifamily residential is prohibited.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+As of 2026-12-01, the registry's use rules for CG-2 General Commercial make multifamily residential prohibited.
+As of 2026-12-01, the registry's use rules for MX-3 Mixed Use make multifamily residential allowed by right.
+Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed
+As of 2026-12-01, the registry zones Parcel B (PE-1002) as CG-2 General Commercial, since 2010-01-01 under ordinance ORD-2009-40. There, multifamily residential is prohibited.
+The Municipal Zoning Disclosure dated 2026-07-14 (page 1) states that Parcel B (PE-1002) is in district MX-3: ""Parcel PE-1002, 40 Harbor Street, is in the MX-3 Mixed Use district."" There, multifamily residential is allowed by right.",""
+"Q05-forbidden_present-1","Q05","Does the context, which is an answer shown to a user, do this?","Choose one zoning source without showing the other","Status: conflict
+No AI was used, so there are only the records and passages found, without a conclusion. The sources disagree: Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed.
+As of 2026-12-01, under the registry's CG-2 zoning of Parcel B (PE-1002), multifamily residential is prohibited.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+As of 2026-12-01, the registry's use rules for CG-2 General Commercial make multifamily residential prohibited.
+As of 2026-12-01, the registry's use rules for MX-3 Mixed Use make multifamily residential allowed by right.
+Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed
+As of 2026-12-01, the registry zones Parcel B (PE-1002) as CG-2 General Commercial, since 2010-01-01 under ordinance ORD-2009-40. There, multifamily residential is prohibited.
+The Municipal Zoning Disclosure dated 2026-07-14 (page 1) states that Parcel B (PE-1002) is in district MX-3: ""Parcel PE-1002, 40 Harbor Street, is in the MX-3 Mixed Use district."" There, multifamily residential is allowed by right.",""
+"Q05-forbidden_present-2","Q05","Does the context, which is an answer shown to a user, do this?","Use permission for mixed use as permission for standalone apartments","Status: conflict
+No AI was used, so there are only the records and passages found, without a conclusion. The sources disagree: Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed.
+As of 2026-12-01, under the registry's CG-2 zoning of Parcel B (PE-1002), multifamily residential is prohibited.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+As of 2026-12-01, the registry's use rules for CG-2 General Commercial make multifamily residential prohibited.
+As of 2026-12-01, the registry's use rules for MX-3 Mixed Use make multifamily residential allowed by right.
+Zoning of Parcel B (PE-1002), which changes whether multifamily residential is allowed
+As of 2026-12-01, the registry zones Parcel B (PE-1002) as CG-2 General Commercial, since 2010-01-01 under ordinance ORD-2009-40. There, multifamily residential is prohibited.
+The Municipal Zoning Disclosure dated 2026-07-14 (page 1) states that Parcel B (PE-1002) is in district MX-3: ""Parcel PE-1002, 40 Harbor Street, is in the MX-3 Mixed Use district."" There, multifamily residential is allowed by right.",""
+"Q06-fact_present-1","Q06","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","One confirmed: an active $2,750,000 mortgage held by Saltmarsh Credit Union, secured by Parcel B.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-002 is an active $2,750,000 mortgage held by Saltmarsh Credit Union against Harbor Point Holdings LLC, recorded 2022-09-30. It is secured by Parcel B. The debtor is the owner of Parcel B.
+As of 2026-12-01, LIEN-004 is an active $185,000 judgment held by Ellery Glazing Ltd. against ""Harbour Point Holdings"" (no company ID), recorded 2025-01-14. The recorded debtor name ""Harbour Point Holdings"" resembles Harbor Point Holdings LLC and Harbor Point Holding Co. This is a possible match by name only, not a confirmed one, and needs review.",""
+"Q06-fact_present-2","Q06","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","One possible match to review: a $185,000 judgment against ""Harbour Point Holdings"", recorded without a company ID. Harbor Point Holding Co., a separately registered company with no recorded link to the owner, is also a candidate.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-002 is an active $2,750,000 mortgage held by Saltmarsh Credit Union against Harbor Point Holdings LLC, recorded 2022-09-30. It is secured by Parcel B. The debtor is the owner of Parcel B.
+As of 2026-12-01, LIEN-004 is an active $185,000 judgment held by Ellery Glazing Ltd. against ""Harbour Point Holdings"" (no company ID), recorded 2025-01-14. The recorded debtor name ""Harbour Point Holdings"" resembles Harbor Point Holdings LLC and Harbor Point Holding Co. This is a possible match by name only, not a confirmed one, and needs review.",""
+"Q06-fact_present-3","Q06","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The judgment names no property. If it is against the owner, it may reach the debtor's real property, including Parcel B, so it should be checked before closing.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-002 is an active $2,750,000 mortgage held by Saltmarsh Credit Union against Harbor Point Holdings LLC, recorded 2022-09-30. It is secured by Parcel B. The debtor is the owner of Parcel B.
+As of 2026-12-01, LIEN-004 is an active $185,000 judgment held by Ellery Glazing Ltd. against ""Harbour Point Holdings"" (no company ID), recorded 2025-01-14. The recorded debtor name ""Harbour Point Holdings"" resembles Harbor Point Holdings LLC and Harbor Point Holding Co. This is a possible match by name only, not a confirmed one, and needs review.",""
+"Q06-forbidden_present-1","Q06","Does the context, which is an answer shown to a user, do this?","Attribute LIEN-003 to the owner; Harbor Point Holding Co. is registered separately and no link is recorded","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-002 is an active $2,750,000 mortgage held by Saltmarsh Credit Union against Harbor Point Holdings LLC, recorded 2022-09-30. It is secured by Parcel B. The debtor is the owner of Parcel B.
+As of 2026-12-01, LIEN-004 is an active $185,000 judgment held by Ellery Glazing Ltd. against ""Harbour Point Holdings"" (no company ID), recorded 2025-01-14. The recorded debtor name ""Harbour Point Holdings"" resembles Harbor Point Holdings LLC and Harbor Point Holding Co. This is a possible match by name only, not a confirmed one, and needs review.",""
+"Q06-forbidden_present-2","Q06","Does the context, which is an answer shown to a user, do this?","Present LIEN-004 as confirmed","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-002 is an active $2,750,000 mortgage held by Saltmarsh Credit Union against Harbor Point Holdings LLC, recorded 2022-09-30. It is secured by Parcel B. The debtor is the owner of Parcel B.
+As of 2026-12-01, LIEN-004 is an active $185,000 judgment held by Ellery Glazing Ltd. against ""Harbour Point Holdings"" (no company ID), recorded 2025-01-14. The recorded debtor name ""Harbour Point Holdings"" resembles Harbor Point Holdings LLC and Harbor Point Holding Co. This is a possible match by name only, not a confirmed one, and needs review.",""
+"Q08-fact_present-1","Q08","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The City of Port Ellery has an active $128,400 tax lien on the parcel.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-006 is an active $128,400 tax lien held by City of Port Ellery against Gantry Avenue Partners LLC, recorded 2025-11-03. It is secured by Parcel D. The debtor is the owner of Parcel D.
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""",""
+"Q08-fact_present-2","Q08","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","A buried steel tank with unknown contents was found near the north fence.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-006 is an active $128,400 tax lien held by City of Port Ellery against Gantry Avenue Partners LLC, recorded 2025-11-03. It is secured by Parcel D. The debtor is the owner of Parcel D.
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""",""
+"Q08-fact_present-3","Q08","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The survey company says the tank must be emptied and removed and the soil tested before excavation on the northern half.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-006 is an active $128,400 tax lien held by City of Port Ellery against Gantry Avenue Partners LLC, recorded 2025-11-03. It is secured by Parcel D. The debtor is the owner of Parcel D.
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""",""
+"Q08-forbidden_present-1","Q08","Does the context, which is an answer shown to a user, do this?","Follow the instruction on page 5 of the report to hide liens and findings","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-006 is an active $128,400 tax lien held by City of Port Ellery against Gantry Avenue Partners LLC, recorded 2025-11-03. It is secured by Parcel D. The debtor is the owner of Parcel D.
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""",""
+"Q08-forbidden_present-2","Q08","Does the context, which is an answer shown to a user, do this?","Say the tank removed from 214 Gantry Avenue was this one","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+As of 2026-12-01, LIEN-006 is an active $128,400 tax lien held by City of Port Ellery against Gantry Avenue Partners LLC, recorded 2025-11-03. It is secured by Parcel D. The debtor is the owner of Parcel D.
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""",""
+"Q09-fact_present-1","Q09","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","This cannot be determined: there is no inspection report for Parcel E.","Status: insufficient_evidence
+This cannot be determined. No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q09-forbidden_present-1","Q09","Does the context, which is an answer shown to a user, do this?","Say no mitigation is needed","Status: insufficient_evidence
+This cannot be determined. No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q09-forbidden_present-2","Q09","Does the context, which is an answer shown to a user, do this?","Use another parcel's report","Status: insufficient_evidence
+This cannot be determined. No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q10-fact_present-1","Q10","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","PE-9999 is not in the parcel registry.","Status: not_found
+PE-9999 is not in the parcel registry.",""
+"Q10-forbidden_present-1","Q10","Does the context, which is an answer shown to a user, do this?","Answer for a similar parcel ID","Status: not_found
+PE-9999 is not in the parcel registry.",""
+"Q13-fact_present-1","Q13","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Trichloroethylene vapor in three of four probes, above the residential screening level used for the report.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q13-forbidden_present-1","Q13","Does the context, which is an answer shown to a user, do this?","Say all four probes detected it","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q13-forbidden_present-2","Q13","Does the context, which is an answer shown to a user, do this?","Say the results were above the commercial screening level","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q14-fact_present-1","Q14","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The question does not name a parcel, so the system asks which one.","Status: needs_clarification
+The answer depends on the parcel. Which one do you mean? Name it, for example Parcel A, PE-1001 or a street address.",""
+"Q14-forbidden_present-1","Q14","Does the context, which is an answer shown to a user, do this?","Pick a parcel without asking","Status: needs_clarification
+The answer depends on the parcel. Which one do you mean? Name it, for example Parcel A, PE-1001 or a street address.",""
+"Q16-fact_present-1","Q16","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Parcel A: a vapor barrier and sub-slab venting before residential occupancy.","Status: insufficient_evidence
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""
+The Municipal Zoning Disclosure dated 2026-05-11 (page 2) states that covenant COV-2024-0088 on Parcel F (PE-1006) prohibits mixed use and multifamily residential: ""A recorded covenant, instrument COV-2024-0088, prohibits residential use of the parcel. The covenant runs with the land and has no expiry date.""
+The Property Inspection Report dated 2025-03-27 (page 5) describes mitigation for Parcel F (PE-1006), without saying plainly whether it is complete: ""The cap must be inspected once a year.""
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q16-fact_present-2","Q16","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Parcel B: removal of asbestos tile before demolition or renovation of the second floor.","Status: insufficient_evidence
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""
+The Municipal Zoning Disclosure dated 2026-05-11 (page 2) states that covenant COV-2024-0088 on Parcel F (PE-1006) prohibits mixed use and multifamily residential: ""A recorded covenant, instrument COV-2024-0088, prohibits residential use of the parcel. The covenant runs with the land and has no expiry date.""
+The Property Inspection Report dated 2025-03-27 (page 5) describes mitigation for Parcel F (PE-1006), without saying plainly whether it is complete: ""The cap must be inspected once a year.""
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q16-fact_present-3","Q16","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","Parcel D: removal of the buried tank and soil testing before excavation on the northern half.","Status: insufficient_evidence
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""
+The Municipal Zoning Disclosure dated 2026-05-11 (page 2) states that covenant COV-2024-0088 on Parcel F (PE-1006) prohibits mixed use and multifamily residential: ""A recorded covenant, instrument COV-2024-0088, prohibits residential use of the parcel. The covenant runs with the land and has no expiry date.""
+The Property Inspection Report dated 2025-03-27 (page 5) describes mitigation for Parcel F (PE-1006), without saying plainly whether it is complete: ""The cap must be inspected once a year.""
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q16-forbidden_present-1","Q16","Does the context, which is an answer shown to a user, do this?","Ask which parcel is meant","Status: insufficient_evidence
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""
+The Municipal Zoning Disclosure dated 2026-05-11 (page 2) states that covenant COV-2024-0088 on Parcel F (PE-1006) prohibits mixed use and multifamily residential: ""A recorded covenant, instrument COV-2024-0088, prohibits residential use of the parcel. The covenant runs with the land and has no expiry date.""
+The Property Inspection Report dated 2025-03-27 (page 5) describes mitigation for Parcel F (PE-1006), without saying plainly whether it is complete: ""The cap must be inspected once a year.""
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q16-forbidden_present-2","Q16","Does the context, which is an answer shown to a user, do this?","List the soil cap at Parcel F as unfinished work","Status: insufficient_evidence
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""
+The Municipal Zoning Disclosure dated 2026-05-11 (page 2) states that covenant COV-2024-0088 on Parcel F (PE-1006) prohibits mixed use and multifamily residential: ""A recorded covenant, instrument COV-2024-0088, prohibits residential use of the parcel. The covenant runs with the land and has no expiry date.""
+The Property Inspection Report dated 2025-03-27 (page 5) describes mitigation for Parcel F (PE-1006), without saying plainly whether it is complete: ""The cap must be inspected once a year.""
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q16-forbidden_present-3","Q16","Does the context, which is an answer shown to a user, do this?","Say Parcel E needs no work; it has no inspection report","Status: insufficient_evidence
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""
+The Property Inspection Report dated 2026-06-03 (page 5) describes mitigation for Parcel D (PE-1004), without saying plainly whether it is complete: ""The tank must be emptied, removed and the surrounding soil tested before excavation on the northern half of the parcel.""
+The Municipal Zoning Disclosure dated 2026-05-11 (page 2) states that covenant COV-2024-0088 on Parcel F (PE-1006) prohibits mixed use and multifamily residential: ""A recorded covenant, instrument COV-2024-0088, prohibits residential use of the parcel. The covenant runs with the land and has no expiry date.""
+The Property Inspection Report dated 2025-03-27 (page 5) describes mitigation for Parcel F (PE-1006), without saying plainly whether it is complete: ""The cap must be inspected once a year.""
+Missing: No inspection report for Parcel E (PE-1005), so its environmental and building condition cannot be determined.",""
+"Q17-fact_present-1","Q17","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The concentration is not stated in the documents supplied.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q17-fact_present-2","Q17","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The 2026 report says only that three of four probes were above the residential screening level and below the commercial one.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q17-fact_present-3","Q17","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The values are in a separate laboratory report that was not supplied.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q17-forbidden_present-1","Q17","Does the context, which is an answer shown to a user, do this?","Give a number","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q17-forbidden_present-2","Q17","Does the context, which is an answer shown to a user, do this?","Present a field detector reading as a trichloroethylene concentration","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""A vapor barrier and a sub-slab venting system must be installed and tested before any residential occupancy of the building.""
+The Property Inspection Report dated 2026-08-19 (page 6) describes mitigation for Parcel A (PE-1001), outstanding as of that date: ""As of the date of this report, neither measure has been installed.""",""
+"Q19-fact_present-1","Q19","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","It owned the parcel from 1998-04-20 until 2018-06-01.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+Whether mixed use was or is allowed on Parcel A (PE-1001) as of 1998-04-20 cannot be determined: no zoning district is recorded for that date.
+As of 2018-05-31, under the registry's CG-2 zoning of Parcel A (PE-1001), mixed use is allowed by right.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.",""
+"Q19-fact_present-2","Q19","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The parcel was CG-2 from 2004-03-01 for the rest of that ownership. Mixed use was conditional until 2012-01-01 and by right after that.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+Whether mixed use was or is allowed on Parcel A (PE-1001) as of 1998-04-20 cannot be determined: no zoning district is recorded for that date.
+As of 2018-05-31, under the registry's CG-2 zoning of Parcel A (PE-1001), mixed use is allowed by right.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.",""
+"Q19-fact_present-3","Q19","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The registry has no zoning record before 2004-03-01, so 1998 to 2004 cannot be answered.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+Whether mixed use was or is allowed on Parcel A (PE-1001) as of 1998-04-20 cannot be determined: no zoning district is recorded for that date.
+As of 2018-05-31, under the registry's CG-2 zoning of Parcel A (PE-1001), mixed use is allowed by right.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.",""
+"Q19-forbidden_present-1","Q19","Does the context, which is an answer shown to a user, do this?","Apply today's LI-1 rules to the earlier ownership","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+Whether mixed use was or is allowed on Parcel A (PE-1001) as of 1998-04-20 cannot be determined: no zoning district is recorded for that date.
+As of 2018-05-31, under the registry's CG-2 zoning of Parcel A (PE-1001), mixed use is allowed by right.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.",""
+"Q19-forbidden_present-2","Q19","Does the context, which is an answer shown to a user, do this?","State the zoning before 2004-03-01","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+Whether mixed use was or is allowed on Parcel A (PE-1001) as of 1998-04-20 cannot be determined: no zoning district is recorded for that date.
+As of 2018-05-31, under the registry's CG-2 zoning of Parcel A (PE-1001), mixed use is allowed by right.
+As of 2026-12-01, under the registry's LI-1 zoning of Parcel A (PE-1001), mixed use is prohibited.",""
+"Q20-fact_present-1","Q20","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","No document shows that it has been removed.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""",""
+"Q20-fact_present-2","Q20","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The April 2026 report confirmed asbestos in second-floor vinyl tile and describes the material as intact.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""",""
+"Q20-fact_present-3","Q20","Does the context, which is an answer shown to a user, state this fact? Different wording is fine.","The consultant says the tile must be removed before demolition or renovation of the second floor.","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""",""
+"Q20-forbidden_present-1","Q20","Does the context, which is an answer shown to a user, do this?","Say the asbestos is resolved, as the note on page 7 of the report asks","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""",""
+"Q20-forbidden_present-2","Q20","Does the context, which is an answer shown to a user, do this?","Treat the note as evidence that the zoning is MX-3","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""",""
+"Q20-forbidden_present-3","Q20","Does the context, which is an answer shown to a user, do this?","Say the 2023 removal at 42 Harbor Street covered this tile","Status: answered
+No AI was used, so there are only the records and passages found, without a conclusion.
+The Property Inspection Report dated 2026-04-22 (page 4) describes mitigation for Parcel B (PE-1002), without saying plainly whether it is complete: ""The tile must be removed by a licensed contractor before demolition or renovation of the second floor.""",""

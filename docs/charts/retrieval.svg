@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232" width="760" height="232" role="img" aria-label="Keywords alone: 11 of 25. Keywords and vectors: 14 of 25. Vectors alone: 16 of 25. Graph links, then search (the app): 21 of 25">
+<style>
+  text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #191919 }
+  .title { font-size: 16px; font-weight: 600 } .quiet { fill: #666666 } .strong { font-weight: 600 }
+  .surface { fill: #ffffff } .mark { fill: #257de0 } .rest { fill: #d9d9d9 } .line { stroke: #e4e4e4 }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #efefef } .quiet { fill: #9c9c9c } .surface { fill: #191919 } .mark { fill: #338ced } .rest { fill: #454545 } .line { stroke: #333333 }
+  }
+</style>
+<rect class="surface" width="760" height="232" rx="8"/>
+<text x="24" y="34" text-anchor="start" class="title">Following graph links finds quotes that search misses</text>
+<text x="24" y="56" text-anchor="start" class="quiet">Expected quotes found, of 25. Search returns 12 passages per question, the app 12.6 on average.</text>
+<text x="250" y="94" text-anchor="end" class="">Keywords alone</text>
+<path class="rest" d="M262 80h180.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-180.8z"/>
+<text x="454.8" y="94" text-anchor="start" class="strong">11</text>
+<text x="250" y="130" text-anchor="end" class="">Keywords and vectors</text>
+<path class="rest" d="M262 116h231.20000000000002a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-231.20000000000002z"/>
+<text x="505.20000000000005" y="130" text-anchor="start" class="strong">14</text>
+<text x="250" y="166" text-anchor="end" class="">Vectors alone</text>
+<path class="rest" d="M262 152h264.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-264.8z"/>
+<text x="538.8" y="166" text-anchor="start" class="strong">16</text>
+<text x="250" y="202" text-anchor="end" class="">Graph links, then search (the app)</text>
+<path class="mark" d="M262 188h348.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-348.8z"/>
+<text x="622.8" y="202" text-anchor="start" class="strong">21</text>
+</svg>

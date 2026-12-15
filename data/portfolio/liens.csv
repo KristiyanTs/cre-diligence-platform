@@ -1,0 +1,789 @@
+lien_id,lien_type,holder,debtor_company_id,debtor_name_as_recorded,secured_parcel_id,amount_usd,status,recorded_date,released_date,instrument_ref
+LIEN-1001,judgment,Copperline Plumbing Inc.,C-1164,Dovetail Investments LLC,PE-1010,181000,active,2024-01-16,,INS-2024-1010
+LIEN-1002,mortgage,Oriel Commercial Lending,C-1198,257 Ironside Street LLC,PE-1017,5310000,active,2025-02-25,,INS-2025-1017
+LIEN-1003,mechanics,Verity Legal Services LLP,C-1206,186 Linden Road LP,PE-1027,193600,active,2025-01-24,,INS-2025-1027
+LIEN-1004,mechanics,Summit Scaffolding Inc.,C-1211,18 Beacon Road LLC,PE-1032,111000,active,2025-08-25,,INS-2025-1032
+LIEN-1005,mortgage,Oriel Commercial Lending,C-1215,407 Juniper Road LP,PE-1038,4700000,active,2025-04-09,,INS-2025-1038
+LIEN-1006,tax,Ellery County Treasurer,C-1217,298 Station Avenue LLC,PE-1042,70100,active,2025-07-16,,INS-2025-1042
+LIEN-1007,judgment,Copperline Plumbing Inc.,C-1231,347 Granary Row LP,PE-1058,164300,active,2025-11-15,,INS-2025-1058
+LIEN-1008,mortgage,Meridian Building Society,C-1232,321 Weaver Avenue LLC,PE-1059,1960000,active,2024-05-09,,INS-2024-1059
+LIEN-1009,judgment,Summit Scaffolding Inc.,C-1233,227 Quince Row LLC,PE-1060,205400,active,2024-06-01,,INS-2024-1060
+LIEN-1010,mortgage,Oriel Commercial Lending,C-1234,173 Wharf Avenue LP,PE-1061,550000,active,2024-04-08,,INS-2024-1061
+LIEN-1011,mortgage,Third Coast Mutual,C-1235,479 Orchard Avenue LLC,PE-1062,4320000,released,2025-06-03,2026-06-09,INS-2025-1062
+LIEN-1012,mortgage,Oriel Commercial Lending,C-1242,421 Heron Road LP,PE-1069,3720000,active,2024-06-28,,INS-2024-1069
+LIEN-1013,mechanics,Summit Scaffolding Inc.,C-1244,274 Linden Row LLC,PE-1072,181600,active,2024-01-15,,INS-2024-1072
+LIEN-1014,tax,Ellery County Treasurer,C-1248,123 Ferry Court LP,PE-1077,147000,active,2024-02-04,,INS-2024-1077
+LIEN-1015,judgment,Fenwick Electrical Ltd.,C-1261,434 Parade Row LP,PE-1094,95100,active,2025-04-15,,INS-2025-1094
+LIEN-1016,tax,Ellery County Treasurer,C-1263,310 Garnet Avenue LLC,PE-1096,137500,active,2025-06-08,,INS-2025-1096
+LIEN-1017,judgment,Fenwick Electrical Ltd.,C-1271,10 Quince Court LLC,PE-1107,189100,active,2024-01-20,,INS-2024-1107
+LIEN-1018,tax,Ellery County Treasurer,C-1281,188 Osprey Street LLC,PE-1118,96200,active,2025-03-03,,INS-2025-1118
+LIEN-1019,mortgage,Oriel Commercial Lending,C-1282,450 Quarry Road LLC,PE-1119,1860000,active,2025-12-15,,INS-2025-1119
+LIEN-1020,mortgage,Meridian Building Society,C-1285,316 Larch Street LLC,PE-1125,5750000,active,2025-09-25,,INS-2025-1125
+LIEN-1021,mortgage,Meridian Building Society,C-1307,187 Vintner Court LLC,PE-1152,1870000,active,2025-12-15,,INS-2025-1152
+LIEN-1022,mortgage,Pennant Trust Company,C-1327,386 Umber Court LP,PE-1174,4480000,active,2024-07-17,,INS-2024-1174
+LIEN-1023,mortgage,Third Coast Mutual,C-1336,330 Cooper Court LLC,PE-1187,2810000,released,2024-11-06,2026-09-14,INS-2024-1187
+LIEN-1024,judgment,Copperline Plumbing Inc.,C-1342,57 Ferry Row LP,PE-1194,14400,active,2024-03-23,,INS-2024-1194
+LIEN-1025,judgment,Verity Legal Services LLP,C-1343,248 Anchor Street LLC,PE-1195,136300,active,2025-03-08,,INS-2025-1195
+LIEN-1026,mortgage,Oriel Commercial Lending,C-1347,305 Pilot Court LP,PE-1199,1340000,released,2025-10-05,2026-09-28,INS-2025-1199
+LIEN-1027,mortgage,Meridian Building Society,C-1352,300 Parade Court LLC,PE-1204,3590000,released,2025-12-12,2026-05-03,INS-2025-1204
+LIEN-1028,judgment,Fenwick Electrical Ltd.,C-1363,197 Ropewalk Lane LLC,PE-1215,202700,released,2024-07-22,2026-03-05,INS-2024-1215
+LIEN-1029,mortgage,Third Coast Mutual,C-1365,40 Weaver Lane LP,PE-1221,510000,active,2025-05-13,,INS-2025-1221
+LIEN-1030,judgment,Summit Scaffolding Inc.,C-1372,466 Market Road LLC,PE-1232,76100,active,2025-06-20,,INS-2025-1232
+LIEN-1031,tax,Ellery County Treasurer,C-1376,184 Saddler Avenue LLC,PE-1237,233500,active,2024-06-24,,INS-2024-1237
+LIEN-1032,mortgage,Brackwater Savings Bank,C-1382,156 Wharf Avenue LP,PE-1244,2530000,active,2024-08-09,,INS-2024-1244
+LIEN-1033,mechanics,Verity Legal Services LLP,C-1039,Penrose Investments LLC,PE-1246,17300,active,2024-03-04,,INS-2024-1246
+LIEN-1034,mortgage,Meridian Building Society,C-1399,307 Northgate Lane LLC,PE-1266,2730000,active,2025-12-10,,INS-2025-1266
+LIEN-1035,mechanics,Summit Scaffolding Inc.,C-1400,173 Northgate Court LP,PE-1268,143500,active,2025-01-22,,INS-2025-1268
+LIEN-1036,mortgage,Oriel Commercial Lending,C-1420,370 Vintner Lane LLC,PE-1290,670000,active,2025-06-06,,INS-2025-1290
+LIEN-1037,judgment,Summit Scaffolding Inc.,C-1425,385 Salter Road LP,PE-1295,137900,active,2025-05-09,,INS-2025-1295
+LIEN-1038,mortgage,Third Coast Mutual,C-1426,153 Cutler Road LLC,PE-1296,2940000,active,2025-11-20,,INS-2025-1296
+LIEN-1039,mortgage,Pennant Trust Company,C-1429,423 Umber Avenue LLC,PE-1301,2860000,active,2025-11-09,,INS-2025-1301
+LIEN-1040,mechanics,Copperline Plumbing Inc.,C-1430,454 Mason Road LLC,PE-1302,41900,active,2024-12-16,,INS-2024-1302
+LIEN-1041,mortgage,Pennant Trust Company,C-1436,46 Quince Lane LP,PE-1309,4320000,active,2025-03-27,,INS-2025-1309
+LIEN-1042,mortgage,Pennant Trust Company,C-1438,43 Saddler Court LLC,PE-1311,1590000,active,2025-08-15,,INS-2025-1311
+LIEN-1043,judgment,Summit Scaffolding Inc.,C-1441,166 Chandler Row LLC,PE-1314,45500,active,2025-06-15,,INS-2025-1314
+LIEN-1044,mortgage,Brackwater Savings Bank,C-1442,309 Canal Court LLC,PE-1315,1060000,active,2024-09-23,,INS-2024-1315
+LIEN-1045,judgment,Summit Scaffolding Inc.,C-1447,448 Cutler Court LLC,PE-1320,54500,active,2024-12-14,,INS-2024-1320
+LIEN-1046,judgment,Summit Scaffolding Inc.,C-1451,87 Thistle Lane LP,PE-1325,193800,active,2025-08-03,,INS-2025-1325
+LIEN-1047,mortgage,Meridian Building Society,C-1452,313 Depot Row LP,PE-1326,4820000,active,2024-02-25,,INS-2024-1326
+LIEN-1048,mortgage,Third Coast Mutual,C-1453,338 Salter Avenue LLC,PE-1327,5840000,active,2025-05-04,,INS-2025-1327
+LIEN-1049,mortgage,Third Coast Mutual,C-1458,56 Market Court LLC,PE-1332,810000,active,2024-03-23,,INS-2024-1332
+LIEN-1050,judgment,Fenwick Electrical Ltd.,C-1460,234 Ridge Court LLC,PE-1334,111200,active,2025-10-24,,INS-2025-1334
+LIEN-1051,judgment,Verity Legal Services LLP,C-1463,127 Cooper Lane LLC,PE-1338,222000,active,2025-05-18,,INS-2025-1338
+LIEN-1052,tax,Ellery County Treasurer,C-1490,362 Granary Lane LLC,PE-1373,184000,active,2025-11-03,,INS-2025-1373
+LIEN-1053,tax,Ellery County Treasurer,C-1491,401 Juniper Lane LP,PE-1374,205000,active,2024-07-13,,INS-2024-1374
+LIEN-1054,judgment,Copperline Plumbing Inc.,C-1500,12 Cutler Court LLC,PE-1386,34300,active,2025-06-02,,INS-2025-1386
+LIEN-1055,tax,Ellery County Treasurer,C-1502,107 Bridge Avenue LP,PE-1388,238300,active,2025-07-20,,INS-2025-1388
+LIEN-1056,judgment,Fenwick Electrical Ltd.,C-1509,332 Thistle Court LP,PE-1395,107400,active,2025-11-05,,INS-2025-1395
+LIEN-1057,mortgage,Meridian Building Society,C-1510,406 Kiln Lane LLC,PE-1396,4780000,active,2025-09-13,,INS-2025-1396
+LIEN-1058,mechanics,Copperline Plumbing Inc.,C-1523,108 Umber Avenue LP,PE-1410,186600,active,2025-08-14,,INS-2025-1410
+LIEN-1059,mortgage,Oriel Commercial Lending,C-1182,Brightwater Investments LLC,PE-1421,1030000,active,2024-01-21,,INS-2024-1421
+LIEN-1060,mechanics,Summit Scaffolding Inc.,C-1542,208 Salter Row LLC,PE-1434,203200,active,2025-11-12,,INS-2025-1434
+LIEN-1061,mortgage,Third Coast Mutual,C-1545,479 Willow Lane LLC,PE-1438,4900000,active,2024-08-08,,INS-2024-1438
+LIEN-1062,mortgage,Oriel Commercial Lending,C-1551,253 Parade Road LLC,PE-1444,4690000,active,2024-07-02,,INS-2024-1444
+LIEN-1063,judgment,Verity Legal Services LLP,C-1555,145 Ropewalk Row LP,PE-1448,21200,active,2024-06-06,,INS-2024-1448
+LIEN-1064,judgment,Fenwick Electrical Ltd.,C-1562,120 Ropewalk Row LLC,PE-1455,136300,released,2024-04-07,2026-10-03,INS-2024-1455
+LIEN-1065,mortgage,Meridian Building Society,C-1571,383 Juniper Avenue LLC,PE-1465,4440000,active,2024-04-20,,INS-2024-1465
+LIEN-1066,mortgage,Pennant Trust Company,C-1574,415 Ironside Street LLC,PE-1468,1230000,active,2025-04-08,,INS-2025-1468
+LIEN-1067,mortgage,Oriel Commercial Lending,C-1578,288 Parade Lane LP,PE-1475,5930000,active,2025-09-14,,INS-2025-1475
+LIEN-1068,mortgage,Brackwater Savings Bank,C-1586,459 Pilot Row LP,PE-1485,2620000,active,2025-11-27,,INS-2025-1485
+LIEN-1069,mortgage,Brackwater Savings Bank,C-1592,279 Cooper Street LLC,PE-1492,1500000,active,2024-06-11,,INS-2024-1492
+LIEN-1070,mortgage,Oriel Commercial Lending,C-1595,80 Orchard Avenue LP,PE-1497,5150000,active,2024-02-03,,INS-2024-1497
+LIEN-1071,mortgage,Brackwater Savings Bank,C-1020,Kestrelmoor Estates LP,PE-1509,2360000,active,2024-01-24,,INS-2024-1509
+LIEN-1072,mechanics,Fenwick Electrical Ltd.,C-1610,447 Linden Road LP,PE-1517,165100,active,2024-04-17,,INS-2024-1517
+LIEN-1073,mortgage,Third Coast Mutual,C-1612,79 Linden Lane LLC,PE-1521,4950000,released,2025-08-12,2026-03-07,INS-2025-1521
+LIEN-1074,tax,Ellery County Treasurer,C-1613,8 Quince Court LLC,PE-1522,193200,active,2025-07-26,,INS-2025-1522
+LIEN-1075,mechanics,Copperline Plumbing Inc.,C-1616,16 Willow Road LLC,PE-1525,182700,active,2024-08-26,,INS-2024-1525
+LIEN-1076,mortgage,Third Coast Mutual,C-1628,390 Cutler Avenue LP,PE-1538,3320000,active,2024-06-12,,INS-2024-1538
+LIEN-1077,mortgage,Oriel Commercial Lending,C-1633,421 Cooper Row LLC,PE-1543,3630000,active,2024-10-06,,INS-2024-1543
+LIEN-1078,judgment,Summit Scaffolding Inc.,C-1634,252 Quince Lane LP,PE-1544,156200,active,2024-04-09,,INS-2024-1544
+LIEN-1079,tax,Ellery County Treasurer,C-1635,48 Quarry Row LLC,PE-1545,239700,active,2025-01-12,,INS-2025-1545
+LIEN-1080,mortgage,Third Coast Mutual,C-1637,394 Linden Street LP,PE-1547,5280000,active,2025-02-03,,INS-2025-1547
+LIEN-1081,tax,Ellery County Treasurer,C-1642,336 Mason Road LLC,PE-1552,180500,active,2025-05-02,,INS-2025-1552
+LIEN-1082,tax,Ellery County Treasurer,C-1643,118 Market Row LP,PE-1553,40100,active,2024-11-07,,INS-2024-1553
+LIEN-1083,mortgage,Brackwater Savings Bank,C-1650,251 Depot Row LP,PE-1560,4330000,active,2025-06-27,,INS-2025-1560
+LIEN-1084,tax,Ellery County Treasurer,C-1652,428 Ridge Court LLC,PE-1563,37000,active,2025-12-24,,INS-2025-1563
+LIEN-1085,judgment,Copperline Plumbing Inc.,C-1663,403 Ropewalk Street LLC,PE-1575,211800,active,2025-04-19,,INS-2025-1575
+LIEN-1086,mortgage,Meridian Building Society,C-1670,204 Granary Row LLC,PE-1583,4630000,active,2024-02-27,,INS-2024-1583
+LIEN-1087,tax,Ellery County Treasurer,C-1674,463 Ridge Street LLC,PE-1587,12000,active,2024-11-05,,INS-2024-1587
+LIEN-1088,mortgage,Meridian Building Society,C-1678,245 Willow Avenue LP,PE-1591,2670000,active,2025-01-03,,INS-2025-1591
+LIEN-1089,mortgage,Oriel Commercial Lending,C-1685,89 Umber Row LLC,PE-1601,450000,released,2024-01-04,2026-02-17,INS-2024-1601
+LIEN-1090,mortgage,Brackwater Savings Bank,C-1689,1 Depot Road LLC,PE-1605,4700000,active,2025-11-14,,INS-2025-1605
+LIEN-1091,mortgage,Meridian Building Society,C-1697,99 Cutler Street LLC,PE-1614,420000,active,2025-05-16,,INS-2025-1614
+LIEN-1092,mortgage,Pennant Trust Company,C-1713,461 Quarry Lane LLC,PE-1633,5790000,active,2025-11-18,,INS-2025-1633
+LIEN-1093,tax,Ellery County Treasurer,C-1714,165 Wharf Street LP,PE-1634,21300,active,2024-08-16,,INS-2024-1634
+LIEN-1094,mortgage,Oriel Commercial Lending,C-1718,384 Mason Street LLC,PE-1638,4280000,active,2024-08-08,,INS-2024-1638
+LIEN-1095,judgment,Fenwick Electrical Ltd.,C-1733,46 Northgate Court LLC,PE-1655,142100,active,2024-09-08,,INS-2024-1655
+LIEN-1096,mechanics,Verity Legal Services LLP,C-1739,329 Saddler Lane LLC,PE-1665,64600,released,2024-09-13,2026-04-28,INS-2024-1665
+LIEN-1097,mortgage,Brackwater Savings Bank,C-1750,441 Canal Street LLC,PE-1678,1410000,active,2024-11-13,,INS-2024-1678
+LIEN-1098,mortgage,Brackwater Savings Bank,C-1752,3 Willow Street LLC,PE-1680,4800000,active,2025-04-19,,INS-2025-1680
+LIEN-1099,mortgage,Meridian Building Society,C-1755,278 Wharf Street LLC,PE-1683,4070000,active,2024-05-22,,INS-2024-1683
+LIEN-1100,mortgage,Brackwater Savings Bank,C-1761,264 Ropewalk Row LP,PE-1689,2350000,active,2025-05-01,,INS-2025-1689
+LIEN-1101,tax,Ellery County Treasurer,C-1763,149 Anchor Road LP,PE-1691,45900,released,2025-01-01,2026-02-08,INS-2025-1691
+LIEN-1102,mortgage,Third Coast Mutual,C-1768,18 Anchor Street LP,PE-1697,3690000,active,2025-02-03,,INS-2025-1697
+LIEN-1103,tax,Ellery County Treasurer,C-1771,78 Mason Avenue LLC,PE-1700,101800,active,2025-02-25,,INS-2025-1700
+LIEN-1104,tax,Ellery County Treasurer,C-1772,251 Lantern Row LP,PE-1701,127400,active,2025-08-24,,INS-2025-1701
+LIEN-1105,mechanics,Copperline Plumbing Inc.,C-1773,246 Mercer Court LLC,PE-1702,27000,active,2025-06-25,,INS-2025-1702
+LIEN-1106,mortgage,Third Coast Mutual,C-1775,125 Kiln Avenue LP,PE-1704,4680000,released,2024-12-10,2026-10-14,INS-2024-1704
+LIEN-1107,tax,Ellery County Treasurer,C-1777,447 Juniper Avenue LLC,PE-1706,23200,active,2025-08-17,,INS-2025-1706
+LIEN-1108,mechanics,Copperline Plumbing Inc.,C-1779,130 Garnet Lane LLC,PE-1711,4400,active,2024-05-07,,INS-2024-1711
+LIEN-1109,mortgage,Meridian Building Society,C-1782,369 Ridge Row LLC,PE-1714,5070000,active,2025-12-09,,INS-2025-1714
+LIEN-1110,mortgage,Pennant Trust Company,C-1789,362 Ridge Street LLC,PE-1721,4880000,active,2025-02-17,,INS-2025-1721
+LIEN-1111,mechanics,Summit Scaffolding Inc.,C-1794,361 Pilot Lane LP,PE-1726,167900,active,2024-08-26,,INS-2024-1726
+LIEN-1112,mortgage,Meridian Building Society,C-1796,181 Orchard Row LP,PE-1728,4910000,active,2024-07-09,,INS-2024-1728
+LIEN-1113,mortgage,Meridian Building Society,C-1803,344 Orchard Avenue LP,PE-1736,4620000,active,2025-08-17,,INS-2025-1736
+LIEN-1114,mortgage,Pennant Trust Company,C-1807,97 Weaver Street LLC,PE-1740,5380000,active,2025-10-12,,INS-2025-1740
+LIEN-1115,tax,Ellery County Treasurer,C-1819,410 Station Row LP,PE-1755,16100,active,2024-08-05,,INS-2024-1755
+LIEN-1116,tax,Ellery County Treasurer,C-1822,158 Willow Lane LP,PE-1759,79800,active,2025-02-20,,INS-2025-1759
+LIEN-1117,mechanics,Summit Scaffolding Inc.,C-1825,76 Station Road LLC,PE-1762,234400,active,2025-12-27,,INS-2025-1762
+LIEN-1118,mortgage,Third Coast Mutual,C-1828,46 Northgate Avenue LLC,PE-1765,1440000,active,2025-12-12,,INS-2025-1765
+LIEN-1119,mortgage,Oriel Commercial Lending,C-1846,209 Ridge Street LLC,PE-1785,2250000,released,2024-09-12,2026-02-09,INS-2024-1785
+LIEN-1120,mortgage,Brackwater Savings Bank,C-1848,177 Pilot Street LP,PE-1787,1770000,released,2025-02-16,2026-10-19,INS-2025-1787
+LIEN-1121,mortgage,Pennant Trust Company,C-1851,162 Larch Row LLC,PE-1793,5540000,released,2024-03-03,2026-08-22,INS-2024-1793
+LIEN-1122,judgment,Summit Scaffolding Inc.,C-1852,391 Weaver Court LLC,PE-1794,20100,active,2025-06-27,,INS-2025-1794
+LIEN-1123,judgment,Copperline Plumbing Inc.,C-1854,82 Larch Court LP,PE-1796,127500,active,2025-01-03,,INS-2025-1796
+LIEN-1124,mortgage,Oriel Commercial Lending,C-1857,107 Linden Row LLC,PE-1799,4790000,released,2025-04-06,2026-04-15,INS-2025-1799
+LIEN-1125,mortgage,Meridian Building Society,C-1860,454 Northgate Avenue LLC,PE-1803,550000,active,2024-12-04,,INS-2024-1803
+LIEN-1126,mortgage,Oriel Commercial Lending,C-1868,275 Vintner Avenue LLC,PE-1812,1680000,active,2024-07-06,,INS-2024-1812
+LIEN-1127,mortgage,Brackwater Savings Bank,C-1872,319 Mason Court LLC,PE-1817,3690000,active,2025-10-15,,INS-2025-1817
+LIEN-1128,judgment,Copperline Plumbing Inc.,C-1875,290 Ironside Row LP,PE-1820,188100,active,2024-10-02,,INS-2024-1820
+LIEN-1129,tax,Ellery County Treasurer,C-1882,434 Umber Row LP,PE-1827,152800,active,2025-03-08,,INS-2025-1827
+LIEN-1130,mortgage,Third Coast Mutual,C-1892,383 Beacon Court LLC,PE-1837,1450000,active,2025-04-27,,INS-2025-1837
+LIEN-1131,mortgage,Third Coast Mutual,C-1894,28 Parade Court LP,PE-1839,3000000,active,2024-12-22,,INS-2024-1839
+LIEN-1132,mortgage,Meridian Building Society,C-1895,110 Osprey Row LLC,PE-1840,5650000,active,2024-08-16,,INS-2024-1840
+LIEN-1133,mortgage,Brackwater Savings Bank,C-1896,355 Quarry Street LLC,PE-1842,2840000,active,2025-09-16,,INS-2025-1842
+LIEN-1134,judgment,Fenwick Electrical Ltd.,C-1899,112 Larch Road LP,PE-1846,130500,released,2025-05-05,2026-06-24,INS-2025-1846
+LIEN-1135,judgment,Verity Legal Services LLP,C-1902,451 Bridge Lane LLC,PE-1850,71500,released,2024-12-17,2026-09-07,INS-2024-1850
+LIEN-1136,judgment,Fenwick Electrical Ltd.,C-1906,287 Ropewalk Road LP,PE-1855,179100,released,2024-05-26,2026-08-22,INS-2024-1855
+LIEN-1137,mechanics,Fenwick Electrical Ltd.,C-1907,197 Mercer Road LLC,PE-1856,229500,active,2024-01-11,,INS-2024-1856
+LIEN-1138,mortgage,Meridian Building Society,C-1910,229 Linden Lane LLC,PE-1862,3390000,active,2025-07-09,,INS-2025-1862
+LIEN-1139,mechanics,Summit Scaffolding Inc.,C-1920,181 Juniper Row LLC,PE-1876,131900,active,2024-12-13,,INS-2024-1876
+LIEN-1140,mortgage,Oriel Commercial Lending,C-1921,212 Bridge Road LLC,PE-1877,2590000,active,2024-02-24,,INS-2024-1877
+LIEN-1141,tax,Ellery County Treasurer,C-1922,452 Quarry Court LLC,PE-1878,137400,active,2024-04-09,,INS-2024-1878
+LIEN-1142,tax,Ellery County Treasurer,C-1926,346 Ferry Road LLC,PE-1882,41800,active,2025-05-17,,INS-2025-1882
+LIEN-1143,mortgage,Oriel Commercial Lending,C-1935,422 Beacon Street LP,PE-1891,5690000,active,2025-07-16,,INS-2025-1891
+LIEN-1144,mortgage,Pennant Trust Company,C-1938,176 Larch Avenue LLC,PE-1894,3080000,active,2024-02-07,,INS-2024-1894
+LIEN-1145,mortgage,Third Coast Mutual,C-1941,313 Beacon Lane LLC,PE-1897,5750000,active,2025-09-10,,INS-2025-1897
+LIEN-1146,mechanics,Fenwick Electrical Ltd.,C-1942,68 Wharf Street LP,PE-1898,19900,released,2025-03-14,2026-10-14,INS-2025-1898
+LIEN-1147,judgment,Copperline Plumbing Inc.,C-1946,211 Ferry Row LLC,PE-1902,52200,active,2025-07-18,,INS-2025-1902
+LIEN-1148,judgment,Fenwick Electrical Ltd.,C-1956,309 Linden Court LLC,PE-1912,150200,active,2025-12-18,,INS-2025-1912
+LIEN-1149,mortgage,Oriel Commercial Lending,C-1958,429 Ridge Row LP,PE-1915,2580000,active,2025-04-17,,INS-2025-1915
+LIEN-1150,mortgage,Third Coast Mutual,C-1959,208 Ropewalk Court LP,PE-1916,1310000,active,2024-02-08,,INS-2024-1916
+LIEN-1151,judgment,Summit Scaffolding Inc.,C-1962,273 Parade Lane LLC,PE-1919,112800,released,2025-01-14,2026-10-05,INS-2025-1919
+LIEN-1152,mechanics,Verity Legal Services LLP,C-1968,394 Willow Street LLC,PE-1925,168700,active,2025-12-11,,INS-2025-1925
+LIEN-1153,tax,Ellery County Treasurer,C-1971,233 Ridge Court LLC,PE-1929,121700,active,2025-11-22,,INS-2025-1929
+LIEN-1154,tax,Ellery County Treasurer,C-1977,75 Vintner Lane LLC,PE-1937,133300,active,2024-12-07,,INS-2024-1937
+LIEN-1155,mechanics,Summit Scaffolding Inc.,C-1979,306 Linden Street LLC,PE-1939,187000,active,2025-04-12,,INS-2025-1939
+LIEN-1156,mortgage,Pennant Trust Company,C-1988,480 Quarry Street LLC,PE-1952,2770000,active,2025-05-18,,INS-2025-1952
+LIEN-1157,mortgage,Third Coast Mutual,C-1992,388 Depot Court LLC,PE-1956,2030000,active,2025-06-21,,INS-2025-1956
+LIEN-1158,judgment,Summit Scaffolding Inc.,C-1993,116 Lantern Road LLC,PE-1957,25100,active,2024-02-27,,INS-2024-1957
+LIEN-1159,mechanics,Summit Scaffolding Inc.,C-1999,196 Willow Lane LLC,PE-1964,169000,active,2025-01-12,,INS-2025-1964
+LIEN-1160,tax,Ellery County Treasurer,C-2007,99 Ridge Road LP,PE-1975,72800,released,2024-11-20,2026-03-07,INS-2024-1975
+LIEN-1161,judgment,Fenwick Electrical Ltd.,C-2009,236 Weaver Street LP,PE-1978,13000,active,2024-04-19,,INS-2024-1978
+LIEN-1162,mechanics,Verity Legal Services LLP,C-2014,55 Granary Avenue LP,PE-1983,179300,active,2025-09-17,,INS-2025-1983
+LIEN-1163,mortgage,Brackwater Savings Bank,C-2015,7 Parade Court LP,PE-1984,410000,active,2025-04-08,,INS-2025-1984
+LIEN-1164,mortgage,Brackwater Savings Bank,C-2016,455 Granary Lane LLC,PE-1986,4890000,active,2025-08-08,,INS-2025-1986
+LIEN-1165,judgment,Summit Scaffolding Inc.,C-2018,254 Kiln Road LLC,PE-1989,159800,active,2025-09-05,,INS-2025-1989
+LIEN-1166,mechanics,Verity Legal Services LLP,C-2019,183 Market Row LLC,PE-1990,160800,active,2025-08-13,,INS-2025-1990
+LIEN-1167,mortgage,Meridian Building Society,C-2023,146 Bridge Road LLC,PE-1994,1870000,active,2024-11-24,,INS-2024-1994
+LIEN-1168,mortgage,Oriel Commercial Lending,C-2024,434 Quarry Lane LP,PE-1995,4130000,active,2025-04-04,,INS-2025-1995
+LIEN-1169,mortgage,Third Coast Mutual,C-2026,107 Pilot Avenue LLC,PE-1997,2260000,active,2025-10-09,,INS-2025-1997
+LIEN-1170,tax,Ellery County Treasurer,C-2031,248 Ironside Row LP,PE-2002,109200,active,2024-09-14,,INS-2024-2002
+LIEN-1171,mortgage,Meridian Building Society,C-2033,216 Garnet Lane LP,PE-2004,5080000,active,2024-11-01,,INS-2024-2004
+LIEN-1172,mortgage,Third Coast Mutual,C-2042,476 Quince Avenue LLC,PE-2014,4570000,active,2025-11-12,,INS-2025-2014
+LIEN-1173,mortgage,Pennant Trust Company,C-2044,217 Lantern Street LLC,PE-2016,1850000,active,2024-03-17,,INS-2024-2016
+LIEN-1174,mortgage,Oriel Commercial Lending,C-2047,261 Umber Road LLC,PE-2019,4570000,active,2024-02-24,,INS-2024-2019
+LIEN-1175,judgment,Verity Legal Services LLP,C-2052,248 Thistle Court LP,PE-2024,52700,released,2024-01-22,2026-02-14,INS-2024-2024
+LIEN-1176,mortgage,Oriel Commercial Lending,C-2055,130 Depot Lane LP,PE-2027,1560000,active,2025-01-23,,INS-2025-2027
+LIEN-1177,mortgage,Oriel Commercial Lending,C-2058,341 Yarrow Road LLC,PE-2032,4840000,active,2024-09-19,,INS-2024-2032
+LIEN-1178,mortgage,Oriel Commercial Lending,C-2067,12 Market Row LLC,PE-2042,5660000,active,2025-07-28,,INS-2025-2042
+LIEN-1179,mortgage,Oriel Commercial Lending,C-1008,Lowell Partners Inc.,PE-2050,3350000,active,2024-08-22,,INS-2024-2050
+LIEN-1180,mortgage,Pennant Trust Company,C-2077,112 Chandler Court LP,PE-2059,2120000,active,2025-09-01,,INS-2025-2059
+LIEN-1181,judgment,Copperline Plumbing Inc.,C-2083,473 Parade Court LLC,PE-2067,8100,active,2024-12-21,,INS-2024-2067
+LIEN-1182,mechanics,Fenwick Electrical Ltd.,C-2085,73 Cutler Road LLC,PE-2069,59000,active,2025-09-27,,INS-2025-2069
+LIEN-1183,tax,Ellery County Treasurer,C-2089,380 Ridge Avenue LP,PE-2073,131300,active,2024-12-25,,INS-2024-2073
+LIEN-1184,judgment,Fenwick Electrical Ltd.,C-2100,260 Thistle Avenue LP,PE-2084,110200,active,2025-02-07,,INS-2025-2084
+LIEN-1185,mortgage,Brackwater Savings Bank,C-2104,304 Orchard Court LP,PE-2088,1670000,active,2024-11-25,,INS-2024-2088
+LIEN-1186,mortgage,Brackwater Savings Bank,C-2107,477 Bridge Street LLC,PE-2091,3170000,active,2025-12-09,,INS-2025-2091
+LIEN-1187,judgment,Verity Legal Services LLP,C-2109,20 Mercer Row LLC,PE-2093,72000,active,2024-07-21,,INS-2024-2093
+LIEN-1188,mortgage,Third Coast Mutual,C-2119,145 Garnet Lane LP,PE-2103,1490000,released,2025-01-27,2026-10-05,INS-2025-2103
+LIEN-1189,mortgage,Oriel Commercial Lending,C-2120,7 Wharf Row LLC,PE-2105,5560000,active,2025-06-08,,INS-2025-2105
+LIEN-1190,judgment,Verity Legal Services LLP,C-2122,95 Mason Avenue LLC,PE-2107,82200,active,2024-01-26,,INS-2024-2107
+LIEN-1191,mortgage,Third Coast Mutual,C-2124,121 Pilot Row LP,PE-2109,830000,released,2024-04-24,2026-10-16,INS-2024-2109
+LIEN-1192,mortgage,Third Coast Mutual,C-2129,317 Cutler Road LLC,PE-2114,4840000,active,2025-10-13,,INS-2025-2114
+LIEN-1193,tax,Ellery County Treasurer,C-2134,268 Northgate Court LLC,PE-2120,19800,active,2024-10-04,,INS-2024-2120
+LIEN-1194,tax,Ellery County Treasurer,C-2140,6 Heron Lane LP,PE-2126,92600,active,2024-04-09,,INS-2024-2126
+LIEN-1195,mortgage,Brackwater Savings Bank,C-1105,Oakhurst Equity Inc.,PE-2138,4970000,active,2024-01-04,,INS-2024-2138
+LIEN-1196,tax,Ellery County Treasurer,C-2151,145 Mason Avenue LLC,PE-2141,72600,active,2024-06-11,,INS-2024-2141
+LIEN-1197,mortgage,Third Coast Mutual,C-2157,100 Pilot Avenue LP,PE-2149,4540000,active,2025-01-24,,INS-2025-2149
+LIEN-1198,mechanics,Verity Legal Services LLP,C-2167,148 Thistle Court LLC,PE-2166,204000,active,2025-04-09,,INS-2025-2166
+LIEN-1199,tax,Ellery County Treasurer,C-2175,369 Willow Avenue LP,PE-2175,30000,released,2025-10-25,2026-08-08,INS-2025-2175
+LIEN-1200,tax,Ellery County Treasurer,C-2176,220 Larch Lane LLC,PE-2176,30400,active,2024-02-26,,INS-2024-2176
+LIEN-1201,mortgage,Oriel Commercial Lending,C-2179,219 Kiln Lane LLC,PE-2179,4290000,active,2024-09-24,,INS-2024-2179
+LIEN-1202,mechanics,Summit Scaffolding Inc.,C-2184,106 Northgate Row LLC,PE-2184,226500,released,2024-11-13,2026-09-13,INS-2024-2184
+LIEN-1203,mechanics,Verity Legal Services LLP,C-2185,111 Quarry Lane LP,PE-2185,155800,active,2025-01-23,,INS-2025-2185
+LIEN-1204,mortgage,Meridian Building Society,C-2195,77 Linden Road LP,PE-2198,1680000,active,2025-02-11,,INS-2025-2198
+LIEN-1205,tax,Ellery County Treasurer,C-2203,215 Bridge Street LLC,PE-2206,193700,active,2024-09-11,,INS-2024-2206
+LIEN-1206,mortgage,Brackwater Savings Bank,C-2204,375 Mason Street LP,PE-2207,2550000,active,2025-03-27,,INS-2025-2207
+LIEN-1207,judgment,Summit Scaffolding Inc.,C-2211,449 Weaver Street LLC,PE-2214,64200,active,2024-04-06,,INS-2024-2214
+LIEN-1208,judgment,Copperline Plumbing Inc.,C-2213,181 Bridge Avenue LLC,PE-2216,140800,active,2024-03-27,,INS-2024-2216
+LIEN-1209,judgment,Summit Scaffolding Inc.,C-1159,Penrose Land LP,PE-2220,4600,active,2024-09-13,,INS-2024-2220
+LIEN-1210,tax,Ellery County Treasurer,C-2223,366 Orchard Street LLC,PE-2228,96700,active,2025-08-09,,INS-2025-2228
+LIEN-1211,judgment,Copperline Plumbing Inc.,C-2238,163 Ridge Lane LLC,PE-2245,215400,active,2024-10-14,,INS-2024-2245
+LIEN-1212,mortgage,Brackwater Savings Bank,C-2246,109 Thistle Road LLC,PE-2254,2360000,active,2024-09-01,,INS-2024-2254
+LIEN-1213,mortgage,Pennant Trust Company,C-2247,111 Saddler Road LLC,PE-2255,2620000,released,2025-03-12,2026-01-28,INS-2025-2255
+LIEN-1214,mortgage,Brackwater Savings Bank,C-2249,71 Ironside Avenue LLC,PE-2257,1220000,active,2024-01-15,,INS-2024-2257
+LIEN-1215,mortgage,Brackwater Savings Bank,C-2255,388 Depot Lane LLC,PE-2263,510000,active,2025-02-22,,INS-2025-2263
+LIEN-1216,tax,Ellery County Treasurer,C-2256,467 Weaver Row LP,PE-2264,181500,released,2025-03-19,2026-03-01,INS-2025-2264
+LIEN-1217,judgment,Fenwick Electrical Ltd.,C-2258,89 Depot Row LLC,PE-2266,81900,active,2024-02-21,,INS-2024-2266
+LIEN-1218,mechanics,Verity Legal Services LLP,C-2259,437 Umber Street LP,PE-2267,34300,active,2024-05-08,,INS-2024-2267
+LIEN-1219,tax,Ellery County Treasurer,C-2267,441 Northgate Lane LP,PE-2277,239100,active,2025-09-19,,INS-2025-2277
+LIEN-1220,mortgage,Oriel Commercial Lending,C-2272,193 Thistle Road LP,PE-2282,3950000,active,2024-02-20,,INS-2024-2282
+LIEN-1221,mechanics,Copperline Plumbing Inc.,C-2283,111 Cooper Row LLC,PE-2293,73500,active,2025-08-21,,INS-2025-2293
+LIEN-1222,judgment,Verity Legal Services LLP,C-2285,307 Depot Avenue LLC,PE-2295,128600,active,2025-05-05,,INS-2025-2295
+LIEN-1223,tax,Ellery County Treasurer,C-2287,478 Northgate Road LP,PE-2297,232300,active,2024-03-28,,INS-2024-2297
+LIEN-1224,mortgage,Pennant Trust Company,C-1010,Brightwater Commercial LP,PE-2299,4550000,active,2024-03-12,,INS-2024-2299
+LIEN-1225,mortgage,Oriel Commercial Lending,C-2290,395 Mercer Lane LP,PE-2303,2580000,active,2024-02-28,,INS-2024-2303
+LIEN-1226,mortgage,Oriel Commercial Lending,C-2291,351 Kiln Lane LLC,PE-2304,1960000,released,2024-12-01,2026-02-21,INS-2024-2304
+LIEN-1227,tax,Ellery County Treasurer,C-2295,347 Linden Row LLC,PE-2308,193900,active,2025-02-18,,INS-2025-2308
+LIEN-1228,judgment,Verity Legal Services LLP,C-1055,Kestrelmoor Realty LP,PE-2313,151800,active,2025-02-08,,INS-2025-2313
+LIEN-1229,mortgage,Meridian Building Society,C-2304,453 Weaver Avenue LLC,PE-2318,2450000,active,2024-05-09,,INS-2024-2318
+LIEN-1230,judgment,Verity Legal Services LLP,C-2307,226 Chandler Lane LP,PE-2321,147300,active,2025-06-28,,INS-2025-2321
+LIEN-1231,mechanics,Summit Scaffolding Inc.,C-2310,428 Mercer Street LP,PE-2324,82200,active,2025-08-16,,INS-2025-2324
+LIEN-1232,mortgage,Meridian Building Society,C-1065,Holloway Properties LP,PE-2332,520000,active,2025-05-10,,INS-2025-2332
+LIEN-1233,mechanics,Copperline Plumbing Inc.,C-2317,336 Mercer Road LLC,PE-2334,31700,active,2025-12-02,,INS-2025-2334
+LIEN-1234,mechanics,Copperline Plumbing Inc.,C-2318,296 Chandler Row LP,PE-2335,235700,active,2024-10-13,,INS-2024-2335
+LIEN-1235,mechanics,Verity Legal Services LLP,C-2322,450 Market Avenue LLC,PE-2340,82400,released,2025-12-10,2026-07-08,INS-2025-2340
+LIEN-1236,mortgage,Brackwater Savings Bank,C-2323,200 Station Avenue LLC,PE-2341,4930000,active,2025-03-03,,INS-2025-2341
+LIEN-1237,judgment,Fenwick Electrical Ltd.,C-2333,168 Umber Court LP,PE-2352,10200,active,2025-04-01,,INS-2025-2352
+LIEN-1238,mechanics,Fenwick Electrical Ltd.,C-2339,120 Quarry Street LLC,PE-2359,126500,active,2024-09-01,,INS-2024-2359
+LIEN-1239,tax,Ellery County Treasurer,C-2342,339 Heron Street LLC,PE-2362,27200,active,2025-07-01,,INS-2025-2362
+LIEN-1240,mortgage,Pennant Trust Company,C-2357,348 Cooper Street LP,PE-2378,2610000,active,2024-10-26,,INS-2024-2378
+LIEN-1241,mortgage,Meridian Building Society,C-2359,8 Weaver Court LLC,PE-2382,4320000,active,2025-06-20,,INS-2025-2382
+LIEN-1242,mechanics,Copperline Plumbing Inc.,C-2360,416 Depot Lane LLC,PE-2383,98500,active,2025-07-24,,INS-2025-2383
+LIEN-1243,mortgage,Oriel Commercial Lending,C-2364,200 Ropewalk Avenue LP,PE-2387,1850000,active,2025-12-19,,INS-2025-2387
+LIEN-1244,mechanics,Verity Legal Services LLP,C-2379,365 Yarrow Lane LLC,PE-2407,103200,active,2025-08-28,,INS-2025-2407
+LIEN-1245,mortgage,Pennant Trust Company,C-2380,22 Quince Lane LLC,PE-2408,2290000,active,2024-11-16,,INS-2024-2408
+LIEN-1246,tax,Ellery County Treasurer,C-2385,266 Heron Row LLC,PE-2413,121700,active,2024-05-06,,INS-2024-2413
+LIEN-1247,mortgage,Oriel Commercial Lending,C-2389,87 Larch Road LLC,PE-2417,1110000,active,2024-06-09,,INS-2024-2417
+LIEN-1248,judgment,Fenwick Electrical Ltd.,C-2392,235 Station Row LLC,PE-2420,28800,active,2025-01-16,,INS-2025-2420
+LIEN-1249,tax,Ellery County Treasurer,C-2398,136 Chandler Street LLC,PE-2427,221600,active,2024-04-08,,INS-2024-2427
+LIEN-1250,mortgage,Meridian Building Society,C-2400,424 Heron Lane LLC,PE-2429,4740000,active,2025-05-11,,INS-2025-2429
+LIEN-1251,mechanics,Copperline Plumbing Inc.,C-2401,128 Orchard Row LP,PE-2431,214200,active,2025-10-21,,INS-2025-2431
+LIEN-1252,mechanics,Fenwick Electrical Ltd.,C-2405,476 Pilot Row LLC,PE-2440,155700,active,2024-07-26,,INS-2024-2440
+LIEN-1253,mortgage,Pennant Trust Company,C-2406,183 Linden Avenue LLC,PE-2441,4430000,active,2025-01-20,,INS-2025-2441
+LIEN-1254,mortgage,Meridian Building Society,C-2410,269 Wharf Lane LLC,PE-2446,1530000,active,2024-02-06,,INS-2024-2446
+LIEN-1255,mechanics,Fenwick Electrical Ltd.,C-2419,209 Parade Avenue LLC,PE-2457,163200,released,2025-08-18,2026-10-05,INS-2025-2457
+LIEN-1256,mechanics,Verity Legal Services LLP,C-2421,330 Salter Road LLC,PE-2460,148900,released,2025-12-19,2026-10-17,INS-2025-2460
+LIEN-1257,judgment,Verity Legal Services LLP,C-2427,166 Linden Street LLC,PE-2466,146000,active,2025-08-02,,INS-2025-2466
+LIEN-1258,judgment,Fenwick Electrical Ltd.,C-2436,315 Vintner Road LLC,PE-2475,112300,active,2025-01-13,,INS-2025-2475
+LIEN-1259,mortgage,Meridian Building Society,C-1013,Dovetail Properties Inc.,PE-2476,1380000,active,2025-04-08,,INS-2025-2476
+LIEN-1260,mortgage,Meridian Building Society,C-2441,38 Bridge Avenue LLC,PE-2484,2340000,active,2024-11-12,,INS-2024-2484
+LIEN-1261,mortgage,Pennant Trust Company,C-2446,145 Osprey Avenue LP,PE-2491,650000,active,2024-07-07,,INS-2024-2491
+LIEN-1262,mechanics,Verity Legal Services LLP,C-2448,355 Station Avenue LP,PE-2493,111700,active,2024-05-20,,INS-2024-2493
+LIEN-1263,mortgage,Oriel Commercial Lending,C-2450,225 Chandler Court LLC,PE-2495,1380000,active,2024-05-05,,INS-2024-2495
+LIEN-1264,tax,Ellery County Treasurer,C-2451,470 Osprey Road LLC,PE-2496,23400,active,2024-03-25,,INS-2024-2496
+LIEN-1265,tax,Ellery County Treasurer,C-2464,187 Weaver Lane LP,PE-2510,116100,active,2025-01-22,,INS-2025-2510
+LIEN-1266,mortgage,Pennant Trust Company,C-2478,309 Depot Street LLC,PE-2524,1600000,active,2024-01-22,,INS-2024-2524
+LIEN-1267,mortgage,Pennant Trust Company,C-2493,52 Juniper Avenue LP,PE-2540,4360000,active,2024-05-19,,INS-2024-2540
+LIEN-1268,mechanics,Copperline Plumbing Inc.,C-2504,61 Saddler Lane LP,PE-2551,148200,active,2025-04-24,,INS-2025-2551
+LIEN-1269,judgment,Copperline Plumbing Inc.,C-2509,71 Osprey Street LLC,PE-2558,15500,active,2024-08-23,,INS-2024-2558
+LIEN-1270,mortgage,Third Coast Mutual,C-2510,69 Bridge Lane LP,PE-2559,5210000,active,2025-08-03,,INS-2025-2559
+LIEN-1271,mortgage,Meridian Building Society,C-2523,51 Cooper Lane LLC,PE-2573,1840000,active,2024-03-27,,INS-2024-2573
+LIEN-1272,mortgage,Pennant Trust Company,C-2525,461 Cooper Court LLC,PE-2575,1270000,released,2024-11-03,2026-03-24,INS-2024-2575
+LIEN-1273,judgment,Summit Scaffolding Inc.,C-2533,35 Willow Court LLC,PE-2584,14900,active,2024-12-27,,INS-2024-2584
+LIEN-1274,tax,Ellery County Treasurer,C-2536,460 Orchard Court LP,PE-2588,144100,active,2024-05-06,,INS-2024-2588
+LIEN-1275,mortgage,Pennant Trust Company,C-2539,356 Ropewalk Lane LLC,PE-2592,710000,active,2024-02-03,,INS-2024-2592
+LIEN-1276,mortgage,Oriel Commercial Lending,C-2546,378 Garnet Avenue LLC,PE-2600,2860000,active,2024-11-07,,INS-2024-2600
+LIEN-1277,mortgage,Meridian Building Society,C-2552,91 Linden Lane LP,PE-2606,410000,active,2025-06-07,,INS-2025-2606
+LIEN-1278,judgment,Verity Legal Services LLP,C-2553,248 Weaver Lane LP,PE-2608,32600,active,2025-08-26,,INS-2025-2608
+LIEN-1279,tax,Ellery County Treasurer,C-1084,Stanton Development LLC,PE-2611,214600,active,2025-09-07,,INS-2025-2611
+LIEN-1280,mortgage,Brackwater Savings Bank,C-2559,47 Yarrow Road LP,PE-2615,1320000,active,2024-09-09,,INS-2024-2615
+LIEN-1281,mortgage,Brackwater Savings Bank,C-2571,295 Station Street LLC,PE-2628,5380000,active,2025-02-14,,INS-2025-2628
+LIEN-1282,mortgage,Third Coast Mutual,C-2572,341 Market Lane LP,PE-2629,3610000,active,2024-06-05,,INS-2024-2629
+LIEN-1283,mortgage,Oriel Commercial Lending,C-2586,295 Beacon Street LP,PE-2644,1180000,active,2025-08-18,,INS-2025-2644
+LIEN-1284,mortgage,Pennant Trust Company,C-2595,43 Canal Street LLC,PE-2654,4770000,active,2024-05-02,,INS-2024-2654
+LIEN-1285,mortgage,Brackwater Savings Bank,C-2597,71 Bridge Road LP,PE-2659,4020000,active,2025-09-23,,INS-2025-2659
+LIEN-1286,mechanics,Verity Legal Services LLP,C-1125,Lowell Equity LLC,PE-2662,50500,released,2024-12-11,2026-06-13,INS-2024-2662
+LIEN-1287,judgment,Fenwick Electrical Ltd.,C-2607,131 Yarrow Court LLC,PE-2673,88800,active,2024-03-21,,INS-2024-2673
+LIEN-1288,judgment,Copperline Plumbing Inc.,C-1170,Ashdown Estates LLC,PE-2675,83900,released,2025-05-06,2026-03-25,INS-2025-2675
+LIEN-1289,tax,Ellery County Treasurer,C-2612,104 Umber Row LLC,PE-2679,123800,active,2025-07-22,,INS-2025-2679
+LIEN-1290,mechanics,Copperline Plumbing Inc.,C-2621,247 Ironside Avenue LP,PE-2690,198800,active,2025-08-01,,INS-2025-2690
+LIEN-1291,mortgage,Meridian Building Society,C-2635,251 Quarry Street LLC,PE-2705,3370000,released,2025-01-16,2026-01-28,INS-2025-2705
+LIEN-1292,mechanics,Verity Legal Services LLP,C-1022,Holloway Equity Inc.,PE-2710,31900,active,2024-12-21,,INS-2024-2710
+LIEN-1293,tax,Ellery County Treasurer,C-2644,176 Northgate Road LLC,PE-2717,40400,active,2025-07-06,,INS-2025-2717
+LIEN-1294,mortgage,Oriel Commercial Lending,C-2659,127 Mason Lane LLC,PE-2732,590000,active,2025-02-27,,INS-2025-2732
+LIEN-1295,judgment,Fenwick Electrical Ltd.,C-2662,133 Northgate Street LP,PE-2735,182600,active,2024-02-18,,INS-2024-2735
+LIEN-1296,judgment,Summit Scaffolding Inc.,C-2663,96 Chandler Avenue LLC,PE-2736,159200,active,2024-12-01,,INS-2024-2736
+LIEN-1297,judgment,Summit Scaffolding Inc.,C-2671,230 Cutler Row LLC,PE-2748,44800,active,2024-07-24,,INS-2024-2748
+LIEN-1298,mechanics,Verity Legal Services LLP,C-2687,313 Osprey Row LLC,PE-2765,160400,active,2024-07-12,,INS-2024-2765
+LIEN-1299,judgment,Verity Legal Services LLP,C-2691,133 Chandler Row LLC,PE-2770,72400,released,2024-07-13,2026-10-13,INS-2024-2770
+LIEN-1300,mortgage,Meridian Building Society,C-2700,161 Pilot Row LLC,PE-2780,710000,released,2025-04-07,2026-06-18,INS-2025-2780
+LIEN-1301,mortgage,Meridian Building Society,C-2709,191 Umber Road LLC,PE-2791,1610000,active,2024-10-01,,INS-2024-2791
+LIEN-1302,mortgage,Meridian Building Society,C-2710,379 Ironside Lane LLC,PE-2792,1350000,active,2024-06-02,,INS-2024-2792
+LIEN-1303,tax,Ellery County Treasurer,C-2712,405 Pilot Row LLC,PE-2794,27600,active,2025-08-13,,INS-2025-2794
+LIEN-1304,mortgage,Meridian Building Society,C-2713,172 Granary Avenue LP,PE-2795,1160000,active,2024-02-14,,INS-2024-2795
+LIEN-1305,tax,Ellery County Treasurer,C-2714,307 Garnet Road LLC,PE-2796,235800,active,2025-04-22,,INS-2025-2796
+LIEN-1306,mortgage,Brackwater Savings Bank,C-2718,74 Ridge Row LLC,PE-2801,3080000,active,2025-04-07,,INS-2025-2801
+LIEN-1307,mechanics,Verity Legal Services LLP,C-2725,32 Ridge Street LP,PE-2808,4000,active,2025-10-08,,INS-2025-2808
+LIEN-1308,tax,Ellery County Treasurer,C-2726,177 Lantern Road LP,PE-2809,105400,active,2025-01-07,,INS-2025-2809
+LIEN-1309,mechanics,Summit Scaffolding Inc.,C-2730,218 Granary Row LP,PE-2815,42100,active,2024-12-03,,INS-2024-2815
+LIEN-1310,mortgage,Brackwater Savings Bank,C-2738,32 Mercer Street LLC,PE-2826,4270000,released,2024-05-26,2026-06-07,INS-2024-2826
+LIEN-1311,mechanics,Verity Legal Services LLP,C-2745,374 Vintner Court LP,PE-2833,109800,active,2024-05-24,,INS-2024-2833
+LIEN-1312,mechanics,Copperline Plumbing Inc.,C-2747,298 Wharf Row LP,PE-2835,152500,active,2024-10-11,,INS-2024-2835
+LIEN-1313,judgment,Verity Legal Services LLP,C-2748,456 Garnet Street LLC,PE-2836,65300,active,2024-08-21,,INS-2024-2836
+LIEN-1314,mortgage,Pennant Trust Company,C-2749,241 Beacon Road LLC,PE-2837,5610000,released,2024-05-16,2026-03-08,INS-2024-2837
+LIEN-1315,tax,Ellery County Treasurer,C-2751,434 Weaver Street LLC,PE-2840,206400,active,2025-02-17,,INS-2025-2840
+LIEN-1316,mortgage,Meridian Building Society,C-2754,373 Larch Lane LP,PE-2843,3050000,active,2024-01-12,,INS-2024-2843
+LIEN-1317,mechanics,Fenwick Electrical Ltd.,C-2755,369 Saddler Avenue LLC,PE-2844,211900,active,2025-03-22,,INS-2025-2844
+LIEN-1318,mortgage,Brackwater Savings Bank,C-1119,Grantham Partners LLC,PE-2845,3120000,active,2024-10-05,,INS-2024-2845
+LIEN-1319,mortgage,Pennant Trust Company,C-2772,348 Mercer Street LLC,PE-2864,5840000,active,2024-09-15,,INS-2024-2864
+LIEN-1320,mechanics,Copperline Plumbing Inc.,C-2774,250 Ferry Street LP,PE-2867,115600,active,2025-02-15,,INS-2025-2867
+LIEN-1321,mortgage,Third Coast Mutual,C-2776,139 Canal Lane LLC,PE-2869,4470000,active,2025-11-27,,INS-2025-2869
+LIEN-1322,mechanics,Fenwick Electrical Ltd.,C-2783,127 Umber Row LLC,PE-2877,124900,active,2024-10-23,,INS-2024-2877
+LIEN-1323,mechanics,Copperline Plumbing Inc.,C-2787,186 Station Road LP,PE-2883,205900,released,2024-05-02,2026-10-26,INS-2024-2883
+LIEN-1324,mortgage,Pennant Trust Company,C-2792,89 Granary Street LLC,PE-2888,5240000,active,2025-02-12,,INS-2025-2888
+LIEN-1325,tax,Ellery County Treasurer,C-2798,57 Mercer Lane LLC,PE-2900,175800,active,2024-09-10,,INS-2024-2900
+LIEN-1326,mortgage,Third Coast Mutual,C-2801,309 Granary Lane LLC,PE-2903,4320000,active,2025-03-22,,INS-2025-2903
+LIEN-1327,tax,Ellery County Treasurer,C-2804,29 Mason Row LP,PE-2906,111600,active,2024-10-05,,INS-2024-2906
+LIEN-1328,mortgage,Third Coast Mutual,C-2805,21 Willow Road LLC,PE-2907,3180000,active,2024-04-21,,INS-2024-2907
+LIEN-1329,mortgage,Meridian Building Society,C-2806,2 Cooper Avenue LLC,PE-2908,2560000,active,2024-11-23,,INS-2024-2908
+LIEN-1330,judgment,Summit Scaffolding Inc.,C-2819,478 Heron Street LLC,PE-2926,219600,active,2025-10-05,,INS-2025-2926
+LIEN-1331,mortgage,Third Coast Mutual,C-2822,269 Station Row LLC,PE-2930,3060000,active,2024-04-02,,INS-2024-2930
+LIEN-1332,mortgage,Oriel Commercial Lending,C-2823,47 Ferry Street LLC,PE-2931,3890000,active,2025-05-11,,INS-2025-2931
+LIEN-1333,mortgage,Meridian Building Society,C-2825,79 Anchor Avenue LLC,PE-2933,3090000,active,2024-04-24,,INS-2024-2933
+LIEN-1334,tax,Ellery County Treasurer,C-2832,28 Quarry Avenue LP,PE-2942,127100,active,2024-09-05,,INS-2024-2942
+LIEN-1335,judgment,Summit Scaffolding Inc.,C-2833,109 Ropewalk Road LLC,PE-2943,104400,released,2024-11-24,2026-01-26,INS-2024-2943
+LIEN-1336,judgment,Verity Legal Services LLP,C-2843,375 Cooper Court LLC,PE-2953,122300,active,2025-11-03,,INS-2025-2953
+LIEN-1337,tax,Ellery County Treasurer,C-2848,160 Cooper Court LLC,PE-2959,147200,active,2024-10-19,,INS-2024-2959
+LIEN-1338,mortgage,Third Coast Mutual,C-2863,37 Thistle Court LLC,PE-2977,1010000,active,2025-08-24,,INS-2025-2977
+LIEN-1339,tax,Ellery County Treasurer,C-2870,267 Ironside Court LLC,PE-2984,199800,active,2024-09-08,,INS-2024-2984
+LIEN-1340,judgment,Copperline Plumbing Inc.,C-2873,123 Station Row LLC,PE-2987,123800,active,2024-03-25,,INS-2024-2987
+LIEN-1341,tax,Ellery County Treasurer,C-2878,380 Bridge Row LLC,PE-2992,239600,active,2025-10-12,,INS-2025-2992
+LIEN-1342,mortgage,Third Coast Mutual,C-2880,130 Anchor Street LLC,PE-2994,2210000,active,2024-08-28,,INS-2024-2994
+LIEN-1343,tax,Ellery County Treasurer,C-2892,205 Thistle Row LLC,PE-3007,42900,active,2025-01-20,,INS-2025-3007
+LIEN-1344,judgment,Verity Legal Services LLP,C-2893,52 Market Court LLC,PE-3008,239400,active,2025-05-03,,INS-2025-3008
+LIEN-1345,mortgage,Oriel Commercial Lending,C-2902,50 Vintner Street LLC,PE-3017,1590000,active,2025-12-01,,INS-2025-3017
+LIEN-1346,mortgage,Pennant Trust Company,C-2907,207 Anchor Avenue LP,PE-3023,2790000,active,2025-10-20,,INS-2025-3023
+LIEN-1347,mechanics,Copperline Plumbing Inc.,C-2938,345 Willow Street LLC,PE-3057,154200,active,2025-05-15,,INS-2025-3057
+LIEN-1348,mortgage,Brackwater Savings Bank,C-2954,435 Ridge Lane LP,PE-3078,5390000,active,2024-11-09,,INS-2024-3078
+LIEN-1349,judgment,Summit Scaffolding Inc.,C-2955,371 Quarry Row LP,PE-3079,211800,active,2024-11-18,,INS-2024-3079
+LIEN-1350,mortgage,Meridian Building Society,C-2956,406 Yarrow Lane LP,PE-3080,2260000,active,2025-03-13,,INS-2025-3080
+LIEN-1351,mortgage,Brackwater Savings Bank,C-2964,416 Quarry Avenue LLC,PE-3092,380000,active,2025-11-24,,INS-2025-3092
+LIEN-1352,mortgage,Brackwater Savings Bank,C-2965,119 Thistle Avenue LLC,PE-3093,1950000,released,2025-05-18,2026-10-01,INS-2025-3093
+LIEN-1353,mortgage,Oriel Commercial Lending,C-2967,261 Chandler Avenue LLC,PE-3095,1370000,active,2024-01-17,,INS-2024-3095
+LIEN-1354,judgment,Verity Legal Services LLP,C-1064,Northbank Development LLC,PE-3110,57200,active,2025-11-17,,INS-2025-3110
+LIEN-1355,mortgage,Third Coast Mutual,C-2983,56 Anchor Street LP,PE-3115,2400000,active,2024-06-18,,INS-2024-3115
+LIEN-1356,mortgage,Oriel Commercial Lending,C-2985,65 Canal Row LLC,PE-3117,4260000,released,2025-06-15,2026-05-14,INS-2025-3117
+LIEN-1357,mechanics,Verity Legal Services LLP,C-2986,459 Beacon Court LP,PE-3118,191300,active,2024-06-17,,INS-2024-3118
+LIEN-1358,tax,Ellery County Treasurer,C-2989,244 Northgate Lane LLC,PE-3121,42900,active,2024-02-27,,INS-2024-3121
+LIEN-1359,mortgage,Pennant Trust Company,C-2991,263 Chandler Court LLC,PE-3123,1430000,released,2025-01-09,2026-10-19,INS-2025-3123
+LIEN-1360,mechanics,Verity Legal Services LLP,C-2999,466 Ridge Row LLC,PE-3131,157300,released,2025-02-13,2026-06-11,INS-2025-3131
+LIEN-1361,mortgage,Oriel Commercial Lending,C-3001,418 Station Row LP,PE-3133,4070000,active,2024-10-27,,INS-2024-3133
+LIEN-1362,mortgage,Pennant Trust Company,C-3003,368 Willow Street LLC,PE-3135,410000,active,2025-07-10,,INS-2025-3135
+LIEN-1363,tax,Ellery County Treasurer,C-3021,456 Ironside Row LP,PE-3156,46200,released,2024-09-07,2026-03-21,INS-2024-3156
+LIEN-1364,judgment,Copperline Plumbing Inc.,C-3033,99 Osprey Court LLC,PE-3170,14300,active,2025-06-05,,INS-2025-3170
+LIEN-1365,mortgage,Pennant Trust Company,C-3042,15 Station Road LLC,PE-3181,1520000,active,2024-07-18,,INS-2024-3181
+LIEN-1366,mortgage,Meridian Building Society,C-3065,27 Chandler Street LP,PE-3208,1870000,active,2024-07-27,,INS-2024-3208
+LIEN-1367,mortgage,Oriel Commercial Lending,C-3080,36 Anchor Street LLC,PE-3224,3960000,active,2025-05-23,,INS-2025-3224
+LIEN-1368,mechanics,Verity Legal Services LLP,C-3081,413 Juniper Avenue LLC,PE-3225,214900,active,2024-04-05,,INS-2024-3225
+LIEN-1369,mortgage,Meridian Building Society,C-3087,21 Ferry Row LLC,PE-3233,850000,active,2025-06-20,,INS-2025-3233
+LIEN-1370,mechanics,Fenwick Electrical Ltd.,C-3095,323 Bridge Avenue LP,PE-3242,87400,active,2025-05-11,,INS-2025-3242
+LIEN-1371,judgment,Summit Scaffolding Inc.,C-3097,334 Ferry Street LLC,PE-3244,72300,active,2024-01-01,,INS-2024-3244
+LIEN-1372,tax,Ellery County Treasurer,C-3101,180 Linden Row LLC,PE-3250,58100,active,2025-11-19,,INS-2025-3250
+LIEN-1373,tax,Ellery County Treasurer,C-3102,256 Beacon Street LLC,PE-3251,67600,active,2025-06-05,,INS-2025-3251
+LIEN-1374,mortgage,Oriel Commercial Lending,C-3104,452 Ropewalk Avenue LP,PE-3253,4780000,active,2024-04-12,,INS-2024-3253
+LIEN-1375,mechanics,Fenwick Electrical Ltd.,C-3112,292 Linden Court LLC,PE-3262,209300,active,2025-01-08,,INS-2025-3262
+LIEN-1376,mortgage,Brackwater Savings Bank,C-3116,338 Juniper Street LLC,PE-3266,5350000,active,2024-10-12,,INS-2024-3266
+LIEN-1377,tax,Ellery County Treasurer,C-3117,160 Bridge Court LP,PE-3267,84800,active,2025-02-13,,INS-2025-3267
+LIEN-1378,mortgage,Brackwater Savings Bank,C-3121,148 Larch Court LLC,PE-3271,3720000,active,2025-09-13,,INS-2025-3271
+LIEN-1379,judgment,Copperline Plumbing Inc.,C-3128,315 Station Road LLC,PE-3279,34400,active,2024-06-27,,INS-2024-3279
+LIEN-1380,mortgage,Brackwater Savings Bank,C-3132,282 Mason Court LLC,PE-3286,4090000,active,2025-04-12,,INS-2025-3286
+LIEN-1381,judgment,Summit Scaffolding Inc.,C-3138,478 Osprey Road LLC,PE-3296,171700,active,2024-07-19,,INS-2024-3296
+LIEN-1382,mortgage,Brackwater Savings Bank,C-3139,399 Mason Court LLC,PE-3297,1570000,active,2025-01-15,,INS-2025-3297
+LIEN-1383,mortgage,Oriel Commercial Lending,C-3145,101 Mason Row LP,PE-3304,2860000,active,2024-10-20,,INS-2024-3304
+LIEN-1384,mortgage,Third Coast Mutual,C-3149,105 Saddler Court LLC,PE-3308,1080000,active,2024-11-11,,INS-2024-3308
+LIEN-1385,mortgage,Oriel Commercial Lending,C-3156,33 Mercer Court LP,PE-3315,1310000,released,2024-01-25,2026-10-18,INS-2024-3315
+LIEN-1386,mechanics,Summit Scaffolding Inc.,C-3164,375 Quarry Row LLC,PE-3323,235700,active,2025-08-21,,INS-2025-3323
+LIEN-1387,mortgage,Pennant Trust Company,C-3166,480 Orchard Avenue LLC,PE-3325,2500000,active,2025-11-21,,INS-2025-3325
+LIEN-1388,judgment,Copperline Plumbing Inc.,C-3170,233 Mason Road LP,PE-3330,133500,active,2024-01-14,,INS-2024-3330
+LIEN-1389,mortgage,Oriel Commercial Lending,C-3175,363 Ropewalk Court LLC,PE-3335,4350000,released,2024-05-18,2026-07-08,INS-2024-3335
+LIEN-1390,judgment,Verity Legal Services LLP,C-3183,291 Larch Row LP,PE-3344,44400,active,2025-06-19,,INS-2025-3344
+LIEN-1391,mortgage,Brackwater Savings Bank,C-3196,265 Parade Avenue LP,PE-3360,3920000,released,2025-08-22,2026-01-27,INS-2025-3360
+LIEN-1392,mortgage,Third Coast Mutual,C-3198,346 Orchard Road LLC,PE-3363,2930000,active,2025-07-05,,INS-2025-3363
+LIEN-1393,mechanics,Copperline Plumbing Inc.,C-3202,174 Pilot Road LLC,PE-3367,200500,active,2025-03-18,,INS-2025-3367
+LIEN-1394,mortgage,Oriel Commercial Lending,C-3203,339 Cooper Row LLC,PE-3368,4960000,active,2025-09-11,,INS-2025-3368
+LIEN-1395,mortgage,Third Coast Mutual,C-3210,312 Ferry Road LLC,PE-3376,5190000,active,2024-12-20,,INS-2024-3376
+LIEN-1396,mortgage,Pennant Trust Company,C-3217,109 Osprey Court LLC,PE-3383,1810000,active,2024-07-28,,INS-2024-3383
+LIEN-1397,mechanics,Fenwick Electrical Ltd.,C-3219,404 Heron Street LLC,PE-3385,139400,active,2025-09-21,,INS-2025-3385
+LIEN-1398,mechanics,Verity Legal Services LLP,C-3222,36 Anchor Lane LLC,PE-3390,49800,active,2024-04-05,,INS-2024-3390
+LIEN-1399,mechanics,Fenwick Electrical Ltd.,C-3233,43 Station Lane LLC,PE-3403,154900,active,2025-09-04,,INS-2025-3403
+LIEN-1400,mortgage,Oriel Commercial Lending,C-3237,71 Yarrow Court LLC,PE-3407,5600000,active,2025-08-16,,INS-2025-3407
+LIEN-1401,tax,Ellery County Treasurer,C-3238,182 Depot Court LLC,PE-3408,198800,released,2024-11-23,2026-01-13,INS-2024-3408
+LIEN-1402,mortgage,Meridian Building Society,C-3239,387 Garnet Road LP,PE-3409,3710000,released,2025-12-22,2026-03-03,INS-2025-3409
+LIEN-1403,tax,Ellery County Treasurer,C-3241,150 Market Row LP,PE-3411,206600,released,2024-02-04,2026-03-27,INS-2024-3411
+LIEN-1404,mortgage,Third Coast Mutual,C-3243,371 Thistle Avenue LLC,PE-3414,990000,active,2025-01-15,,INS-2025-3414
+LIEN-1405,tax,Ellery County Treasurer,C-3265,118 Canal Row LLC,PE-3442,227200,active,2025-02-10,,INS-2025-3442
+LIEN-1406,mechanics,Copperline Plumbing Inc.,C-3273,395 Quince Row LP,PE-3451,32800,active,2024-12-10,,INS-2024-3451
+LIEN-1407,mortgage,Pennant Trust Company,C-3277,74 Thistle Avenue LLC,PE-3456,1960000,active,2024-07-01,,INS-2024-3456
+LIEN-1408,mortgage,Meridian Building Society,C-3279,393 Mercer Avenue LLC,PE-3458,1850000,active,2024-06-02,,INS-2024-3458
+LIEN-1409,tax,Ellery County Treasurer,C-3282,412 Willow Row LLC,PE-3461,175600,active,2025-02-18,,INS-2025-3461
+LIEN-1410,mechanics,Summit Scaffolding Inc.,C-3285,125 Granary Street LLC,PE-3464,201300,active,2024-05-15,,INS-2024-3464
+LIEN-1411,mortgage,Oriel Commercial Lending,C-3294,359 Larch Avenue LLC,PE-3474,3900000,active,2025-04-07,,INS-2025-3474
+LIEN-1412,mortgage,Meridian Building Society,C-3295,411 Linden Avenue LP,PE-3475,2600000,active,2024-10-25,,INS-2024-3475
+LIEN-1413,mortgage,Third Coast Mutual,C-3298,45 Wharf Row LP,PE-3480,910000,released,2024-10-08,2026-02-28,INS-2024-3480
+LIEN-1414,mortgage,Third Coast Mutual,C-3302,220 Willow Row LLC,PE-3484,4170000,active,2025-12-03,,INS-2025-3484
+LIEN-1415,judgment,Verity Legal Services LLP,C-3307,221 Beacon Row LLC,PE-3489,4400,active,2024-12-12,,INS-2024-3489
+LIEN-1416,tax,Ellery County Treasurer,C-3308,338 Cutler Street LLC,PE-3490,209300,active,2024-02-28,,INS-2024-3490
+LIEN-1417,tax,Ellery County Treasurer,C-3315,3 Station Street LLC,PE-3497,36800,active,2025-06-04,,INS-2025-3497
+LIEN-1418,mortgage,Brackwater Savings Bank,C-3319,441 Quince Court LLC,PE-3501,4330000,active,2024-08-17,,INS-2024-3501
+LIEN-1419,tax,Ellery County Treasurer,C-3321,112 Quarry Avenue LP,PE-3503,167600,released,2024-11-06,2026-07-12,INS-2024-3503
+LIEN-1420,mortgage,Oriel Commercial Lending,C-3322,253 Ridge Row LLC,PE-3504,4950000,active,2024-06-27,,INS-2024-3504
+LIEN-1421,mortgage,Meridian Building Society,C-3340,153 Cooper Lane LLC,PE-3526,2770000,active,2024-06-04,,INS-2024-3526
+LIEN-1422,mortgage,Pennant Trust Company,C-3345,468 Ropewalk Road LP,PE-3531,2750000,active,2024-09-23,,INS-2024-3531
+LIEN-1423,judgment,Copperline Plumbing Inc.,C-3347,202 Northgate Avenue LP,PE-3535,200900,active,2024-02-23,,INS-2024-3535
+LIEN-1424,mortgage,Brackwater Savings Bank,C-3348,159 Station Row LLC,PE-3536,3210000,active,2024-11-01,,INS-2024-3536
+LIEN-1425,mortgage,Pennant Trust Company,C-3353,102 Linden Lane LP,PE-3541,1940000,active,2024-06-21,,INS-2024-3541
+LIEN-1426,tax,Ellery County Treasurer,C-3354,325 Heron Court LP,PE-3542,223400,active,2025-05-02,,INS-2025-3542
+LIEN-1427,judgment,Summit Scaffolding Inc.,C-3356,157 Juniper Row LLC,PE-3544,92600,active,2024-05-22,,INS-2024-3544
+LIEN-1428,mortgage,Pennant Trust Company,C-3363,409 Granary Street LLC,PE-3554,980000,released,2025-03-19,2026-07-21,INS-2025-3554
+LIEN-1429,judgment,Summit Scaffolding Inc.,C-3365,107 Wharf Court LLC,PE-3556,97700,active,2025-08-11,,INS-2025-3556
+LIEN-1430,mortgage,Meridian Building Society,C-3366,308 Anchor Court LLC,PE-3557,5860000,active,2024-10-05,,INS-2024-3557
+LIEN-1431,mechanics,Fenwick Electrical Ltd.,C-3381,198 Quince Avenue LLC,PE-3573,180000,active,2024-10-25,,INS-2024-3573
+LIEN-1432,mechanics,Fenwick Electrical Ltd.,C-3387,12 Canal Court LP,PE-3580,205400,active,2025-11-12,,INS-2025-3580
+LIEN-1433,mortgage,Pennant Trust Company,C-3394,72 Ropewalk Lane LP,PE-3587,470000,active,2024-10-12,,INS-2024-3587
+LIEN-1434,mechanics,Fenwick Electrical Ltd.,C-3398,253 Quarry Court LLC,PE-3591,26900,active,2025-11-15,,INS-2025-3591
+LIEN-1435,mortgage,Meridian Building Society,C-3399,439 Anchor Court LLC,PE-3592,760000,active,2025-10-12,,INS-2025-3592
+LIEN-1436,tax,Ellery County Treasurer,C-3413,95 Mercer Road LLC,PE-3610,174600,active,2025-07-11,,INS-2025-3610
+LIEN-1437,mechanics,Verity Legal Services LLP,C-3415,89 Juniper Row LLC,PE-3612,142000,active,2024-12-15,,INS-2024-3612
+LIEN-1438,mechanics,Fenwick Electrical Ltd.,C-3418,361 Mercer Court LP,PE-3617,144900,active,2024-09-27,,INS-2024-3617
+LIEN-1439,judgment,Summit Scaffolding Inc.,C-3422,397 Canal Row LLC,PE-3622,58700,active,2025-07-26,,INS-2025-3622
+LIEN-1440,mortgage,Pennant Trust Company,C-3431,281 Parade Road LP,PE-3632,2520000,active,2025-01-05,,INS-2025-3632
+LIEN-1441,judgment,Verity Legal Services LLP,C-3439,356 Mason Road LP,PE-3641,224800,active,2025-01-05,,INS-2025-3641
+LIEN-1442,mortgage,Third Coast Mutual,C-3441,278 Quarry Lane LLC,PE-3643,1450000,active,2024-10-14,,INS-2024-3643
+LIEN-1443,tax,Ellery County Treasurer,C-3444,227 Granary Road LP,PE-3646,90800,active,2025-02-15,,INS-2025-3646
+LIEN-1444,judgment,Copperline Plumbing Inc.,C-3447,33 Wharf Lane LLC,PE-3649,235000,active,2025-05-21,,INS-2025-3649
+LIEN-1445,mechanics,Copperline Plumbing Inc.,C-3450,296 Canal Street LLC,PE-3653,141500,active,2025-01-27,,INS-2025-3653
+LIEN-1446,mechanics,Verity Legal Services LLP,C-3451,337 Pilot Court LLC,PE-3654,173800,released,2024-01-12,2026-10-21,INS-2024-3654
+LIEN-1447,tax,Ellery County Treasurer,C-3454,393 Willow Lane LLC,PE-3657,8700,active,2024-09-23,,INS-2024-3657
+LIEN-1448,judgment,Fenwick Electrical Ltd.,C-3458,378 Vintner Avenue LLC,PE-3662,216200,active,2025-05-02,,INS-2025-3662
+LIEN-1449,mortgage,Brackwater Savings Bank,C-3466,45 Heron Road LP,PE-3671,2410000,active,2025-08-14,,INS-2025-3671
+LIEN-1450,mortgage,Pennant Trust Company,C-3476,185 Larch Court LLC,PE-3684,1300000,active,2024-12-11,,INS-2024-3684
+LIEN-1451,mortgage,Third Coast Mutual,C-3478,358 Depot Court LP,PE-3687,5530000,active,2024-08-12,,INS-2024-3687
+LIEN-1452,tax,Ellery County Treasurer,C-3483,357 Canal Row LLC,PE-3693,175700,active,2024-09-12,,INS-2024-3693
+LIEN-1453,mechanics,Summit Scaffolding Inc.,C-3487,466 Thistle Road LLC,PE-3699,88500,active,2025-06-07,,INS-2025-3699
+LIEN-1454,mortgage,Oriel Commercial Lending,C-3490,238 Pilot Lane LLC,PE-3703,3310000,active,2025-08-26,,INS-2025-3703
+LIEN-1455,mortgage,Brackwater Savings Bank,C-3497,48 Parade Lane LLC,PE-3710,1130000,active,2025-03-28,,INS-2025-3710
+LIEN-1456,tax,Ellery County Treasurer,C-3500,447 Ironside Avenue LLC,PE-3714,156900,active,2024-05-25,,INS-2024-3714
+LIEN-1457,mechanics,Copperline Plumbing Inc.,C-3504,230 Heron Road LLC,PE-3719,99200,active,2025-11-06,,INS-2025-3719
+LIEN-1458,judgment,Fenwick Electrical Ltd.,C-3520,190 Ironside Avenue LP,PE-3738,43700,active,2024-01-18,,INS-2024-3738
+LIEN-1459,mortgage,Oriel Commercial Lending,C-3523,164 Market Road LLC,PE-3741,2010000,active,2024-03-03,,INS-2024-3741
+LIEN-1460,mortgage,Oriel Commercial Lending,C-3549,308 Saddler Row LLC,PE-3769,1990000,active,2024-02-01,,INS-2024-3769
+LIEN-1461,tax,Ellery County Treasurer,C-3564,119 Thistle Road LLC,PE-3785,209700,released,2024-01-20,2026-10-11,INS-2024-3785
+LIEN-1462,mortgage,Brackwater Savings Bank,C-3565,137 Kiln Court LP,PE-3786,1850000,active,2025-09-27,,INS-2025-3786
+LIEN-1463,tax,Ellery County Treasurer,C-3573,21 Beacon Road LP,PE-3796,98300,active,2025-08-02,,INS-2025-3796
+LIEN-1464,mortgage,Pennant Trust Company,C-3574,136 Wharf Lane LP,PE-3798,950000,active,2025-12-11,,INS-2025-3798
+LIEN-1465,mortgage,Meridian Building Society,C-3578,459 Osprey Road LLC,PE-3802,4060000,active,2025-12-12,,INS-2025-3802
+LIEN-1466,tax,Ellery County Treasurer,C-3580,322 Kiln Lane LP,PE-3804,161400,active,2024-04-27,,INS-2024-3804
+LIEN-1467,judgment,Summit Scaffolding Inc.,C-3583,284 Granary Avenue LLC,PE-3807,98600,released,2025-04-09,2026-10-28,INS-2025-3807
+LIEN-1468,mechanics,Verity Legal Services LLP,C-3598,306 Depot Court LLC,PE-3823,195200,active,2024-03-17,,INS-2024-3823
+LIEN-1469,judgment,Summit Scaffolding Inc.,C-3599,443 Orchard Lane LLC,PE-3824,201200,released,2024-03-12,2026-04-17,INS-2024-3824
+LIEN-1470,mortgage,Brackwater Savings Bank,C-3601,185 Salter Avenue LP,PE-3827,5170000,active,2024-04-05,,INS-2024-3827
+LIEN-1471,mortgage,Oriel Commercial Lending,C-3604,170 Ironside Row LLC,PE-3830,4140000,released,2024-04-02,2026-01-16,INS-2024-3830
+LIEN-1472,mechanics,Fenwick Electrical Ltd.,C-3618,14 Depot Road LLC,PE-3844,186000,active,2024-01-06,,INS-2024-3844
+LIEN-1473,mechanics,Summit Scaffolding Inc.,C-3619,429 Chandler Court LLC,PE-3845,26700,active,2025-11-01,,INS-2025-3845
+LIEN-1474,mechanics,Fenwick Electrical Ltd.,C-3622,257 Saddler Row LP,PE-3852,27800,active,2024-07-21,,INS-2024-3852
+LIEN-1475,mechanics,Fenwick Electrical Ltd.,C-3625,290 Larch Road LP,PE-3856,46100,released,2024-09-14,2026-03-08,INS-2024-3856
+LIEN-1476,tax,Ellery County Treasurer,C-3627,303 Market Street LLC,PE-3859,42000,released,2024-04-20,2026-06-11,INS-2024-3859
+LIEN-1477,mortgage,Brackwater Savings Bank,C-3630,155 Beacon Avenue LLC,PE-3863,5100000,active,2025-09-26,,INS-2025-3863
+LIEN-1478,tax,Ellery County Treasurer,C-3633,81 Kiln Avenue LLC,PE-3866,21200,active,2024-10-12,,INS-2024-3866
+LIEN-1479,mortgage,Third Coast Mutual,C-3637,140 Weaver Row LLC,PE-3872,5970000,active,2024-10-04,,INS-2024-3872
+LIEN-1480,mechanics,Summit Scaffolding Inc.,C-3641,152 Canal Row LLC,PE-3877,106000,active,2025-09-21,,INS-2025-3877
+LIEN-1481,mortgage,Third Coast Mutual,C-3645,17 Vintner Row LLC,PE-3883,5270000,active,2025-02-11,,INS-2025-3883
+LIEN-1482,tax,Ellery County Treasurer,C-3646,329 Osprey Row LLC,PE-3885,142200,released,2024-02-15,2026-05-18,INS-2024-3885
+LIEN-1483,mechanics,Summit Scaffolding Inc.,C-3653,19 Pilot Street LLC,PE-3892,95200,released,2025-01-16,2026-03-26,INS-2025-3892
+LIEN-1484,mortgage,Meridian Building Society,C-3655,375 Juniper Street LLC,PE-3894,1210000,active,2024-05-15,,INS-2024-3894
+LIEN-1485,mechanics,Fenwick Electrical Ltd.,C-3658,309 Beacon Court LLC,PE-3897,83400,active,2025-10-06,,INS-2025-3897
+LIEN-1486,mortgage,Brackwater Savings Bank,C-3666,281 Wharf Row LLC,PE-3906,5000000,active,2025-11-23,,INS-2025-3906
+LIEN-1487,mortgage,Pennant Trust Company,C-3672,227 Willow Court LP,PE-3915,2220000,released,2025-05-22,2026-01-17,INS-2025-3915
+LIEN-1488,judgment,Copperline Plumbing Inc.,C-3677,15 Granary Road LLC,PE-3921,128900,active,2025-03-23,,INS-2025-3921
+LIEN-1489,mortgage,Oriel Commercial Lending,C-3682,46 Thistle Row LLC,PE-3927,2480000,active,2024-10-11,,INS-2024-3927
+LIEN-1490,tax,Ellery County Treasurer,C-3693,47 Station Avenue LLC,PE-3940,115900,released,2024-12-07,2026-10-11,INS-2024-3940
+LIEN-1491,tax,Ellery County Treasurer,C-3696,2 Ironside Avenue LLC,PE-3944,128000,active,2025-06-07,,INS-2025-3944
+LIEN-1492,mortgage,Meridian Building Society,C-3710,67 Salter Row LLC,PE-3960,5890000,active,2025-06-02,,INS-2025-3960
+LIEN-1493,tax,Ellery County Treasurer,C-3713,131 Orchard Avenue LLC,PE-3963,198400,active,2024-06-13,,INS-2024-3963
+LIEN-1494,mechanics,Verity Legal Services LLP,C-3714,326 Ferry Lane LLC,PE-3964,29000,active,2024-03-10,,INS-2024-3964
+LIEN-1495,judgment,Fenwick Electrical Ltd.,C-3723,402 Granary Court LP,PE-3975,122900,active,2024-12-13,,INS-2024-3975
+LIEN-1496,mortgage,Third Coast Mutual,C-3725,351 Canal Row LP,PE-3977,3550000,active,2025-10-01,,INS-2025-3977
+LIEN-1497,mortgage,Meridian Building Society,C-3727,298 Mercer Row LLC,PE-3979,3770000,active,2025-09-25,,INS-2025-3979
+LIEN-1498,mechanics,Copperline Plumbing Inc.,C-3750,432 Lantern Avenue LLC,PE-4007,238700,active,2024-10-03,,INS-2024-4007
+LIEN-1499,tax,Ellery County Treasurer,C-3766,274 Granary Row LP,PE-4024,109600,active,2025-05-19,,INS-2025-4024
+LIEN-1500,judgment,Summit Scaffolding Inc.,C-3769,161 Wharf Court LP,PE-4027,59900,active,2024-01-25,,INS-2024-4027
+LIEN-1501,judgment,Verity Legal Services LLP,C-3782,321 Yarrow Street LLC,PE-4047,21000,active,2025-10-24,,INS-2025-4047
+LIEN-1502,mortgage,Third Coast Mutual,C-3783,177 Salter Street LLC,PE-4048,2250000,active,2025-05-21,,INS-2025-4048
+LIEN-1503,judgment,Verity Legal Services LLP,C-3785,280 Mercer Avenue LLC,PE-4050,146500,released,2025-07-26,2026-04-28,INS-2025-4050
+LIEN-1504,mortgage,Oriel Commercial Lending,C-3786,51 Vintner Road LP,PE-4051,1760000,active,2025-12-17,,INS-2025-4051
+LIEN-1505,mortgage,Oriel Commercial Lending,C-3800,243 Vintner Street LP,PE-4068,1380000,active,2025-01-07,,INS-2025-4068
+LIEN-1506,judgment,Verity Legal Services LLP,C-3803,455 Quarry Road LLC,PE-4072,97600,active,2025-02-06,,INS-2025-4072
+LIEN-1507,mortgage,Pennant Trust Company,C-3815,230 Anchor Avenue LLC,PE-4085,5620000,active,2024-01-09,,INS-2024-4085
+LIEN-1508,judgment,Summit Scaffolding Inc.,C-3828,31 Canal Court LLC,PE-4100,199900,active,2024-04-28,,INS-2024-4100
+LIEN-1509,mortgage,Third Coast Mutual,C-3838,390 Thistle Row LP,PE-4110,870000,active,2024-08-04,,INS-2024-4110
+LIEN-1510,mortgage,Third Coast Mutual,C-3842,249 Granary Avenue LLC,PE-4114,2390000,active,2024-10-10,,INS-2024-4114
+LIEN-1511,mechanics,Summit Scaffolding Inc.,C-3846,372 Granary Lane LP,PE-4120,166400,released,2024-06-14,2026-10-23,INS-2024-4120
+LIEN-1512,mortgage,Oriel Commercial Lending,C-3848,158 Pilot Avenue LLC,PE-4122,2300000,active,2025-05-23,,INS-2025-4122
+LIEN-1513,mortgage,Meridian Building Society,C-1110,Westbrook Properties LP,PE-4136,2870000,active,2025-09-18,,INS-2025-4136
+LIEN-1514,tax,Ellery County Treasurer,C-3861,341 Quince Road LLC,PE-4138,184300,active,2025-05-21,,INS-2025-4138
+LIEN-1515,mechanics,Fenwick Electrical Ltd.,C-3868,426 Mason Avenue LLC,PE-4146,185500,active,2025-07-16,,INS-2025-4146
+LIEN-1516,mortgage,Oriel Commercial Lending,C-3869,107 Station Row LLC,PE-4147,940000,active,2025-03-17,,INS-2025-4147
+LIEN-1517,mortgage,Oriel Commercial Lending,C-1026,Alder Commercial LP,PE-4151,2980000,active,2024-07-25,,INS-2024-4151
+LIEN-1518,judgment,Fenwick Electrical Ltd.,C-3876,188 Chandler Row LLC,PE-4155,101600,active,2025-03-14,,INS-2025-4155
+LIEN-1519,judgment,Fenwick Electrical Ltd.,C-3879,147 Bridge Avenue LLC,PE-4158,220600,active,2025-10-01,,INS-2025-4158
+LIEN-1520,mechanics,Fenwick Electrical Ltd.,C-3886,177 Linden Road LLC,PE-4167,62400,active,2025-03-22,,INS-2025-4167
+LIEN-1521,judgment,Fenwick Electrical Ltd.,C-3892,60 Kiln Lane LLC,PE-4176,169000,active,2025-02-23,,INS-2025-4176
+LIEN-1522,judgment,Summit Scaffolding Inc.,C-1028,Calderstone Equity Inc.,PE-4177,15300,active,2024-11-10,,INS-2024-4177
+LIEN-1523,tax,Ellery County Treasurer,C-3898,449 Pilot Row LLC,PE-4184,107500,active,2025-08-19,,INS-2025-4184
+LIEN-1524,mortgage,Third Coast Mutual,C-3908,6 Kiln Lane LLC,PE-4196,3480000,active,2024-10-27,,INS-2024-4196
+LIEN-1525,judgment,Summit Scaffolding Inc.,C-3914,455 Osprey Avenue LLC,PE-4202,108100,active,2024-02-24,,INS-2024-4202
+LIEN-1526,mortgage,Meridian Building Society,C-3918,208 Ridge Row LP,PE-4206,1020000,active,2024-01-17,,INS-2024-4206
+LIEN-1527,tax,Ellery County Treasurer,C-3925,72 Market Street LLC,PE-4213,47300,active,2024-08-28,,INS-2024-4213
+LIEN-1528,mortgage,Third Coast Mutual,C-3933,23 Ropewalk Road LLC,PE-4221,310000,active,2024-07-08,,INS-2024-4221
+LIEN-1529,mechanics,Verity Legal Services LLP,C-3941,19 Bridge Row LP,PE-4231,91300,released,2024-10-20,2026-10-17,INS-2024-4231
+LIEN-1530,tax,Ellery County Treasurer,C-3942,390 Pilot Avenue LLC,PE-4232,87600,active,2025-06-11,,INS-2025-4232
+LIEN-1531,mechanics,Fenwick Electrical Ltd.,C-3954,378 Parade Road LP,PE-4245,47500,active,2025-09-18,,INS-2025-4245
+LIEN-1532,mortgage,Oriel Commercial Lending,C-3966,472 Heron Street LLC,PE-4258,3800000,active,2025-08-23,,INS-2025-4258
+LIEN-1533,judgment,Summit Scaffolding Inc.,C-3970,83 Larch Lane LLC,PE-4263,121500,active,2025-01-16,,INS-2025-4263
+LIEN-1534,mechanics,Verity Legal Services LLP,C-3973,411 Thistle Street LP,PE-4266,37800,released,2025-06-01,2026-08-13,INS-2025-4266
+LIEN-1535,tax,Ellery County Treasurer,C-3976,302 Pilot Court LLC,PE-4269,182300,active,2024-03-18,,INS-2024-4269
+LIEN-1536,tax,Ellery County Treasurer,C-3984,332 Lantern Court LP,PE-4278,94400,active,2024-11-10,,INS-2024-4278
+LIEN-1537,mortgage,Pennant Trust Company,C-3996,465 Lantern Court LP,PE-4291,780000,active,2025-08-27,,INS-2025-4291
+LIEN-1538,mortgage,Meridian Building Society,C-4001,174 Willow Lane LP,PE-4297,1750000,released,2025-07-27,2026-06-13,INS-2025-4297
+LIEN-1539,mortgage,Pennant Trust Company,C-4009,463 Station Lane LLC,PE-4308,3190000,active,2025-11-23,,INS-2025-4308
+LIEN-1540,mortgage,Oriel Commercial Lending,C-4012,212 Orchard Lane LLC,PE-4311,5450000,active,2024-05-22,,INS-2024-4311
+LIEN-1541,tax,Ellery County Treasurer,C-4015,167 Thistle Avenue LLC,PE-4314,73300,active,2024-12-25,,INS-2024-4314
+LIEN-1542,tax,Ellery County Treasurer,C-4035,168 Orchard Row LP,PE-4336,35900,active,2025-11-10,,INS-2025-4336
+LIEN-1543,mortgage,Third Coast Mutual,C-4036,438 Ferry Street LLC,PE-4337,5440000,active,2024-08-12,,INS-2024-4337
+LIEN-1544,judgment,Summit Scaffolding Inc.,C-4039,90 Orchard Row LLC,PE-4340,172500,active,2025-01-17,,INS-2025-4340
+LIEN-1545,mortgage,Oriel Commercial Lending,C-4042,40 Anchor Court LLC,PE-4343,1080000,active,2025-05-15,,INS-2025-4343
+LIEN-1546,mortgage,Oriel Commercial Lending,C-4047,386 Northgate Street LLC,PE-4348,4770000,active,2025-07-10,,INS-2025-4348
+LIEN-1547,tax,Ellery County Treasurer,C-4050,113 Mercer Street LLC,PE-4351,83400,active,2025-07-01,,INS-2025-4351
+LIEN-1548,mortgage,Third Coast Mutual,C-4054,264 Ferry Court LP,PE-4356,2470000,active,2024-09-06,,INS-2024-4356
+LIEN-1549,mechanics,Fenwick Electrical Ltd.,C-4058,153 Juniper Road LLC,PE-4360,85400,active,2024-10-12,,INS-2024-4360
+LIEN-1550,mechanics,Summit Scaffolding Inc.,C-4061,265 Saddler Court LP,PE-4365,120900,active,2025-03-03,,INS-2025-4365
+LIEN-1551,mortgage,Oriel Commercial Lending,C-4064,339 Lantern Road LLC,PE-4368,810000,active,2024-03-12,,INS-2024-4368
+LIEN-1552,tax,Ellery County Treasurer,C-4067,305 Yarrow Avenue LLC,PE-4372,37800,active,2025-05-26,,INS-2025-4372
+LIEN-1553,mortgage,Pennant Trust Company,C-4095,114 Northgate Street LLC,PE-4406,3950000,released,2024-09-06,2026-07-11,INS-2024-4406
+LIEN-1554,mortgage,Meridian Building Society,C-4103,86 Cutler Row LLC,PE-4415,3550000,active,2024-10-05,,INS-2024-4415
+LIEN-1555,mortgage,Pennant Trust Company,C-4106,130 Mercer Court LLC,PE-4418,2730000,active,2024-07-07,,INS-2024-4418
+LIEN-1556,mortgage,Brackwater Savings Bank,C-4107,47 Depot Street LLC,PE-4419,730000,active,2024-12-22,,INS-2024-4419
+LIEN-1557,mortgage,Meridian Building Society,C-4114,56 Heron Road LLC,PE-4429,3350000,active,2024-09-09,,INS-2024-4429
+LIEN-1558,judgment,Fenwick Electrical Ltd.,C-4116,300 Ferry Lane LLC,PE-4431,48200,active,2024-02-04,,INS-2024-4431
+LIEN-1559,mortgage,Third Coast Mutual,C-4123,189 Orchard Avenue LLC,PE-4440,5370000,active,2024-10-22,,INS-2024-4440
+LIEN-1560,mortgage,Third Coast Mutual,C-4138,360 Mercer Street LLC,PE-4456,1650000,active,2025-02-18,,INS-2025-4456
+LIEN-1561,mortgage,Oriel Commercial Lending,C-4143,145 Juniper Row LLC,PE-4462,1450000,active,2025-01-10,,INS-2025-4462
+LIEN-1562,mortgage,Meridian Building Society,C-4155,443 Umber Lane LP,PE-4474,1630000,active,2025-11-22,,INS-2025-4474
+LIEN-1563,mortgage,Brackwater Savings Bank,C-4158,237 Station Row LLC,PE-4477,5530000,active,2024-08-24,,INS-2024-4477
+LIEN-1564,tax,Ellery County Treasurer,C-4159,433 Saddler Court LLC,PE-4478,104600,active,2024-07-12,,INS-2024-4478
+LIEN-1565,mortgage,Oriel Commercial Lending,C-4161,433 Cutler Row LLC,PE-4481,4730000,active,2024-05-12,,INS-2024-4481
+LIEN-1566,tax,Ellery County Treasurer,C-4164,304 Salter Road LLC,PE-4484,92400,active,2025-04-07,,INS-2025-4484
+LIEN-1567,judgment,Fenwick Electrical Ltd.,C-4174,302 Kiln Street LP,PE-4494,115600,active,2024-01-03,,INS-2024-4494
+LIEN-1568,mechanics,Fenwick Electrical Ltd.,C-4177,250 Orchard Court LLC,PE-4498,96200,released,2025-09-14,2026-01-04,INS-2025-4498
+LIEN-1569,judgment,Fenwick Electrical Ltd.,C-4179,224 Lantern Avenue LLC,PE-4500,182100,active,2025-04-05,,INS-2025-4500
+LIEN-1570,mechanics,Copperline Plumbing Inc.,C-4181,267 Mercer Lane LLC,PE-4503,227800,active,2024-06-25,,INS-2024-4503
+LIEN-1571,mortgage,Third Coast Mutual,C-4186,40 Juniper Road LLC,PE-4508,5680000,active,2025-12-12,,INS-2025-4508
+LIEN-1572,mortgage,Brackwater Savings Bank,C-4187,463 Ridge Avenue LP,PE-4509,2830000,active,2025-12-03,,INS-2025-4509
+LIEN-1573,mortgage,Pennant Trust Company,C-4190,386 Quince Lane LLC,PE-4514,2420000,active,2025-05-27,,INS-2025-4514
+LIEN-1574,mortgage,Oriel Commercial Lending,C-4191,281 Larch Court LLC,PE-4515,790000,active,2025-12-13,,INS-2025-4515
+LIEN-1575,tax,Ellery County Treasurer,C-4194,414 Vintner Avenue LLC,PE-4518,192500,active,2024-08-02,,INS-2024-4518
+LIEN-1576,mechanics,Summit Scaffolding Inc.,C-4195,254 Anchor Row LLC,PE-4519,211700,active,2025-07-06,,INS-2025-4519
+LIEN-1577,mortgage,Brackwater Savings Bank,C-4214,133 Cooper Lane LP,PE-4539,2220000,active,2024-05-04,,INS-2024-4539
+LIEN-1578,mortgage,Third Coast Mutual,C-4220,92 Quince Row LLC,PE-4545,3230000,released,2025-07-03,2026-04-26,INS-2025-4545
+LIEN-1579,mortgage,Pennant Trust Company,C-4222,159 Linden Street LLC,PE-4547,1280000,active,2024-07-26,,INS-2024-4547
+LIEN-1580,judgment,Verity Legal Services LLP,C-4228,67 Station Avenue LP,PE-4553,237900,active,2025-09-15,,INS-2025-4553
+LIEN-1581,mechanics,Verity Legal Services LLP,C-4229,28 Linden Row LLC,PE-4555,154700,active,2024-10-02,,INS-2024-4555
+LIEN-1582,mortgage,Oriel Commercial Lending,C-4239,430 Lantern Lane LLC,PE-4565,4550000,active,2025-03-28,,INS-2025-4565
+LIEN-1583,mortgage,Meridian Building Society,C-4248,33 Orchard Lane LP,PE-4576,4860000,active,2025-09-25,,INS-2025-4576
+LIEN-1584,judgment,Verity Legal Services LLP,C-4275,346 Quince Court LLC,PE-4607,165000,released,2024-06-13,2026-06-07,INS-2024-4607
+LIEN-1585,judgment,Summit Scaffolding Inc.,C-4276,74 Anchor Row LLC,PE-4608,37900,active,2025-07-11,,INS-2025-4608
+LIEN-1586,mortgage,Third Coast Mutual,C-4282,272 Juniper Street LLC,PE-4615,3850000,active,2025-01-28,,INS-2025-4615
+LIEN-1587,mortgage,Third Coast Mutual,C-4288,132 Lantern Row LLC,PE-4623,1870000,active,2025-05-23,,INS-2025-4623
+LIEN-1588,judgment,Verity Legal Services LLP,C-4291,444 Pilot Court LLC,PE-4626,166500,active,2025-10-27,,INS-2025-4626
+LIEN-1589,mortgage,Pennant Trust Company,C-4311,447 Willow Court LLC,PE-4648,3300000,active,2024-03-24,,INS-2024-4648
+LIEN-1590,mortgage,Oriel Commercial Lending,C-4317,475 Mason Court LP,PE-4655,2890000,active,2025-08-22,,INS-2025-4655
+LIEN-1591,mortgage,Oriel Commercial Lending,C-4325,357 Weaver Lane LP,PE-4663,4900000,active,2025-02-27,,INS-2025-4663
+LIEN-1592,mortgage,Pennant Trust Company,C-4328,403 Willow Lane LLC,PE-4666,3990000,active,2024-11-23,,INS-2024-4666
+LIEN-1593,mortgage,Meridian Building Society,C-4333,44 Garnet Street LLC,PE-4671,710000,active,2025-11-22,,INS-2025-4671
+LIEN-1594,mortgage,Oriel Commercial Lending,C-4342,242 Vintner Street LP,PE-4681,3780000,active,2024-12-02,,INS-2024-4681
+LIEN-1595,mechanics,Verity Legal Services LLP,C-4345,189 Cooper Avenue LP,PE-4685,55800,active,2025-04-25,,INS-2025-4685
+LIEN-1596,judgment,Copperline Plumbing Inc.,C-4347,87 Depot Lane LP,PE-4687,89200,active,2024-12-03,,INS-2024-4687
+LIEN-1597,mortgage,Third Coast Mutual,C-4351,311 Linden Road LLC,PE-4691,5260000,active,2025-07-08,,INS-2025-4691
+LIEN-1598,tax,Ellery County Treasurer,C-1188,Foxglove Equity Inc.,PE-4699,81900,active,2025-03-22,,INS-2025-4699
+LIEN-1599,mechanics,Copperline Plumbing Inc.,C-4360,479 Osprey Lane LLC,PE-4701,128400,active,2024-09-15,,INS-2024-4701
+LIEN-1600,mortgage,Third Coast Mutual,C-4366,247 Beacon Avenue LLC,PE-4707,770000,active,2025-05-22,,INS-2025-4707
+LIEN-1601,judgment,Summit Scaffolding Inc.,C-4372,329 Lantern Road LLC,PE-4713,11100,active,2024-03-02,,INS-2024-4713
+LIEN-1602,mortgage,Oriel Commercial Lending,C-4376,52 Yarrow Road LLC,PE-4717,4140000,active,2025-09-01,,INS-2025-4717
+LIEN-1603,tax,Ellery County Treasurer,C-4378,304 Juniper Court LLC,PE-4719,160800,active,2025-07-22,,INS-2025-4719
+LIEN-1604,mortgage,Meridian Building Society,C-4379,463 Cutler Street LLC,PE-4720,1560000,active,2025-11-28,,INS-2025-4720
+LIEN-1605,mortgage,Pennant Trust Company,C-4384,390 Ropewalk Street LLC,PE-4725,5190000,active,2024-01-19,,INS-2024-4725
+LIEN-1606,mortgage,Meridian Building Society,C-4388,115 Saddler Avenue LP,PE-4729,1890000,active,2024-06-20,,INS-2024-4729
+LIEN-1607,mortgage,Meridian Building Society,C-4389,2 Juniper Avenue LP,PE-4731,3060000,active,2024-03-28,,INS-2024-4731
+LIEN-1608,mortgage,Brackwater Savings Bank,C-4390,359 Orchard Lane LLC,PE-4732,1850000,active,2025-01-24,,INS-2025-4732
+LIEN-1609,mortgage,Pennant Trust Company,C-4396,318 Northgate Street LLC,PE-4738,3150000,active,2025-05-25,,INS-2025-4738
+LIEN-1610,mortgage,Meridian Building Society,C-4397,417 Cutler Lane LLC,PE-4739,1340000,active,2025-06-09,,INS-2025-4739
+LIEN-1611,mechanics,Fenwick Electrical Ltd.,C-4416,259 Ropewalk Avenue LP,PE-4761,150300,active,2024-08-03,,INS-2024-4761
+LIEN-1612,mortgage,Meridian Building Society,C-4420,17 Weaver Row LP,PE-4766,1160000,active,2024-03-11,,INS-2024-4766
+LIEN-1613,mechanics,Copperline Plumbing Inc.,C-4432,306 Northgate Avenue LLC,PE-4778,49700,active,2024-09-27,,INS-2024-4778
+LIEN-1614,mechanics,Verity Legal Services LLP,C-4433,407 Kiln Road LLC,PE-4779,113600,active,2024-05-28,,INS-2024-4779
+LIEN-1615,tax,Ellery County Treasurer,C-4436,366 Anchor Row LLC,PE-4782,176700,active,2025-03-08,,INS-2025-4782
+LIEN-1616,mechanics,Summit Scaffolding Inc.,C-4439,366 Granary Lane LP,PE-4787,179000,released,2025-09-22,2026-03-10,INS-2025-4787
+LIEN-1617,judgment,Verity Legal Services LLP,C-4441,171 Juniper Lane LLC,PE-4789,234700,active,2024-07-08,,INS-2024-4789
+LIEN-1618,mortgage,Third Coast Mutual,C-4443,376 Parade Lane LP,PE-4791,2190000,active,2024-07-07,,INS-2024-4791
+LIEN-1619,tax,Ellery County Treasurer,C-4456,285 Lantern Court LLC,PE-4807,197700,active,2025-11-17,,INS-2025-4807
+LIEN-1620,mortgage,Meridian Building Society,C-1050,Alder Development Inc.,PE-4854,1900000,active,2024-11-01,,INS-2024-4854
+LIEN-1621,mechanics,Copperline Plumbing Inc.,C-4496,374 Weaver Row LLC,PE-4862,93200,active,2025-06-06,,INS-2025-4862
+LIEN-1622,tax,Ellery County Treasurer,C-4497,471 Thistle Row LP,PE-4863,153900,active,2025-02-03,,INS-2025-4863
+LIEN-1623,judgment,Verity Legal Services LLP,C-4513,214 Pilot Row LLC,PE-4883,57900,active,2025-01-01,,INS-2025-4883
+LIEN-1624,mortgage,Third Coast Mutual,C-4514,111 Heron Road LLC,PE-4884,5420000,active,2025-11-24,,INS-2025-4884
+LIEN-1625,judgment,Copperline Plumbing Inc.,C-4524,254 Linden Lane LLC,PE-4896,20400,released,2024-10-16,2026-02-20,INS-2024-4896
+LIEN-1626,mortgage,Third Coast Mutual,C-1185,Ashdown Realty LLC,PE-4913,3950000,active,2025-12-06,,INS-2025-4913
+LIEN-1627,mortgage,Meridian Building Society,C-4546,377 Northgate Court LLC,PE-4921,4700000,active,2024-02-17,,INS-2024-4921
+LIEN-1628,mechanics,Summit Scaffolding Inc.,C-4549,383 Ridge Lane LP,PE-4924,161500,active,2024-08-17,,INS-2024-4924
+LIEN-1629,mortgage,Oriel Commercial Lending,C-4551,371 Canal Court LLC,PE-4926,2670000,active,2025-01-14,,INS-2025-4926
+LIEN-1630,tax,Ellery County Treasurer,C-4556,1 Quarry Street LLC,PE-4932,55800,active,2024-02-18,,INS-2024-4932
+LIEN-1631,judgment,Summit Scaffolding Inc.,C-1106,Dovetail Realty LP,PE-4942,192300,active,2024-11-21,,INS-2024-4942
+LIEN-1632,mechanics,Verity Legal Services LLP,C-4573,91 Garnet Avenue LLC,PE-4955,140000,active,2025-05-05,,INS-2025-4955
+LIEN-1633,tax,Ellery County Treasurer,C-4591,195 Cooper Street LLC,PE-4979,57200,active,2025-12-10,,INS-2025-4979
+LIEN-1634,mortgage,Pennant Trust Company,C-4601,351 Linden Court LLC,PE-4994,3060000,active,2025-08-09,,INS-2025-4994
+LIEN-1635,mechanics,Fenwick Electrical Ltd.,C-4603,392 Umber Court LP,PE-4996,130300,active,2025-10-01,,INS-2025-4996
+LIEN-1636,tax,Ellery County Treasurer,C-4610,90 Yarrow Avenue LP,PE-5005,102900,active,2025-01-17,,INS-2025-5005
+LIEN-1637,mortgage,Oriel Commercial Lending,C-4615,330 Weaver Row LP,PE-5010,5980000,active,2025-04-10,,INS-2025-5010
+LIEN-1638,mechanics,Verity Legal Services LLP,C-4621,367 Station Road LLC,PE-5017,135700,active,2025-06-01,,INS-2025-5017
+LIEN-1639,tax,Ellery County Treasurer,C-1158,Ashdown Land Inc.,PE-5024,210200,active,2025-01-01,,INS-2025-5024
+LIEN-1640,mechanics,Copperline Plumbing Inc.,C-4628,144 Juniper Street LLC,PE-5026,30800,released,2024-08-03,2026-10-23,INS-2024-5026
+LIEN-1641,mortgage,Brackwater Savings Bank,C-4654,306 Heron Row LP,PE-5055,3060000,active,2024-02-13,,INS-2024-5055
+LIEN-1642,judgment,Verity Legal Services LLP,C-4663,450 Cutler Lane LP,PE-5066,140500,active,2025-02-06,,INS-2025-5066
+LIEN-1643,mortgage,Meridian Building Society,C-4666,16 Lantern Row LLC,PE-5069,1970000,active,2025-10-03,,INS-2025-5069
+LIEN-1644,mortgage,Pennant Trust Company,C-4667,326 Yarrow Lane LLC,PE-5070,900000,active,2025-08-25,,INS-2025-5070
+LIEN-1645,tax,Ellery County Treasurer,C-4675,289 Wharf Lane LP,PE-5081,160400,active,2025-12-11,,INS-2025-5081
+LIEN-1646,tax,Ellery County Treasurer,C-4680,73 Chandler Avenue LLC,PE-5088,203600,active,2025-08-14,,INS-2025-5088
+LIEN-1647,mechanics,Fenwick Electrical Ltd.,C-4687,415 Osprey Road LP,PE-5096,113300,active,2025-09-26,,INS-2025-5096
+LIEN-1648,mortgage,Oriel Commercial Lending,C-4701,283 Linden Road LLC,PE-5110,420000,active,2025-04-22,,INS-2025-5110
+LIEN-1649,mechanics,Fenwick Electrical Ltd.,C-4704,428 Mason Road LP,PE-5113,184600,active,2025-04-27,,INS-2025-5113
+LIEN-1650,judgment,Summit Scaffolding Inc.,C-4711,5 Quince Street LLC,PE-5121,66300,active,2024-10-08,,INS-2024-5121
+LIEN-1651,mortgage,Pennant Trust Company,C-4717,407 Anchor Avenue LLC,PE-5128,5530000,active,2025-02-03,,INS-2025-5128
+LIEN-1652,tax,Ellery County Treasurer,C-4729,96 Granary Avenue LP,PE-5142,130800,active,2024-06-15,,INS-2024-5142
+LIEN-1653,judgment,Summit Scaffolding Inc.,C-4733,94 Wharf Lane LLC,PE-5146,138200,active,2025-04-14,,INS-2025-5146
+LIEN-1654,judgment,Verity Legal Services LLP,C-4736,437 Heron Road LLC,PE-5149,184600,active,2025-04-14,,INS-2025-5149
+LIEN-1655,tax,Ellery County Treasurer,C-4740,48 Quarry Court LP,PE-5154,58500,active,2024-03-10,,INS-2024-5154
+LIEN-1656,mortgage,Pennant Trust Company,C-4745,88 Orchard Avenue LP,PE-5160,2310000,active,2025-12-22,,INS-2025-5160
+LIEN-1657,judgment,Copperline Plumbing Inc.,C-4746,359 Kiln Court LP,PE-5161,215400,active,2024-11-23,,INS-2024-5161
+LIEN-1658,mortgage,Brackwater Savings Bank,C-4748,194 Depot Road LLC,PE-5164,1490000,active,2024-07-22,,INS-2024-5164
+LIEN-1659,judgment,Fenwick Electrical Ltd.,C-4756,376 Willow Row LLC,PE-5172,141200,active,2025-03-10,,INS-2025-5172
+LIEN-1660,mortgage,Oriel Commercial Lending,C-4763,397 Mason Lane LP,PE-5180,4390000,released,2025-05-21,2026-09-18,INS-2025-5180
+LIEN-1661,judgment,Verity Legal Services LLP,C-4777,368 Mason Avenue LLC,PE-5197,123800,active,2025-12-21,,INS-2025-5197
+LIEN-1662,mortgage,Pennant Trust Company,C-4787,223 Parade Avenue LLC,PE-5208,3200000,active,2024-06-12,,INS-2024-5208
+LIEN-1663,tax,Ellery County Treasurer,C-4790,5 Kiln Road LP,PE-5211,85500,released,2025-05-20,2026-07-19,INS-2025-5211
+LIEN-1664,judgment,Fenwick Electrical Ltd.,C-4791,14 Thistle Row LLC,PE-5212,44800,active,2024-10-02,,INS-2024-5212
+LIEN-1665,mortgage,Brackwater Savings Bank,C-4794,21 Mason Avenue LLC,PE-5215,4270000,active,2025-04-11,,INS-2025-5215
+LIEN-1666,tax,Ellery County Treasurer,C-4796,31 Yarrow Court LLC,PE-5217,129300,active,2024-06-11,,INS-2024-5217
+LIEN-1667,tax,Ellery County Treasurer,C-4797,348 Bridge Road LP,PE-5218,91600,active,2025-10-09,,INS-2025-5218
+LIEN-1668,mortgage,Pennant Trust Company,C-4821,98 Station Road LLC,PE-5244,4590000,active,2025-03-06,,INS-2025-5244
+LIEN-1669,mortgage,Brackwater Savings Bank,C-4824,216 Ropewalk Avenue LLC,PE-5248,5370000,active,2024-02-01,,INS-2024-5248
+LIEN-1670,mortgage,Meridian Building Society,C-4827,383 Garnet Row LLC,PE-5251,4030000,active,2025-04-09,,INS-2025-5251
+LIEN-1671,mortgage,Pennant Trust Company,C-4830,280 Beacon Lane LP,PE-5254,4570000,active,2025-05-06,,INS-2025-5254
+LIEN-1672,mortgage,Pennant Trust Company,C-4834,139 Ropewalk Lane LLC,PE-5259,1610000,active,2024-04-11,,INS-2024-5259
+LIEN-1673,mortgage,Meridian Building Society,C-4836,406 Garnet Avenue LLC,PE-5261,2330000,active,2025-11-03,,INS-2025-5261
+LIEN-1674,mortgage,Oriel Commercial Lending,C-1126,Elmsworth Equity LP,PE-5271,3200000,active,2024-07-09,,INS-2024-5271
+LIEN-1675,judgment,Summit Scaffolding Inc.,C-4845,84 Market Court LP,PE-5274,71300,released,2024-09-11,2026-10-17,INS-2024-5274
+LIEN-1676,tax,Ellery County Treasurer,C-4851,227 Mason Avenue LP,PE-5281,16600,active,2025-07-23,,INS-2025-5281
+LIEN-1677,mortgage,Pennant Trust Company,C-4856,5 Garnet Lane LP,PE-5287,3940000,active,2025-11-27,,INS-2025-5287
+LIEN-1678,mortgage,Third Coast Mutual,C-4866,68 Chandler Avenue LLC,PE-5299,530000,active,2024-11-26,,INS-2024-5299
+LIEN-1679,mortgage,Third Coast Mutual,C-4872,214 Heron Court LLC,PE-5306,3310000,active,2025-08-21,,INS-2025-5306
+LIEN-1680,mechanics,Verity Legal Services LLP,C-4875,286 Cooper Row LLC,PE-5309,238600,active,2024-07-17,,INS-2024-5309
+LIEN-1681,mechanics,Summit Scaffolding Inc.,C-4880,294 Saddler Avenue LLC,PE-5316,24000,active,2025-01-01,,INS-2025-5316
+LIEN-1682,mortgage,Third Coast Mutual,C-4883,47 Salter Court LLC,PE-5319,4050000,active,2025-06-03,,INS-2025-5319
+LIEN-1683,tax,Ellery County Treasurer,C-4886,143 Cooper Road LP,PE-5322,42500,released,2025-04-24,2026-10-10,INS-2025-5322
+LIEN-1684,mortgage,Third Coast Mutual,C-4888,322 Weaver Lane LP,PE-5324,4750000,active,2024-01-05,,INS-2024-5324
+LIEN-1685,mortgage,Third Coast Mutual,C-4894,211 Mercer Court LLC,PE-5330,1850000,active,2025-02-10,,INS-2025-5330
+LIEN-1686,tax,Ellery County Treasurer,C-4900,303 Beacon Avenue LLC,PE-5336,164400,active,2024-11-18,,INS-2024-5336
+LIEN-1687,mortgage,Pennant Trust Company,C-4901,374 Cooper Road LLC,PE-5337,2820000,active,2025-03-06,,INS-2025-5337
+LIEN-1688,mechanics,Verity Legal Services LLP,C-4902,315 Salter Avenue LLC,PE-5338,162700,active,2024-09-24,,INS-2024-5338
+LIEN-1689,mortgage,Brackwater Savings Bank,C-4903,90 Cutler Road LLC,PE-5339,970000,active,2024-07-27,,INS-2024-5339
+LIEN-1690,mortgage,Third Coast Mutual,C-4914,27 Larch Row LP,PE-5352,3660000,active,2024-09-05,,INS-2024-5352
+LIEN-1691,tax,Ellery County Treasurer,C-4918,444 Ferry Lane LP,PE-5356,17400,active,2024-06-04,,INS-2024-5356
+LIEN-1692,mortgage,Meridian Building Society,C-4919,377 Salter Lane LLC,PE-5357,920000,active,2024-01-21,,INS-2024-5357
+LIEN-1693,mortgage,Third Coast Mutual,C-4945,334 Ironside Avenue LP,PE-5386,5640000,active,2025-10-07,,INS-2025-5386
+LIEN-1694,mechanics,Summit Scaffolding Inc.,C-4961,332 Cooper Road LLC,PE-5406,107000,active,2024-08-03,,INS-2024-5406
+LIEN-1695,mechanics,Copperline Plumbing Inc.,C-4964,392 Orchard Row LP,PE-5409,204900,active,2024-05-10,,INS-2024-5409
+LIEN-1696,mortgage,Third Coast Mutual,C-4979,63 Quarry Road LLC,PE-5425,1230000,released,2024-07-05,2026-06-09,INS-2024-5425
+LIEN-1697,mechanics,Fenwick Electrical Ltd.,C-4982,137 Lantern Court LLC,PE-5428,176000,active,2024-10-11,,INS-2024-5428
+LIEN-1698,judgment,Fenwick Electrical Ltd.,C-4985,150 Osprey Avenue LLC,PE-5431,11900,active,2025-10-01,,INS-2025-5431
+LIEN-1699,mortgage,Meridian Building Society,C-4996,58 Quince Court LLC,PE-5446,890000,active,2025-04-09,,INS-2025-5446
+LIEN-1700,mechanics,Verity Legal Services LLP,C-4999,221 Market Lane LP,PE-5450,134700,active,2025-05-09,,INS-2025-5450
+LIEN-1701,mortgage,Third Coast Mutual,C-5002,471 Ridge Road LLC,PE-5453,1230000,active,2025-09-18,,INS-2025-5453
+LIEN-1702,mortgage,Third Coast Mutual,C-5003,72 Umber Row LP,PE-5454,1360000,active,2025-12-08,,INS-2025-5454
+LIEN-1703,tax,Ellery County Treasurer,C-5008,229 Cutler Street LLC,PE-5459,27500,active,2024-03-21,,INS-2024-5459
+LIEN-1704,mortgage,Third Coast Mutual,C-5014,445 Bridge Road LLC,PE-5466,770000,active,2024-04-12,,INS-2024-5466
+LIEN-1705,mortgage,Brackwater Savings Bank,C-5016,15 Umber Road LLC,PE-5468,4890000,active,2024-11-26,,INS-2024-5468
+LIEN-1706,mortgage,Meridian Building Society,C-5027,231 Station Lane LLC,PE-5481,1120000,active,2024-01-19,,INS-2024-5481
+LIEN-1707,mortgage,Brackwater Savings Bank,C-5030,158 Cutler Avenue LLC,PE-5484,3670000,active,2025-07-03,,INS-2025-5484
+LIEN-1708,mechanics,Verity Legal Services LLP,C-5031,235 Ridge Street LLC,PE-5485,167900,active,2024-11-23,,INS-2024-5485
+LIEN-1709,tax,Ellery County Treasurer,C-5032,418 Canal Lane LLC,PE-5486,107300,released,2024-05-09,2026-10-04,INS-2024-5486
+LIEN-1710,tax,Ellery County Treasurer,C-5033,121 Orchard Avenue LP,PE-5487,191800,released,2024-10-10,2026-04-06,INS-2024-5487
+LIEN-1711,tax,Ellery County Treasurer,C-5039,174 Ridge Road LLC,PE-5495,175400,active,2024-02-15,,INS-2024-5495
+LIEN-1712,tax,Ellery County Treasurer,C-5048,306 Beacon Road LLC,PE-5506,57900,active,2024-04-24,,INS-2024-5506
+LIEN-1713,mechanics,Fenwick Electrical Ltd.,C-5050,358 Beacon Avenue LP,PE-5508,34600,active,2025-08-09,,INS-2025-5508
+LIEN-1714,mortgage,Brackwater Savings Bank,C-5053,103 Granary Street LLC,PE-5511,350000,active,2025-09-14,,INS-2025-5511
+LIEN-1715,mortgage,Oriel Commercial Lending,C-1152,Dovetail Equity LP,PE-5513,3150000,active,2024-06-27,,INS-2024-5513
+LIEN-1716,tax,Ellery County Treasurer,C-5055,86 Quarry Road LLC,PE-5514,72300,active,2025-02-20,,INS-2025-5514
+LIEN-1717,mortgage,Oriel Commercial Lending,C-5057,128 Garnet Row LP,PE-5516,2050000,released,2025-01-28,2026-05-24,INS-2025-5516
+LIEN-1718,mechanics,Copperline Plumbing Inc.,C-5064,402 Saddler Avenue LP,PE-5524,60600,active,2024-08-13,,INS-2024-5524
+LIEN-1719,mortgage,Third Coast Mutual,C-5070,211 Pilot Row LLC,PE-5536,4580000,active,2025-02-17,,INS-2025-5536
+LIEN-1720,tax,Ellery County Treasurer,C-5073,413 Vintner Row LLC,PE-5540,218500,active,2025-05-17,,INS-2025-5540
+LIEN-1721,mortgage,Meridian Building Society,C-1088,Alder Realty LP,PE-5550,2460000,active,2025-01-05,,INS-2025-5550
+LIEN-1722,mortgage,Pennant Trust Company,C-5084,396 Station Lane LLC,PE-5552,4440000,active,2024-11-17,,INS-2024-5552
+LIEN-1723,mortgage,Third Coast Mutual,C-5095,452 Heron Lane LP,PE-5565,880000,active,2025-04-24,,INS-2025-5565
+LIEN-1724,judgment,Verity Legal Services LLP,C-5101,355 Umber Row LP,PE-5572,57700,active,2025-04-08,,INS-2025-5572
+LIEN-1725,tax,Ellery County Treasurer,C-5111,134 Thistle Avenue LLC,PE-5583,70500,active,2025-11-18,,INS-2025-5583
+LIEN-1726,mortgage,Meridian Building Society,C-5118,268 Northgate Row LLC,PE-5590,3920000,active,2024-06-03,,INS-2024-5590
+LIEN-1727,judgment,Copperline Plumbing Inc.,C-5127,20 Wharf Street LP,PE-5600,227400,active,2024-05-13,,INS-2024-5600
+LIEN-1728,judgment,Copperline Plumbing Inc.,C-5130,77 Parade Row LLC,PE-5603,73000,active,2024-04-27,,INS-2024-5603
+LIEN-1729,mortgage,Third Coast Mutual,C-5132,235 Cooper Avenue LLC,PE-5605,5320000,active,2024-06-27,,INS-2024-5605
+LIEN-1730,mechanics,Summit Scaffolding Inc.,C-5140,311 Cutler Lane LLC,PE-5613,30400,active,2025-07-07,,INS-2025-5613
+LIEN-1731,judgment,Summit Scaffolding Inc.,C-5151,55 Osprey Avenue LP,PE-5625,14700,active,2024-07-15,,INS-2024-5625
+LIEN-1732,judgment,Verity Legal Services LLP,C-5155,301 Ridge Road LLC,PE-5631,197600,active,2024-10-13,,INS-2024-5631
+LIEN-1733,tax,Ellery County Treasurer,C-5164,211 Linden Lane LLC,PE-5640,112100,active,2025-08-28,,INS-2025-5640
+LIEN-1734,mechanics,Copperline Plumbing Inc.,C-5166,76 Ropewalk Road LLC,PE-5642,222800,released,2024-07-04,2026-04-14,INS-2024-5642
+LIEN-1735,mortgage,Pennant Trust Company,C-5170,110 Orchard Street LLC,PE-5647,3140000,active,2025-01-13,,INS-2025-5647
+LIEN-1736,mortgage,Pennant Trust Company,C-5179,253 Station Road LLC,PE-5656,5390000,active,2024-01-07,,INS-2024-5656
+LIEN-1737,mortgage,Meridian Building Society,C-5190,47 Heron Row LP,PE-5669,3760000,active,2024-11-12,,INS-2024-5669
+LIEN-1738,mortgage,Oriel Commercial Lending,C-5193,367 Mason Avenue LP,PE-5672,3900000,active,2025-09-21,,INS-2025-5672
+LIEN-1739,mortgage,Oriel Commercial Lending,C-5200,148 Ridge Street LP,PE-5679,5850000,released,2025-09-22,2026-08-19,INS-2025-5679
+LIEN-1740,mortgage,Brackwater Savings Bank,C-5204,77 Lantern Avenue LLC,PE-5683,2370000,released,2025-12-13,2026-02-19,INS-2025-5683
+LIEN-1741,judgment,Verity Legal Services LLP,C-5207,175 Willow Court LLC,PE-5688,118000,active,2024-07-10,,INS-2024-5688
+LIEN-1742,mortgage,Meridian Building Society,C-5211,458 Northgate Avenue LP,PE-5692,4200000,active,2025-02-15,,INS-2025-5692
+LIEN-1743,mortgage,Meridian Building Society,C-5221,279 Canal Avenue LLC,PE-5703,1350000,active,2025-11-13,,INS-2025-5703
+LIEN-1744,judgment,Verity Legal Services LLP,C-5232,255 Garnet Row LP,PE-5714,8000,active,2025-11-20,,INS-2025-5714
+LIEN-1745,judgment,Copperline Plumbing Inc.,C-5235,128 Northgate Avenue LLC,PE-5717,129200,active,2025-07-28,,INS-2025-5717
+LIEN-1746,mechanics,Fenwick Electrical Ltd.,C-5245,218 Anchor Road LLC,PE-5730,102000,active,2025-03-11,,INS-2025-5730
+LIEN-1747,mortgage,Brackwater Savings Bank,C-5263,289 Garnet Street LLC,PE-5752,950000,active,2025-11-02,,INS-2025-5752
+LIEN-1748,mechanics,Summit Scaffolding Inc.,C-5284,89 Depot Lane LLC,PE-5775,137000,active,2025-03-18,,INS-2025-5775
+LIEN-1749,mechanics,Copperline Plumbing Inc.,C-5286,125 Granary Court LLC,PE-5777,23600,active,2024-09-02,,INS-2024-5777
+LIEN-1750,tax,Ellery County Treasurer,C-5294,340 Saddler Street LP,PE-5785,142800,active,2024-07-27,,INS-2024-5785
+LIEN-1751,mortgage,Third Coast Mutual,C-5313,202 Chandler Lane LLC,PE-5806,5380000,active,2024-11-17,,INS-2024-5806
+LIEN-1752,mechanics,Copperline Plumbing Inc.,C-5319,427 Canal Avenue LLC,PE-5816,202900,active,2025-04-15,,INS-2025-5816
+LIEN-1753,mortgage,Brackwater Savings Bank,C-1134,Westbrook Investments Inc.,PE-5823,420000,released,2024-08-04,2026-04-01,INS-2024-5823
+LIEN-1754,mortgage,Pennant Trust Company,C-5328,240 Ridge Row LP,PE-5826,5570000,active,2025-12-14,,INS-2025-5826
+LIEN-1755,mortgage,Brackwater Savings Bank,C-5331,19 Ferry Lane LLC,PE-5831,3720000,active,2025-09-23,,INS-2025-5831
+LIEN-1756,judgment,Verity Legal Services LLP,C-5346,367 Weaver Road LP,PE-5848,109300,active,2024-03-01,,INS-2024-5848
+LIEN-1757,mortgage,Third Coast Mutual,C-5347,141 Granary Court LLC,PE-5849,5240000,active,2025-06-25,,INS-2025-5849
+LIEN-1758,mortgage,Third Coast Mutual,C-5350,282 Cutler Road LLC,PE-5852,4310000,active,2024-02-26,,INS-2024-5852
+LIEN-1759,judgment,Copperline Plumbing Inc.,C-5352,108 Wharf Row LP,PE-5854,73600,active,2025-03-20,,INS-2025-5854
+LIEN-1760,judgment,Verity Legal Services LLP,C-5353,348 Ironside Lane LLC,PE-5856,36200,released,2024-11-21,2026-10-05,INS-2024-5856
+LIEN-1761,judgment,Fenwick Electrical Ltd.,C-5355,369 Osprey Row LLC,PE-5858,220000,active,2025-08-11,,INS-2025-5858
+LIEN-1762,mortgage,Third Coast Mutual,C-5357,341 Kiln Street LP,PE-5860,1170000,active,2024-11-10,,INS-2024-5860
+LIEN-1763,tax,Ellery County Treasurer,C-5358,77 Orchard Road LLC,PE-5861,56700,released,2025-07-21,2026-10-10,INS-2025-5861
+LIEN-1764,mortgage,Brackwater Savings Bank,C-5360,422 Cutler Row LLC,PE-5863,2180000,active,2025-06-13,,INS-2025-5863
+LIEN-1765,mortgage,Oriel Commercial Lending,C-5361,211 Granary Lane LLC,PE-5864,2550000,active,2024-01-16,,INS-2024-5864
+LIEN-1766,mortgage,Brackwater Savings Bank,C-5367,152 Wharf Row LLC,PE-5870,2340000,active,2025-10-10,,INS-2025-5870
+LIEN-1767,judgment,Fenwick Electrical Ltd.,C-5375,271 Yarrow Avenue LLC,PE-5880,34900,released,2024-10-03,2026-07-04,INS-2024-5880
+LIEN-1768,tax,Ellery County Treasurer,C-5387,427 Osprey Court LP,PE-5896,225200,active,2025-11-13,,INS-2025-5896
+LIEN-1769,mechanics,Summit Scaffolding Inc.,C-5388,83 Willow Court LLC,PE-5899,29400,released,2025-01-17,2026-09-18,INS-2025-5899
+LIEN-1770,tax,Ellery County Treasurer,C-5406,84 Saddler Row LLC,PE-5919,235100,active,2024-02-27,,INS-2024-5919
+LIEN-1771,judgment,Verity Legal Services LLP,C-5410,367 Garnet Avenue LLC,PE-5924,8100,active,2025-03-09,,INS-2025-5924
+LIEN-1772,judgment,Verity Legal Services LLP,C-5411,82 Chandler Road LLC,PE-5925,226700,active,2024-02-05,,INS-2024-5925
+LIEN-1773,mortgage,Third Coast Mutual,C-5413,102 Willow Lane LP,PE-5927,2060000,active,2025-10-10,,INS-2025-5927
+LIEN-1774,judgment,Copperline Plumbing Inc.,C-5414,56 Thistle Row LLC,PE-5929,236900,active,2025-05-25,,INS-2025-5929
+LIEN-1775,mechanics,Verity Legal Services LLP,C-5415,467 Granary Row LP,PE-5931,178300,active,2024-07-15,,INS-2024-5931
+LIEN-1776,mechanics,Verity Legal Services LLP,C-5418,95 Saddler Court LLC,PE-5934,96400,released,2025-03-01,2026-05-03,INS-2025-5934
+LIEN-1777,mortgage,Pennant Trust Company,C-5419,149 Willow Lane LLC,PE-5935,3460000,active,2024-10-08,,INS-2024-5935
+LIEN-1778,mortgage,Oriel Commercial Lending,C-5420,466 Quince Lane LLC,PE-5936,2310000,active,2024-06-26,,INS-2024-5936
+LIEN-1779,mortgage,Meridian Building Society,C-5422,301 Yarrow Lane LLC,PE-5938,5850000,active,2024-06-23,,INS-2024-5938
+LIEN-1780,judgment,Summit Scaffolding Inc.,C-5431,374 Orchard Row LLC,PE-5948,5000,active,2025-03-05,,INS-2025-5948
+LIEN-1781,mechanics,Copperline Plumbing Inc.,C-5433,147 Larch Street LLC,PE-5951,184200,active,2024-08-18,,INS-2024-5951
+LIEN-1782,mortgage,Pennant Trust Company,C-5434,271 Linden Row LLC,PE-5952,4010000,active,2024-10-03,,INS-2024-5952
+LIEN-1783,mortgage,Meridian Building Society,C-5448,49 Ferry Street LLC,PE-5968,1300000,active,2025-10-04,,INS-2025-5968
+LIEN-1784,mortgage,Oriel Commercial Lending,C-5449,269 Ferry Avenue LLC,PE-5969,530000,released,2024-01-06,2026-02-16,INS-2024-5969
+LIEN-1785,mortgage,Oriel Commercial Lending,C-5452,53 Salter Road LLC,PE-5972,2360000,active,2025-10-16,,INS-2025-5972
+LIEN-1786,judgment,Summit Scaffolding Inc.,C-5469,105 Ridge Street LLC,PE-5991,79400,active,2024-01-26,,INS-2024-5991
+LIEN-1787,mortgage,Oriel Commercial Lending,C-5471,154 Ridge Row LP,PE-5993,3640000,active,2025-04-03,,INS-2025-5993
+LIEN-1788,judgment,Fenwick Electrical Ltd.,C-5476,287 Mason Street LLC,PE-5999,236300,active,2024-08-20,,INS-2024-5999
