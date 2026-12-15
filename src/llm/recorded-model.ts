@@ -48,6 +48,24 @@ export class RecordedModel implements LanguageModel {
   }
 }
 
+/** Replays a saved answer where there is one, so the example questions cost nothing, and asks the live model otherwise. */
+export class SavedFirstModel implements LanguageModel {
+  readonly model: string;
+  readonly #saved: RecordedModel;
+  readonly #live: LanguageModel;
+
+  constructor(saved: RecordedModel, live: LanguageModel & { model: string }) {
+    this.#saved = saved;
+    this.#live = live;
+    this.model = live.model;
+  }
+
+  async generate<T>(request: ModelRequest<T>, signal?: AbortSignal): Promise<ModelReply<T>> {
+    const reply = await this.#saved.generate(request);
+    return reply.ok || reply.failure.reason !== "not_recorded" ? reply : this.#live.generate(request, signal);
+  }
+}
+
 /** Passes requests to a live model and keeps each successful reply, including ones that later fail a check. */
 export class RecordingModel implements LanguageModel {
   readonly recordings: Recordings = {};

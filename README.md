@@ -49,7 +49,7 @@ Open http://localhost:3000. The first start downloads a 23 MB search model. If t
 
 **To use your own data**, add PDFs to `data/documents` or rows to `data/registries` and restart. Files and rows that cannot be read are listed on the page. A saved answer is shown only while its evidence is unchanged.
 
-**To put it on Vercel**, import the repository and set `ANSWER_MODE=recorded`. No key is needed: the example questions show their saved answers, and everything else works from the records. Do not add a paid key to a public address (see [Limits](#limits)).
+**To put it on Vercel**, import the repository and set `ANSWER_MODE=recorded`. No key is needed: the example questions show their saved answers, and everything else works from the records. The public demo instead sets `ANSWER_MODE=live`, `SAVED_ANSWERS_FIRST=true` and an OpenRouter key with a spending limit: the example questions still replay for free, and other questions get a live answer. A live answer from Opus cost $0.13 on average and at most $0.29 in the evaluation run below. Each visitor gets up to 10 live answers an hour (`LIVE_ANSWERS_PER_HOUR`).
 
 Three questions to try, on the page of any property. A question that names no property, such as "What about its liens?", is about the one on screen.
 
@@ -152,10 +152,10 @@ Claude Code compared the claims with the expected facts. Nobody has labeled them
 - A question may cover up to 25 properties. One about all of them gets a pointer to the list and its filters instead.
 - Everything is in memory. On a laptop, 5,000 properties load in about a second and a half. Growth beyond that is not measured.
 - The map uses Google's embed address without a key. Google does not document that form, so it could stop working. The link to Google Maps beside it is documented. The positions are sample ones.
-- The app has not been deployed yet. The settings for Vercel are written from its documentation and not tried.
+- It runs on Vercel at https://cre-diligence-platform.vercel.app. After a quiet spell the first request waits a few seconds while the server loads the records.
 - Live answers were tested through OpenRouter only. The direct Anthropic connection uses the same SDK and is covered by offline tests.
 - The page was designed for people new to property, but nobody new to property has tried it yet.
-- There are no user accounts and no limit per user, only a cap of eight questions at a time. Add both before putting a paid key behind a public address.
+- There are no user accounts. The limit of live answers per visitor is kept in each server process and goes by network address, so it slows down a visitor but does not stop a determined one. The spending limit on the key is the real cap.
 - No lawyer or planner has reviewed the rules. This supports diligence and does not replace it.
 
 ## How AI tools were used

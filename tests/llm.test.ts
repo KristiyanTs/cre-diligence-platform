@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 import { z } from "zod";
 import { AnthropicModel, createAnthropicModel, DEFAULT_MODEL, modelName } from "../src/llm/anthropic-model.ts";
 import type { ModelRequest } from "../src/llm/language-model.ts";
-import { readRecordings, RecordedModel, RecordingModel, writeRecordings, type Recordings } from "../src/llm/recorded-model.ts";
+import { readRecordings, RecordedModel, RecordingModel, SavedFirstModel, writeRecordings, type Recordings } from "../src/llm/recorded-model.ts";
 import { ScriptedModel } from "./synthesis-fixtures.ts";
 
 const request: ModelRequest<{ answer: string }> =
@@ -150,6 +150,15 @@ describe("recordings", () => {
     expect(await new RecordedModel(await record(), model).generate({ ...request, ...change })).toEqual({
       ok: false, failure: { reason: "not_recorded", message: "No recorded answer exists for this exact question and evidence." },
     });
+  });
+
+  it("replay first and ask the live model only for what was never saved", async () => {
+    const live = Object.assign(new ScriptedModel({ answer: "Asked live" }), { model: "model-a" });
+    const model = new SavedFirstModel(new RecordedModel(await record(), "model-a"), live);
+    expect(await model.generate(request)).toMatchObject({ ok: true, value: { answer: "Larkspur" }, mode: { kind: "recorded" } });
+    expect(live.requests).toHaveLength(0);
+    expect(await model.generate({ ...request, user: "Who owned it?" })).toMatchObject({ ok: true, value: { answer: "Asked live" } });
+    expect(live.requests).toHaveLength(1);
   });
 
   it("do not keep failures", async () => {

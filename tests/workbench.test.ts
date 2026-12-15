@@ -143,5 +143,11 @@ describe("choosing how to answer", () => {
     expect(choose(env, saved)).toBe(expected);
   });
 
+  it("replays saved answers first when asked to", () => {
+    const { model, mode } = chooseModel({ OPENROUTER_API_KEY: "x", SAVED_ANSWERS_FIRST: "true" } as unknown as NodeJS.ProcessEnv, recordings, () => live);
+    expect(mode.kind).toBe("live");
+    expect(model?.constructor.name).toBe("SavedFirstModel");
+  });
+
   it("rejects an unknown mode", () => expect(() => choose({ ANSWER_MODE: "Live" })).toThrow("ANSWER_MODE must be one of"));
 });
