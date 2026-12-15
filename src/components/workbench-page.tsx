@@ -1,27 +1,33 @@
 "use client";
+import dynamic from "next/dynamic";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import type { DocumentSource, Use } from "../core/registry.ts";
 import type { Fact, GraphView, Passage, PropertyDetail, PropertyRow, PropertySummary, QueryResponse, Topic } from "../server/contract.ts";
-import { AnswerPage, type Answer } from "./answer-page.tsx";
+import type { Answer } from "./answer-page.tsx";
 import { askQuestion, loadProperty, loadStatus, type AskedQuestion, type ListFilter } from "./api-client.ts";
 import { AskBox, type ExampleQuestion } from "./ask-box.tsx";
 import { BuildingArt } from "./building-art.tsx";
 import { meanings } from "./explained-text.tsx";
-import { GraphPanel } from "./graph-panel.tsx";
 import { Icon } from "./icons.tsx";
 import { everything, ListPage, listTitleId, mainProblem, rowId, type OpenProperty, type ShownPage } from "./list-page.tsx";
 import { moveDrawing } from "./motion.ts";
 import { ProofButtons } from "./proof-button.tsx";
-import { PropertyPanel } from "./property-panel.tsx";
 import { namesOfUses, problemsOf, verdictOnUse } from "./property-wording.ts";
 import { Sheet } from "./sheet.tsx";
-import { SourceSheet, type OpenSource } from "./source-sheet.tsx";
+import type { OpenSource } from "./source-sheet.tsx";
 import { PauseButton, Road } from "./street.tsx";
 import { Advice, Failure, Notice, buttonStyle, pageWidth, primaryStyle } from "./ui.tsx";
 import { UseTimeline, WhoSaysWhat } from "./use-detail.tsx";
 import { messageOf, useLoaded } from "./use-loaded.ts";
 import { usePlace } from "./use-place.ts";
 import { formatLongDate, issuePlace, statusLabel } from "./wording.ts";
+
+// The first screen needs none of these. They load after it, before anyone opens a property.
+const AnswerPage = dynamic(() => import("./answer-page.tsx").then((m) => m.AnswerPage));
+const GraphPanel = dynamic(() => import("./graph-panel.tsx").then((m) => m.GraphPanel));
+const PropertyPanel = dynamic(() => import("./property-panel.tsx").then((m) => m.PropertyPanel));
+const SourceSheet = dynamic(() => import("./source-sheet.tsx").then((m) => m.SourceSheet));
+const loadScreens = () => Promise.all([import("./answer-page.tsx"), import("./graph-panel.tsx"), import("./property-panel.tsx"), import("./source-sheet.tsx")]);
 
 /** `use` is the tile the question belongs to. */
 export interface Example extends ExampleQuestion { use: Use | null }
@@ -47,6 +53,10 @@ function namedProperty({ pack }: QueryResponse): string | null {
 
 export function WorkbenchPage({ examples }: { examples: Example[] }) {
   const [status, retryStatus] = useLoaded("status", loadStatus);
+  useEffect(() => {
+    const timer = setTimeout(() => void loadScreens().catch(() => {}), 1500);
+    return () => clearTimeout(timer);
+  }, []);
   const [place, go] = usePlace();
   /** Kept here, so the list is as it was left when a property is closed. */
   const [filter, setFilter] = useState<ListFilter>(everything);
@@ -137,7 +147,7 @@ export function WorkbenchPage({ examples }: { examples: Example[] }) {
     delete scrolls.current[`property ${row.id}`];
     // A quick load lets the drawing grow into the property's page. A slow one opens the page at once, in outline.
     if (!known[row.id]) {
-      const quick = await Promise.race([load(row.id).then(() => true, () => true), new Promise<false>((done) => setTimeout(() => done(false), 250))]);
+      const quick = await Promise.race([Promise.all([load(row.id), loadScreens()]).then(() => true, () => true), new Promise<false>((done) => setTimeout(() => done(false), 250))]);
       if (latest.current !== row.id) return;
       if (!quick) {
         setOpening(row);
